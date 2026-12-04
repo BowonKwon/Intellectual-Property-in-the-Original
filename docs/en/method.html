@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the texts were read — Intellectual Property in the Original</title><meta name="description" content="How the base texts were chosen, the transcription rules and the marks for readings left open, the principles of translation, the copyright criteria, the attribution of the copies used, the checks made, what this version leaves out, and the license of the writing.">
+<script>(function(){var k="ipo-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#7a4a2a;--accent2:#285f86;--mark:#1d1f24;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.sub{color:var(--fg2);font-style:italic;margin:.1rem 0 .4rem;max-width:76ch}.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .mk-orig{fill:var(--mark)}svg .mk-ed{fill:var(--card);stroke:var(--mark);stroke-width:1.6}
+svg g.m:hover .mk-orig{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-ed{stroke:var(--accent)}
+blockquote.src{font-family:"Noto Serif KR","Source Serif 4",Georgia,serif;font-size:1rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);overflow-wrap:anywhere}blockquote.src p{margin:.35rem 0}
+pre.src{font-family:"Noto Sans Mono","DejaVu Sans Mono",Consolas,"Courier New",monospace;font-size:.86rem;line-height:1.6;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:.6rem 0 1rem;overflow-x:auto;white-space:pre;max-width:100%;-webkit-overflow-scrolling:touch}pre.src code{background:none;padding:0;font-size:inherit;overflow-wrap:normal;word-break:normal}
+blockquote.myth{border-left-color:var(--accent2);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);font-family:var(--body)}blockquote.myth p{margin:.45rem 0}
+code{overflow-wrap:anywhere}
+.meta dd a{overflow-wrap:anywhere}
+#mt td.pg{min-width:7.5em;max-width:11em}#mt td.my{min-width:12em;max-width:20em}#mt td.so{min-width:22em;line-height:1.65}
+@media(max-width:640px){.wrap.mt{overflow-x:visible;padding:0 .7rem}#mt thead{display:none}#mt,#mt tbody,#mt tr,#mt td{display:block;width:auto;min-width:0;max-width:none}#mt tr{padding:.7rem 0;border-bottom:1px solid var(--line)}#mt tr:last-child{border-bottom:0}#mt td,#mt td.pg,#mt td.my,#mt td.so{border:0;padding:.15rem 0;min-width:0;max-width:none}#mt td.pg{font-weight:600}#mt td.my{font-weight:600;color:var(--fg)}#mt tbody tr:nth-child(even){background:none}}
+footer a{color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">Intellectual Property in the Original</a><nav><a href="index.html">Home</a><a href="index.html#pages">Pages</a><a href="method.html" class="on">Method</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/en/">All public materials</a><button id="theme" class="theme" type="button" aria-label="Theme">◑</button><a class="lang" href="../ko/method.html">한국어</a></div></header>
+<main><h1>How the texts were read</h1><aside class="sum" aria-label="Summary"><dl><dt>What is here</dt><dd>How the base texts were chosen, the transcription rules and the marks for readings left open, the principles of translation, the copyright criteria, the attribution of the copies used, the checks made, what this version leaves out, and the license of the writing.</dd></dl></aside><div class="prose"><nav class="toc" id="toc" aria-label="On this page"><b>On this page</b><ul><li><a href="#editions">How the base texts were chosen</a></li><li><a href="#transcription">Transcription rules and readings left open</a></li><li><a href="#translation">Translation</a></li><li><a href="#copyright">Copyright criteria</a></li><li><a href="#attribution">Copies used and attribution</a></li><li><a href="#verification">Checks</a></li><li><a href="#not-included">What this version leaves out</a></li><li><a href="#license">License</a></li><li><a href="#related">Other pages on this site</a></li></ul></nav><h2 id="editions">How the base texts were chosen<a class="hx" href="#editions" aria-label="Link to the section ‘How the base texts were chosen’">#</a></h2>
+<p><strong>Only pages of official promulgation or publication, or pages printed before 1900, are used.</strong> The originals were transcribed from scans of those pages. The edition was settled from the image of the title page in the scan; catalog records of libraries or the Internet Archive were not relied on (for example, the Internet Archive item name for Burrow's <em>Reports</em>, vol. 4, contains 1766, but the title page reads 1776).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>Page</th>
+<th>Base text</th>
+<th>Pages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="venice-1474.html">The Venetian inventors act of 1474</a></td>
+<td>Manuscript in the Archivio di Stato di Venezia (ASV), Senato, Deliberazioni, Terra, reg. 7, c. 32r</td>
+<td>Read from the Wikimedia Commons image</td>
+</tr>
+<tr>
+<td><a href="monopolies-1624.html">The Statute of Monopolies of 1624</a></td>
+<td><em>The Statutes of the Realm</em>, vol. 4, part 2 (Record Commission, 1819)</td>
+<td>pp. 1212–1214</td>
+</tr>
+<tr>
+<td><a href="anne-1710.html">The Statute of Anne of 1710</a></td>
+<td>Ruffhead, <em>The Statutes at Large</em>, vol. 4 (1763)</td>
+<td>pp. 417–419</td>
+</tr>
+<tr>
+<td><a href="millar-1769.html"><em>Millar v. Taylor</em> (1769)</a></td>
+<td>Burrow, <em>Reports</em>, vol. 4 (title page 1776)</td>
+<td>pp. 2303–2407</td>
+</tr>
+<tr>
+<td><a href="donaldson-1774.html"><em>Donaldson v. Becket</em> (1774)</a></td>
+<td>The same volume, and <em>The Parliamentary History of England</em>, vol. 17 (1813)</td>
+<td>pp. 2408–*2418; cols. 953–1004</td>
+</tr>
+<tr>
+<td><a href="us-patent-1790.html">The US Constitution's IP clause (1787) and the Patent Act of 1790</a></td>
+<td>Peters (ed.), <em>The Public Statutes at Large of the United States</em>, vol. 1 (1845)</td>
+<td>pp. 12, 14, 109–112</td>
+</tr>
+<tr>
+<td><a href="us-copyright-1790.html">The US Copyright Act of 1790</a></td>
+<td>The same volume</td>
+<td>pp. 124–126</td>
+</tr>
+<tr>
+<td><a href="france-patent-1791.html">The French patent law of 1791</a></td>
+<td>Duvergier, <em>Collection complète des lois</em>, 2nd ed., vol. 2 (1834)</td>
+<td>pp. 136–139, 360–364</td>
+</tr>
+<tr>
+<td><a href="france-copyright-1793.html">The French copyright decree of 1793</a></td>
+<td>The same collection, vol. 6</td>
+<td>pp. 29–32</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The act of 1474 was read in the manuscript,</strong> because no edition printed before 1900 could be found (the searches are described in that page's "Publication history"). Two readers read the image of the original separately, without seeing each other's results or any existing transcription; their readings were compared line by line, and the places where they differed were settled by going back to the image.</p>
+<p><strong>Most base texts were printed after the text they carry.</strong> The Statute of Anne is read in an eighteenth-century commercial collection, the two French laws in the second edition of a private collection of 1834, and the two US Acts in the statute book of 1845. Their wording and punctuation may differ from the official printings, as each page says under "Limits".</p>
+<h2 id="transcription">Transcription rules and readings left open<a class="hx" href="#transcription" aria-label="Link to the section ‘Transcription rules and readings left open’">#</a></h2>
+<ul>
+<li><strong>As on the page.</strong> Spelling, capitals and printer's errors are not corrected ("to the their" and "ond Rector" in the Statute of Anne, for example). Changes that affect only the reading, such as the long s (ſ), ligatures and line-end hyphens, follow each page's table of transcription rules.</li>
+<li><strong>Marks for readings left open.</strong> <code>[x?]</code> is a doubtful letter, <code>[?]</code> an illegible one, and <code>[.]</code> a letter hidden by a blot. In the act of 1474, "hab[i?]a" in line 13, "di[c?]ti" in line 16 and five names in the margin are left open; on the French page of 1791, the first digit of the fee for a five-year patent and the first verb on p. 364, <code>décr[.]té</code>, among others. Readings left open are not filled in until they can be checked against another printing.</li>
+<li><strong>Omissions.</strong> "…" marks a place where this site has shortened the original.</li>
+<li><strong>An equals sign between dates.</strong> In "December 31, 1790 = January 7, 1791" and the like, the "=" copies the date line on the page, which joins the two dates with that sign. What each date marks is taken up in the date section of each page.</li>
+</ul>
+<h2 id="translation">Translation<a class="hx" href="#translation" aria-label="Link to the section ‘Translation’">#</a></h2>
+<ul>
+<li><strong>Made afresh from the page.</strong> The Korean and English translations were made directly from the transcriptions. Existing translations (in modern editions, commentaries or online source collections) were neither polished nor reproduced.</li>
+<li><strong>The English pages.</strong> Where the original is in English (1624, 1710, <em>Millar</em>, <em>Donaldson</em>, the two US Acts), there is no translation layer and the notes follow the text directly. Where it is not (Venice and the two French laws), the English translation was made from the original itself, not through the Korean.</li>
+<li><strong>Current Korean provisions.</strong> The sections "Counterparts in current Korean law" give provisions retrieved from the National Law Information Center (law.go.kr). The date of retrieval and the statute's serial number (MST; the Open API guide of the Ministry of Government Legislation calls it the "law master number") are given on each page. The provisions are there for comparison, and no interpretation of them is asserted. The English pages give the Korean text with our translation beneath it.</li>
+</ul>
+<h2 id="copyright">Copyright criteria<a class="hx" href="#copyright" aria-label="Link to the section ‘Copyright criteria’">#</a></h2>
+<ul>
+<li>The originals reproduced here are the wording of enactments, judgments and parliamentary records on pages printed before 1900 (the act of 1474 is a fifteenth-century manuscript).</li>
+<li><strong>United States.</strong> Works published before 1931 are in the public domain (US Copyright Office, Circular 15A). The restoration of foreign works (URAA) applies only to works still protected in their source country on January 1, 1996. The editions used here were published from 1763 to 1845.</li>
+<li><strong>Korea.</strong> The works of authors who died before 1963 are out of copyright. The editors and reporters of the editions used here all published those editions before 1846 (their dates of death were not checked one by one).</li>
+<li><strong>Modern writings.</strong> For editions, translations and commentaries of the twentieth century and later (Mandich, Schippel, Deazley and others), only the bibliography, the pages and a summary are given; their sentences are not reproduced. The exception is a few short phrases from Hulme (1896, 1900). Hulme died in 1951 (one authority record), and both articles were published before 1931. To show where editions differ, a few words of other transcriptions (Tallmo's web transcription of the Statute of Anne, and the PSoC and Schippel transcriptions of the act of 1474) are given in places; their sentences are not reproduced.</li>
+</ul>
+<h2 id="attribution">Copies used and attribution<a class="hx" href="#attribution" aria-label="Link to the section ‘Copies used and attribution’">#</a></h2>
+<ul>
+<li><strong>Internet Archive.</strong> Most scans of the originals were consulted on the Internet Archive. The sources section of each page gives the item's identifier (<code>https://archive.org/details/</code> + identifier) and its rights statement.</li>
+<li><strong>Copies digitized by Google.</strong> <em>The Statutes of the Realm</em>, vol. 4, part 2, <em>Parliamentary History</em>, vol. 17, and Duvergier, vols. 2 and 6, are library copies digitized by Google. Only the strings read from the page are reproduced; the scan files and page images are not. Each page's sources name the holding library (from a library seal or bookplate, or from the Internet Archive item record). The copy of <em>The Statutes of the Realm</em>, vol. 4, part 2, is a 1975 facsimile of the 1819 edition (Xerox University Microfilms).</li>
+<li><strong>Library of Congress.</strong> <em>Statutes at Large</em>, vol. 1, is a scan provided by the Library of Congress (Public Domain Mark).</li>
+<li><strong>Archivio di Stato di Venezia (ASV) and Wikimedia Commons.</strong> The original of the act of 1474 is in the ASV; it is Immagine 64 of the register page in the ASV viewer moreveneto. It was read from the Wikimedia Commons image of the same page (marked public domain). The image is not reproduced.</li>
+<li><strong>legislation.gov.uk.</strong> The wording of the current text compared on the page on the Statute of Monopolies is used under the Open Government Licence v3.0 (Contains public sector information licensed under the Open Government Licence v3.0).</li>
+<li><strong>No page images.</strong> Each page's sources link to the scans.</li>
+</ul>
+<h2 id="verification">Checks<a class="hx" href="#verification" aria-label="Link to the section ‘Checks’">#</a></h2>
+<ul>
+<li><strong>Against the page.</strong> Transcriptions were settled against the page images. Text read by machine (OCR or a PDF text layer) was used only for a first draft and for comparison.</li>
+<li><strong>An independent check.</strong> The transcription, translation, notes and quotations of statutes on each page were checked again by a reviewer who received only the source materials (page images, comparison texts and official statute texts), not the notes or judgments made in writing the page. Points raised were checked again on the page and in the statutes before correction.</li>
+<li><strong>A check of the whole edition.</strong> Before version 1.0 was published, everything it publishes (the nine pages in both languages, the first page and this one, the timeline and the table of received views) was checked again by a reviewer who received only the source materials and the original drafts from which this site's text was made. The check covered sentences changed from those drafts, the summaries at the head of each page, the quotations of statutes and their dates of retrieval, and the handling of facts that had rested on other writings. Points raised were checked again in the sources before correction.</li>
+<li><strong>Status marks.</strong> Some tables, source lists and a few sentences on the Korean pages for 1474, 1624 and 1710 keep the marks ✅ (checked on the page or in the original), 🟡 (resting on a secondary source, OCR or a web description, not settled on the page), ❓ (not found or not checked) and ⚠️ (sources disagree). The English pages say the same in words.</li>
+<li><strong>What was not checked.</strong> Each page's "Not verified" list gives the editions it did not see, the secondary statements it could not check, and the facts taken from other writings and not rechecked.</li>
+</ul>
+<h2 id="not-included">What this version leaves out<a class="hx" href="#not-included" aria-label="Link to the section ‘What this version leaves out’">#</a></h2>
+<ul>
+<li><strong>The Paris Convention (1883), the Berne Convention (1886) and the modern Korean patent and copyright laws (1908–1961).</strong> They will be added in later versions.</li>
+<li><strong>Page images.</strong> Links only.</li>
+<li><strong>The page of the Statute of Anne in <em>The Statutes of the Realm</em>, vol. 9.</strong> No usable copy could be obtained, so the Statute of Anne is read in Ruffhead's edition. The comparison with vol. 9 will be made once a copy is obtained.</li>
+<li><strong>The texts of individual privileges before 1474</strong> (Brunelleschi, 1421, and others).</li>
+</ul>
+<h2 id="license">License<a class="hx" href="#license" aria-label="Link to the section ‘License’">#</a></h2>
+<p>The writing on this site (commentary, notes and translations) is published under CC BY-NC 4.0 (<a href="https://creativecommons.org/licenses/by-nc/4.0/">https://creativecommons.org/licenses/by-nc/4.0/</a>), and the page code under the MIT License. The public-domain texts quoted and the page images are not covered by these licenses.</p>
+<h2 id="related">Other pages on this site<a class="hx" href="#related" aria-label="Link to the section ‘Other pages on this site’">#</a></h2>
+<ul>
+<li><a href="index.html">First page: the timeline and all 21 received views</a></li>
+</ul><a class="totoc" href="#toc" aria-label="Back to the section list of this page">↑ Contents</a></div></main>
+<footer>Intellectual Property in the Original · Version 1.0 · built 2026-12-04 · <a href="https://github.com/BowonKwon/Intellectual-Property-in-the-Original">GitHub</a> · All public materials <a href="https://bowonkwon.github.io/en/">bowonkwon.github.io</a><br><a href="method.html#license">Text CC BY-NC 4.0 · code MIT · the public-domain texts quoted and the page images are not covered</a></footer>
+<script>(function(){var k="ipo-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>밀러 대 테일러(1769) — 원전으로 읽는 지식재산 제도사</title><meta name="description" content="앤 여왕법의 기간이 끝난 책에도 권리가 남는지를 1769년 왕좌법원이 처음 판단한 Millar v. Taylor 의 보고(Burrow 4권, 1776)에서 쟁점과 네 판사의 핵심 대목을 옮겨 적고 우리말로 옮겨, 「영구적인 보통법상 저작권을 인정했다」는 통념과 맞대 본다.">
+<script>(function(){var k="ipo-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#7a4a2a;--accent2:#285f86;--mark:#1d1f24;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.sub{color:var(--fg2);font-style:italic;margin:.1rem 0 .4rem;max-width:76ch}.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .mk-orig{fill:var(--mark)}svg .mk-ed{fill:var(--card);stroke:var(--mark);stroke-width:1.6}
+svg g.m:hover .mk-orig{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-ed{stroke:var(--accent)}
+blockquote.src{font-family:"Noto Serif KR","Source Serif 4",Georgia,serif;font-size:1rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);overflow-wrap:anywhere}blockquote.src p{margin:.35rem 0}
+pre.src{font-family:"Noto Sans Mono","DejaVu Sans Mono",Consolas,"Courier New",monospace;font-size:.86rem;line-height:1.6;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:.6rem 0 1rem;overflow-x:auto;white-space:pre;max-width:100%;-webkit-overflow-scrolling:touch}pre.src code{background:none;padding:0;font-size:inherit;overflow-wrap:normal;word-break:normal}
+blockquote.myth{border-left-color:var(--accent2);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);font-family:var(--body)}blockquote.myth p{margin:.45rem 0}
+code{overflow-wrap:anywhere}
+.meta dd a{overflow-wrap:anywhere}
+#mt td.pg{min-width:7.5em;max-width:11em}#mt td.my{min-width:12em;max-width:20em}#mt td.so{min-width:22em;line-height:1.65}
+@media(max-width:640px){.wrap.mt{overflow-x:visible;padding:0 .7rem}#mt thead{display:none}#mt,#mt tbody,#mt tr,#mt td{display:block;width:auto;min-width:0;max-width:none}#mt tr{padding:.7rem 0;border-bottom:1px solid var(--line)}#mt tr:last-child{border-bottom:0}#mt td,#mt td.pg,#mt td.my,#mt td.so{border:0;padding:.15rem 0;min-width:0;max-width:none}#mt td.pg{font-weight:600}#mt td.my{font-weight:600;color:var(--fg)}#mt tbody tr:nth-child(even){background:none}}
+footer a{color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 지식재산 제도사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/millar-1769.html">English</a></div></header>
+<main><p class="eyebrow">9면 가운데 4번째</p><h1>밀러 대 테일러 강독 — 왕좌법원 1769, 출판 뒤에도 남는 카피 (4 Burr. 2303)</h1><dl class="meta"><dt>원전의 날짜</dt><dd>1769-04-20</dd><dt>기준판</dt><dd>Burrow 『Reports』 4권(표제면 1776) 2303–2407쪽</dd><dt>판면 사본</dt><dd><a href="https://archive.org/details/bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4">archive.org/details/bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4</a></dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>앤 여왕법의 기간이 끝난 책에도 권리가 남는지를 1769년 왕좌법원이 처음 판단한 <em>Millar v. Taylor</em> 의 보고(Burrow 4권, 1776)에서 쟁점과 네 판사의 핵심 대목을 옮겨 적고 우리말로 옮겨, 「영구적인 보통법상 저작권을 인정했다」는 통념과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>판결은 1769년 4월 20일, 3 대 1로 원고 승소였다. 다수(Willes·Aston·Mansfield)는 저자에게 카피에 대한 보통법상 권리가 있고 앤 여왕법이 그것을 없애지 않았다고 보았고, Yates 는 법률이 정한 기간이 전부라고 반대했다. 다수의 결론 문장에는 「perpetual」이 없고, 그 말은 반대의견이 쟁점을 세울 때 썼다.</dd><dt>조심할 것</dt><dd>105쪽 보고에서 열일곱 곳만 옮겼고, 보고는 Burrow 한 사람의 기록이다. Yates 의견은 보고자 스스로 「요지」라고 밝혔다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>9면 가운데 4번째</small></summary><ol><li><a href="venice-1474.html">1. 베네치아 1474년 발명자법</a></li><li><a href="monopolies-1624.html">2. 1624년 독점법</a></li><li><a href="anne-1710.html">3. 1710년 앤 여왕법</a></li><li><a href="millar-1769.html" aria-current="page">4. 밀러 대 테일러</a> <small>지금 읽는 면</small></li><li><a href="donaldson-1774.html">5. 도널드슨 대 베킷</a></li><li><a href="us-patent-1790.html">6. 미국 헌법 지식재산 조항과 1790년 특허법</a></li><li><a href="us-copyright-1790.html">7. 미국 1790년 저작권법</a></li><li><a href="france-patent-1791.html">8. 프랑스 1791년 발명 특허 법률</a></li><li><a href="france-copyright-1793.html">9. 프랑스 1793년 저작권 법령</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#case">1. 사건과 쟁점</a></li><li><a href="#willes">2. Willes — 두 질문과 결론</a></li><li><a href="#aston">3. Aston — 「일반적인 문제」와 결론</a></li><li><a href="#yates">4. Yates 반대의견</a></li><li><a href="#mansfield">5. Mansfield 수석재판관</a></li><li><a href="#aftermath">6. 그 뒤 — 오류 영장과 금지명령</a></li><li><a href="#judges">7. 네 판사의 자리</a></li><li><a href="#words">8. 낱말 세기</a></li><li><a href="#myths">9. 통념 대 원문</a></li><li><a href="#korea">10. 현행 한국법 대응</a></li><li><a href="#limits">한계 및 반론</a></li><li><a href="#related">함께 읽을 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p><a href="anne-1710.html">앤 여왕법</a>이 정한 기간이 끝난 뒤에도 저자(또는 그에게서 카피를 산 서적상)에게 권리가 남는지를 왕좌법원(Court of King's Bench)이 처음 판단한 사건이다. 원고 Andrew Millar 는 James Thomson 의 시집 『The Seasons』의 카피를 저자에게서 산 서적상이고, 피고 Robert Taylor 는 같은 책을 허락 없이 인쇄된 줄 알면서 판매에 내놓았다. 배심은 사실만 정리한 특별평결(special verdict)을 내고 법률문제를 법원에 넘겼다. 보고는 2303~2407쪽, 약 105쪽이다. 이 면은 쟁점 진술, 네 판사의 핵심 대목과 결론, 판결 뒤의 경과를 골라 읽는다. 귀족원의 <em>Donaldson v Becket</em>(1774)은 같은 권의 2408쪽부터 이어지고, <a href="donaldson-1774.html">도널드슨 대 베킷 면</a>에서 따로 읽는다.</p>
+<p><strong>저본.</strong> James Burrow, 『Reports of Cases Adjudged in the Court of King's Bench, Since the Time of Lord Mansfield's Coming to preside in it』, Volume the Fourth (London: Printed by His Majesty's Law-Printers; For Edward Brooke, 1776). 표제면은 이 권이 「Michaelmas Term 7 G. 3. 1766」부터 「Hilary Term 10 G. 3. 1770」까지를 담는다고 적고, 간행 연도를 「MDCCLXXVI」로 찍는다. Internet Archive 항목 이름의 1766 은 첫 개정기의 해이지 간행 연도가 아니다. 1774년 귀족원 사건이 이 권 안에 들어 있는 것도 간행이 1776년이라서다(→ <a href="donaldson-1774.html">도널드슨 대 베킷 면</a> 개요의 별표 쪽). 사용한 사본은 Internet Archive 항목 <code>bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4</code>(<a href="https://archive.org/details/bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4">https://archive.org/details/bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4</a>)이고, 마이크로필름을 800ppi 로 찍은 스캔이고, PDF 한 면이 인쇄 한 쪽이다. 이 범위에서는 <strong>PDF 면 번호 = 인쇄 쪽 − 1910</strong> 이다(2303쪽 = PDF 393면, 2407쪽 = PDF 497면). 판면 그림은 이 면에 싣지 않는다.</p>
+<p><strong>보고의 성격.</strong> Burrow 는 법원 기록을 옮긴 것이 아니라 보고자가 들은 것을 정리했다. 판사 의견은 1인칭으로 실려 있지만, Yates 의견 앞에서 Burrow 는 그가 세 시간 가까이 말했으므로 「말 그대로」가 아니라 「요지(Substance)」를 전한다고 밝힌다(2354쪽, 아래 4절). 다른 세 의견에는 이런 말이 없다. 어느 의견이든 판사가 쓴 원고와 대조된 것은 아니다.</p>
+<p><strong>사건 경과(2303쪽 판면).</strong> 소장은 1766년 미가엘마스 개정기의 것이다. 첫 변론은 1767. 6. 30.(화요일)에 원고 쪽 Dunning, 피고 쪽 Thurlow 가 했다. 두 번째 변론은 1768. 6. 7.에 원고 쪽 Blackstone, 피고 쪽 Murphy 가 했다. 그날 법원은 판결을 다음 개정기까지 미루되 「이번 개정기의 판결로 등재」하기로 양쪽 동의를 받아 명했고, 보고는 「Mr. Millar 가 다음 날 아침 죽었다」고 적는다. 1769년 2월 7일에 의견 선고 기일을 정했고, 판결은 난외에 적힌 「Thursday 20th April 1769」이다. 요일은 모두 그레고리력으로 계산해 맞는다. 원고 쪽 두 번째 변호인 Blackstone 은 5년 뒤 <em>Donaldson</em> 에서 판사로 의견을 낸다.</p>
+<p><strong>왜 이 판인가.</strong> <em>Millar</em> 는 Burrow 4권을 기준판으로 한다. 같은 권의 1790년 판은 받지 않았다. English Reports 98권 201쪽에 다시 실렸다는 서지는 그 판면을 보지 않아 미확인이다.</p>
+<p><strong>전사 규칙.</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>판면</th>
+<th>전사</th>
+<th>비고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>긴 s(ſ)</td>
+<td><code>s</code></td>
+<td></td>
+</tr>
+<tr>
+<td>ct·st 이음자</td>
+<td><code>ct</code>, <code>st</code></td>
+<td></td>
+</tr>
+<tr>
+<td>이탤릭</td>
+<td>표시하지 않음</td>
+<td>Burrow 는 강조 이탤릭이 거의 모든 줄에 있다. 사건명·라틴어도 같게 둔다</td>
+</tr>
+<tr>
+<td>작은 대문자(LITERARY PROPERTY, COPY 등)</td>
+<td>대문자</td>
+<td>큰 대문자 + 작은 대문자로 짠 낱말</td>
+</tr>
+<tr>
+<td>장식 첫 글자(THIS 의 T)</td>
+<td>이어 적음</td>
+<td></td>
+</tr>
+<tr>
+<td>인용 안 줄머리에 찍힌 “ (Burrow 는 인용이 이어지는 줄에 대개 찍지만 찍지 않은 줄도 있다 — 2356쪽 11줄. Cobbett 은 문항 머리에만 찍는다)</td>
+<td>여는 “ 와 닫는 ” 만</td>
+<td>따옴표는 “ ” 로 통일하고 여는 따옴표 뒤 공백을 없앴다</td>
+</tr>
+<tr>
+<td>구두점 앞 공백(<code>;</code> <code>:</code> <code>?</code>)</td>
+<td>없앰</td>
+<td></td>
+</tr>
+<tr>
+<td>줄 끝 하이픈</td>
+<td>이어 적음</td>
+<td>Com-mon-Law → Common-Law</td>
+</tr>
+<tr>
+<td>난외 주와 참조 표(*, †, ‡)</td>
+<td>본문에서 빼고 주석에 적음</td>
+<td></td>
+</tr>
+<tr>
+<td>철자·식자 오류</td>
+<td>그대로</td>
+<td>2354쪽 「And, and after」</td>
+</tr>
+<tr>
+<td>문단</td>
+<td>판면 문단대로</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>전사는 판면 그림에서 했다. Internet Archive 의 글자층(OCR)과 tesseract OCR 은 위치를 찾고 두 결과가 갈리는 낱말을 골라내는 데만 썼고, 갈린 낱말은 모두 원 해상도 크롭으로 다시 보았다. 긴 s 와 f 의 구별은 판면에서 뚜렷하다.</p>
+<h3 id="excerpts">발췌 범위<a class="hx" href="#excerpts" aria-label="‘발췌 범위’ 절로 바로 가는 링크">#</a></h3>
+<p>줄 번호는 쪽 머리를 뺀 본문 줄이다(난외 작은 활자 제외).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>쪽(PDF 면)</th>
+<th>줄</th>
+<th>처음 ~ 끝</th>
+<th>고른 이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>2303(393)</td>
+<td>2–5</td>
+<td>THIS CASE ~ KING's BENCH.</td>
+<td>보고자가 적은 사건의 성격</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>2304(394)</td>
+<td>1–18</td>
+<td>Let it suffice ~ at Common Law.</td>
+<td>양쪽 변호인 주장의 요지 — 쟁점 진술</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>2309(399)</td>
+<td>23–44</td>
+<td>THE short Substance ~ Lord Chief Justice.</td>
+<td>소장·답변·특별평결의 요지, 의견 선고 순서</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>2311(401)</td>
+<td>14–25</td>
+<td>But the Term of Years ~ as long as the Name.</td>
+<td>Willes 가 세운 두 질문</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>2335(425)</td>
+<td>17–29</td>
+<td>I never heard ~ for the Plaintiff.</td>
+<td>Willes 의 가격 논거와 결론</td>
+</tr>
+<tr>
+<td>M6</td>
+<td>2335~2336(425~426)</td>
+<td>39–40, 1–2</td>
+<td>The great Question ~ Literary Productions.”</td>
+<td>Aston 이 세운 문제</td>
+</tr>
+<tr>
+<td>M7</td>
+<td>2354(444)</td>
+<td>8–20</td>
+<td>UPON THE WHOLE ~ Families.</td>
+<td>Aston 결론</td>
+</tr>
+<tr>
+<td>M8</td>
+<td>2354(444)</td>
+<td>21–42</td>
+<td>MR. JUSTICE YATES ~ Language.</td>
+<td>반대의견의 시작과 보고자의 단서</td>
+</tr>
+<tr>
+<td>M9</td>
+<td>2355(445)</td>
+<td>2–18</td>
+<td>The General Question ~ equally common.</td>
+<td>Yates 가 세운 문제와 출발 명제</td>
+</tr>
+<tr>
+<td>M10</td>
+<td>2356(446)</td>
+<td>32–33</td>
+<td>This is most certainly true ~ Manuscript.</td>
+<td>출판 전/후를 가르는 한 문장</td>
+</tr>
+<tr>
+<td>M11</td>
+<td>2394~2395(484~485)</td>
+<td>42–44, 1–11</td>
+<td>THE LEGISLATURE ~ to recover.</td>
+<td>Yates 결론</td>
+</tr>
+<tr>
+<td>M12</td>
+<td>2395(485)</td>
+<td>12–16</td>
+<td>LORD MANSFIELD ~ unanimous.</td>
+<td>첫 불일치라는 진술</td>
+</tr>
+<tr>
+<td>M13</td>
+<td>2398(488)</td>
+<td>9–30</td>
+<td>From what Source ~ that Act.</td>
+<td>보통법을 끌어내는 근거와 앤 여왕법</td>
+</tr>
+<tr>
+<td>M14</td>
+<td>2399(489)</td>
+<td>18–21</td>
+<td>THE WHOLE ~ as before.”</td>
+<td>쟁점의 최종 정식</td>
+</tr>
+<tr>
+<td>M15</td>
+<td>2405(495)</td>
+<td>25–37</td>
+<td>I always thought ~ temporary Security.</td>
+<td>법률을 권리 폐지로 읽지 않는 이유, 입법 경위</td>
+</tr>
+<tr>
+<td>M16</td>
+<td>2407(497)</td>
+<td>39–41</td>
+<td>THEREFORE ~ at the Bar.</td>
+<td>판결 주문</td>
+</tr>
+<tr>
+<td>M17</td>
+<td>2408(498)</td>
+<td>1–4</td>
+<td>A Writ of Error ~ an Injunction.</td>
+<td>판결 뒤의 경과</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="case">1. 사건과 쟁점<a class="hx" href="#case" aria-label="‘1. 사건과 쟁점’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2303쪽, 표제 「Millar versus Taylor.」 아래)</p>
+<blockquote class="src" lang="en">
+<p>THIS CASE was a Revival of the old and often-litigated Question concerning LITERARY PROPERTY: And it was the first Determination which the Question ever received, in this Court of KING's BENCH.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>이 사건은 문학 재산(LITERARY PROPERTY)에 관한, 오래되고 여러 번 다투어진 문제가 다시 살아난 것이었다. 그리고 그것은 그 문제가 이 왕좌법원에서 받은 첫 판단이었다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2304쪽)</p>
+<blockquote class="src" lang="en">
+<p>Let it suffice to say, in general, That the Counsel for the Plaintiff insisted, “That there is a real Property remaining in Authors, after Publication of their Works; and that they ONLY, or those who claim under them, have a Right to multiply the Copies of such their literary Property, at their Pleasure, for Sale.” And they likewise insisted, “That this Right is a Common Law Right, which always has existed, and does still exist, independent of and not taken away by the Statute of 8 Ann. c. 19.”</p>
+<p>On the other Side, The Counsel for the Defendant absolutely denied that any such Property remained in the Author, after the Publication of his Work: And they treated the Pretension of a Common Law Right to it, as mere Fancy and Imagination, void of any Ground or Foundation. They said, that formerly the Printer, not the Author, was the Person who was supposed to have the Right, (whatever it might be:) And accordingly the Grants were all made to Printers. No Right remains in the Author, at Common Law.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>일반적으로 이렇게 말하는 것으로 충분하다. 원고 쪽 변호인들은 「저자에게는 저작을 출판한 뒤에도 실재하는 재산(real Property)이 남아 있으며, 그들만(ONLY), 또는 그들에게서 권리를 이어받은 사람들만이 그 문학 재산의 카피를 마음대로 판매용으로 늘릴(multiply) 권리를 가진다」고 주장했다. 또한 「이 권리는 보통법상의 권리로서, 언제나 있어 왔고 지금도 앤 여왕 8년 제19장 법률과 상관없이, 그 법률로 없어지지 않은 채 있다」고 주장했다.</p>
+<p>다른 쪽에서 피고 쪽 변호인들은 저자의 저작이 출판된 뒤에 그런 재산이 저자에게 남아 있다는 것을 단호히 부인했다. 그리고 그 위에 보통법상 권리를 내세우는 것을 아무 근거도 기초도 없는 공상과 상상으로 다루었다. 그들은 예전에는 저자가 아니라 인쇄업자가 그 권리(그것이 무엇이었든)를 가진 사람으로 여겨졌고, 그래서 특허(Grants)도 모두 인쇄업자에게 주어졌다고 말했다. 보통법상 저자에게 남는 권리는 없다는 것이다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2309쪽, 난외 「Substance of the Case.」)</p>
+<blockquote class="src" lang="en">
+<p>THE short Substance of the Case is no more than this. The Declaration charges, That the Plaintiff Millar was the true and only Proprietor of the Copy of a Book of Poems, intituled, “The Seasons, by James Thomson;” and, whilst he was so Proprietor of the said Copy, caused 2000 Books of it to be printed for Sale, at his own Expence; and had a great Number of the said 2000 Books remaining in his Hands for Sale. That the Defendant Taylor published and exposed to Sale several other Books of the like Copy, and bearing the same Title; which latter Books had been injuriously printed by some Person or Persons WITHOUT the Licence or Consent of the Plaintiff Millar; The Defendant knowing “that they had been so injuriously printed, without the Plaintiff's Licence or Consent.” By means whereof, the Plaintiff Millar was deprived of the Profit and Benefit of the said Copy and Book, and of the Books printed at his Expence as aforesaid, and then remaining in his Hands unsold. And he lays his Damages at 200l. The Defendant Taylor pleads “Not Guilty.” Issue is thereupon joined. And the Jury find the Special Verdict as above.</p>
+<p>THE JUDGES delivered their Opinions separately, and at large; The junior Judge beginning, and so proceeding upward to the Lord Chief Justice.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>사건의 짧은 요지는 이것뿐이다. 소장은 다음과 같이 주장한다. 원고 Millar 는 「James Thomson 의 The Seasons」라는 제목의 시집 카피의 진정하고 유일한 소유자였고, 그 카피의 소유자로서 자기 비용으로 그 책 2000부를 판매용으로 인쇄하게 했으며, 그 2000부 가운데 많은 수가 판매용으로 그의 손에 남아 있었다. 피고 Taylor 는 같은 카피의, 같은 제목을 단 다른 책 여러 권을 출판하고 판매에 내놓았는데, 이 책들은 누군가가 원고 Millar 의 허락이나 동의 없이(WITHOUT) 부당하게 인쇄한 것이었다. 피고는 「그것들이 원고의 허락이나 동의 없이 그렇게 부당하게 인쇄되었다」는 것을 알고 있었다. 이로써 원고 Millar 는 그 카피와 책에서 나올 이익과 혜택을, 그리고 위와 같이 자기 비용으로 인쇄해 팔리지 않은 채 손에 남은 책들에서 나올 이익과 혜택을 잃었다. 원고는 손해를 200파운드로 주장한다. 피고 Taylor 는 「무죄(Not Guilty)」라고 답변한다. 이로써 쟁점이 정해진다. 그리고 배심은 위와 같이 특별평결을 한다.</p>
+<p>판사들은 저마다 따로, 길게 의견을 밝혔다. 가장 아래 판사부터 시작해 위로 올라가 수석재판관(Lord Chief Justice)에서 끝났다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>「LITERARY PROPERTY」와 「real Property」.</strong> 보고자는 사건을 「문학 재산」 문제로 부르고, 원고 쪽은 출판 뒤에도 남는 「실재하는 재산」을 주장한다. 1710년 법률 본문은 권리를 「sole Right and Liberty of printing」으로 적었다(앞 면 2절). 이 사건에서 다투는 것은 그 법률 밖의 권리다.</li>
+<li><strong>피고 쪽의 「Printer」 논거.</strong> 특허(Grants)가 인쇄업자에게 주어졌다는 말은 <a href="monopolies-1624.html">독점법</a> 이전부터 있던 국왕 특권 인쇄의 역사를 가리킨다. 보고는 이 대목에서 어떤 특허인지 들지 않는다.</li>
+<li><strong>배심이 정한 손해액.</strong> 특별평결 본문(2309쪽 첫 단락)은 피고에게 책임이 있다고 법원이 판단하면 손해를 1실링, 비용을 40실링으로 정한다고 적는다. 원고가 주장한 200파운드와 견주면 상징적인 액수다. 다툼은 금액이 아니라 권리의 존부였다.</li>
+<li><strong>의견 순서.</strong> 판결은 아래 판사부터 올라가며 선고되었다. 보고에 실린 차례는 Willes, Aston, Yates, Mansfield 수석재판관이다.</li>
+</ul>
+<h2 id="willes">2. Willes — 두 질문과 결론<a class="hx" href="#willes" aria-label="‘2. Willes — 두 질문과 결론’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2311쪽)</p>
+<blockquote class="src" lang="en">
+<p>But the Term of Years secured by 8 Ann. c. 19. is expired. Therefore the Author's Title to the Copy depends upon Two Questions———</p>
+<p>1st. Whether the COPY of a Book, or literary Composition, belongs to the Author, by the COMMON LAW:</p>
+<p>2d. Whether the COMMON LAW-RIGHT of Authors to the Copies of their own Works is TAKEN AWAY by 8 Ann. c. 19.</p>
+<p>The Name, “COPY of a Book,” which has been used for Ages, as a Term to signify the SOLE Right of printing, publishing and selling, shews this Species of Property to have been long known, and to have existed in Fact and Usage, as long as the Name.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>그런데 앤 여왕 8년 제19장으로 보장된 기간은 끝났다. 그러므로 카피에 대한 저자의 권원(Title)은 두 질문에 달려 있다.</p>
+<p>첫째, 책이나 문학 저작물의 카피(COPY)가 보통법(COMMON LAW)에 따라 저자에게 속하는가.</p>
+<p>둘째, 자기 저작물의 카피에 대한 저자의 보통법상 권리(COMMON LAW-RIGHT)가 앤 여왕 8년 제19장으로 없어졌는가(TAKEN AWAY).</p>
+<p>「책의 카피(COPY of a Book)」라는 이름은 인쇄하고 출판하고 판매할 유일한(SOLE) 권리를 가리키는 말로 오랫동안 쓰여 왔다. 이것은 이런 종류의 재산이 오래전부터 알려져 있었고, 그 이름만큼 오래 사실과 관행 속에 있었음을 보여 준다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2335쪽, 난외 「V. 12 G. 2. c. 36.」)</p>
+<blockquote class="src" lang="en">
+<p>I never heard any Inconvenience objected to Literary Property, but that of enhancing the Price of Books. This Judgment will not be a Precedent in Favour of a Proprietor who is found by a Jury to have enhanced the Price. An Owner may find it worth while to give more correct and more beautiful Editions; which is an Advantage to Literature: But his Interest will prevent the Price from being unreasonable. A small Profit, in a speedy and numerous Sale, is much larger Gain, than a great Profit upon each Book in a slow Sale of a less Number.</p>
+<p>Upon these Reasons, I am of Opinion, That there is a Common-Law Right of an Author to his Copy; that it is not taken away by the Act of the 8th of Queen Ann; and that Judgment ought to be for the Plaintiff.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>문학 재산에 대해서는 책값을 올린다는 것 말고 다른 불편을 드는 것을 나는 들어 본 적이 없다. 이 판결은 값을 올렸다고 배심이 인정한(found) 소유자에게 유리한 선례가 되지 않을 것이다. 소유자는 더 정확하고 더 아름다운 판을 내는 것이 수지가 맞는다고 여길 수 있고, 그것은 학문에 이롭다. 그러나 소유자 자신의 이해(Interest)가 값이 불합리해지는 것을 막을 것이다. 빠르고 많이 팔리는 데서 얻는 작은 이윤이, 더 적은 부수가 느리게 팔리면서 권마다 얻는 큰 이윤보다 훨씬 큰 이득이다.</p>
+<p>이러한 이유로, 나는 저자에게 자기 카피에 대한 보통법상 권리(Common-Law Right)가 있고, 그것은 앤 여왕 8년 법률로 없어지지 않았으며, 판결은 원고에게 유리하게 내려져야 한다는 의견이다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>질문을 둘로 나눈 방식.</strong> Willes 는 법정 기간이 끝났다는 데서 출발해 (1) 보통법상 권리가 있는가, (2) 있다면 법률이 없앴는가로 나눈다. 5년 뒤 귀족원이 판사들에게 던진 질문 다섯 가운데 제1·3문이 이 두 질문과 같은 꼴이다(→ 도널드슨 면 2절).</li>
+<li><strong>「COPY」의 정의.</strong> Willes 는 「카피」를 인쇄·출판·판매의 유일한 권리를 가리키는 이름으로 쓰고, 이름이 오래되었다는 것을 권리가 오래되었다는 증거로 삼는다. 같은 쪽 조금 아래에서 그는 1640년 이전에 「Copy-Rights」가 있었는지는 서적상 조합·성실청·국가 문서에서만 찾을 수 있다고 쓴다(2311쪽 판면, 발췌 밖).</li>
+<li><strong>가격과 1710년 법 제4조.</strong> 난외 「V. 12 G. 2. c. 36.」은 앤 여왕법의 책값 조항(제4조)과 이어진다. Mansfield 의견의 2405쪽 난외도 「Sect. 4. now repealed (by 12 G. 2. c. 36. § 3.)」라고 적는다. 러프헤드 판 난외가 그 조항을 「12 Geo. 2. c. 36」으로 폐지되었다고 적은 것(<a href="anne-1710.html">앤 여왕법 면</a> 개요)과 같은 법을 가리킨다. 그 법의 판면은 이 면에서도 보지 않았다(미확인).</li>
+<li><strong>같은 쪽 2310 의 단서.</strong> Willes 는 이 판결이 진정한 모방·번역·축약(「bonâ fide Imitations, Translations, and Abridgments」)까지 막는 것은 아니며 그것들은 새 저작으로 볼 수 있다고 먼저 밝혀 둔다(2310쪽 판면, 발췌 밖). 권리의 범위를 복제에 묶어 두는 단서다.</li>
+</ul>
+<h2 id="aston">3. Aston — 「일반적인 문제」와 결론<a class="hx" href="#aston" aria-label="‘3. Aston — 「일반적인 문제」와 결론’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2335~2336쪽)</p>
+<blockquote class="src" lang="en">
+<p>The great Question in this Cause is a General One: “How the Common Law stands, independent of the Statute of 8 Ann. in respect to an Author's sole Right to the Copy of his Literary Productions.”</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>이 사건의 큰 문제는 일반적인 문제다. 「저자의 문학적 산물의 카피에 대한 저자의 유일한 권리(sole Right)에 관하여, 앤 여왕 8년 법률과 별개로 보통법은 어떠한가.」</p>
+</blockquote>
+<p><strong>① 원문</strong> (2354쪽)</p>
+<blockquote class="src" lang="en">
+<p>UPON THE WHOLE, I conclude, that upon every Principle of Reason, natural Justice, Morality and Common Law; upon the Evidence of the long-received Opinion of this Property, appearing in ancient Proceedings, and in Law-Cases; upon the clear Sense of the Legislature; and the Opinions of the greatest Lawyers of their Time, in the Court of Chancery, since that Statute; The RIGHT of an Author to the COPY of his Works appears to be well founded; And that the Plaintiff therefore is, upon this special Verdict, intitled to his Judgment. And I hope the Learned and Industrious will be permitted from henceforth, not only to reap the Fame, but the PROFITS of their ingenious Labours, without Interruption; to the Honour and Advantage of Themselves and their Families.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>전체를 보아 나는 이렇게 결론짓는다. 이성, 자연적 정의, 도덕과 보통법의 모든 원리에 비추어, 옛 소송절차와 법률 사건들에 나타난 이 재산에 대한 오래된 통념(long-received Opinion)의 증거에 비추어, 입법부의 분명한 뜻에 비추어, 그리고 그 법률 이후 대법관법원(Court of Chancery)에 있던 당대 가장 위대한 법률가들의 의견에 비추어, 자기 저작물의 카피(COPY)에 대한 저자의 권리(RIGHT)는 근거가 충분하다. 그러므로 원고는 이 특별평결에 따라 자기에게 유리한 판결(his Judgment)을 받을 자격이 있다. 그리고 배우고 부지런한 사람들이 이제부터는 방해받지 않고 명성(Fame)만이 아니라 그 재능 있는 노고의 이익(PROFITS)까지 거두어, 자신과 가족의 명예와 이익이 되도록 허락되기를 나는 바란다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li>Aston 은 근거를 넷으로 쌓는다. 원리(이성·자연적 정의·도덕·보통법), 오래된 통념, 입법부의 뜻, 그 법률 이후 대법관법원에 있던 당대 가장 위대한 법률가들의 의견이다. 넷째는 Mansfield 가 2399쪽에서 대법관법원의 금지명령들(Injunctions)을 「어떤 최종 명령(final Decree)과도 대등하게(equal)」 본다고 말하는 대목과 겹친다(2399쪽 판면, 발췌 M14 뒤 세 번째 단락).</li>
+<li>「입법부의 분명한 뜻」은 앤 여왕법이 보통법상 권리를 전제하고 있다는 읽기다. Yates 는 같은 법을 정반대로 읽는다(4절).</li>
+<li>결론 문장에 권리의 존속 기간을 가리키는 낱말(perpetual, for ever)은 없다. 다만 이 사건의 책은 1727~1729년에 처음 인쇄되었고(2310쪽, Willes 가 특별평결에서 옮긴 사실), 앤 여왕법의 신간 14년에 저자 생존 시 환원 14년을 더해도 이미 지난 때였다. 원고가 이겼다는 것은 법정 기간이 끝난 뒤에도 권리가 남는다는 뜻이다.</li>
+</ul>
+<h2 id="yates">4. Yates 반대의견<a class="hx" href="#yates" aria-label="‘4. Yates 반대의견’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2354쪽)</p>
+<blockquote class="src" lang="en">
+<p>MR. JUSTICE YATES was of a different Opinion from the Two Judges who had spoken before him.</p>
+<p>He said he should ever be extremely diffident of any Judgment of his own, when he had the Misfortune to dissent from Either of his Brethren: And, and after the very learned and ingenious Arguments which each of them had now delivered, he could not but feel, with particular Sensibility, the unequal Task he had now before him.</p>
+<p>He regretted too, that in so liberal a Question, so important to the Literary World, and a Question of so much Expectation, there should be any Disagreement upon this Bench. But he observed, that if he should happen to stand quite alone in the Opinion he had formed, his Sentiments would no Way affect the Authority of the Decision.</p>
+<p>Whatever his Opinion, however, might be; sitting in his judicial Capacity, he thought himself bound, both in this and in every Cause, to declare it frankly and firmly.</p>
+<p>After this very decent Preface, he spoke near Three Hours in Support of his Opinion: It cannot therefore be expected that I should give the very Words which he spoke: But I shall endeavour to convey the Substance of what he said; though not without some Injury to the Composition and Language.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>Yates 판사는 앞서 말한 두 판사와 의견이 달랐다.</p>
+<p>그는 동료 판사 누구와든 의견이 갈리는 불운을 겪을 때면 자기 판단을 언제나 몹시 자신 없어할 것이라고 말했다. 그리고, 그리고(And, and) 두 판사가 방금 내놓은 매우 학식 있고 재치 있는 논증 뒤에 자기 앞에 놓인 버거운 과제를 남다른 감회 없이 느낄 수는 없다고 했다.</p>
+<p>그는 또 이처럼 너그러운(liberal) 문제, 문학계에 이토록 중요하고 이토록 기대를 모은 문제에서 이 재판부에 의견 불일치가 생긴 것을 유감으로 여겼다. 그러나 자기가 이 의견에서 완전히 혼자 서게 되더라도 자기 견해가 결정의 권위에는 아무 영향을 주지 않을 것이라고 말했다.</p>
+<p>그러나 의견이 어떻든, 재판관의 자리에 앉은 이상 이 사건에서도 모든 사건에서도 그것을 솔직하고 단호하게 밝힐 의무가 있다고 그는 생각했다.</p>
+<p>이 매우 점잖은 서두 뒤에 그는 자기 의견을 뒷받침하며 세 시간 가까이 말했다. 그러므로 내가 그가 한 말을 그대로 옮기리라고 기대할 수는 없다. 다만 문장의 구성과 표현이 얼마간 상하는 것은 피할 수 없겠지만, 그가 말한 것의 요지(Substance)를 전하려고 애쓰겠다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2355쪽)</p>
+<blockquote class="src" lang="en">
+<p>The General Question for the Determination of the Court, is, “Whether, after a voluntary and general Publication of an Author's Works by himself, or by his Authority, the Author has a SOLE and PERPETUAL Property in that Work; so as to give him a Right to confine every subsequent Publication to himself and his Assigns for ever.”</p>
+<p>Before I enter into the particular Discussion of this Question, I will lay down One general Position; which, I apprehend, can not be on either Side disputed:—“That in all private Compositions, (I mean the Composition of private Authors, as contradistinguished from public Prerogative Copies,) the Right of Publication must for ever depend on the Claimant's Property in the Thing to be published.” Whilst the Subject of Publication continues his own exclusive Property, he will so long have the sole and perpetual Right to publish it: But whenever that Property ceases, or by any Act or Event becomes common, the Right of Publication will be equally common.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>법원이 판단할 일반적인 문제는 이것이다. 「저자 자신이 또는 그의 허락을 받아 저자의 저작물을 자발적으로, 널리 출판한 뒤에도, 저자가 그 저작물에 대해 유일하고 영구적인(SOLE and PERPETUAL) 재산을 가져서, 그 뒤의 모든 출판을 영원히 자신과 그 양수인에게 한정할 권리를 가지는가.」</p>
+<p>이 문제를 하나하나 논하기 전에 나는 어느 쪽도 다투지 못하리라고 생각하는 일반 명제 하나를 세우겠다. 「모든 사적 저작물(사적 저자의 저작물을 말하며, 공적 대권 카피(public Prerogative Copies)와 구별한다)에서 출판할 권리는 언제까지나 출판될 대상에 대한 청구인의 재산에 달려 있다.」 출판의 대상이 그 사람의 배타적 재산으로 남아 있는 동안에는 그는 그만큼 오래 그것을 출판할 유일하고 영구적인 권리를 가진다. 그러나 그 재산이 끝나거나 어떤 행위나 사건으로 공유(common)가 되면, 출판할 권리도 똑같이 공유가 된다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2356쪽)</p>
+<blockquote class="src" lang="en">
+<p>This is most certainly true. But this holds good no longer than while it is in Manuscript.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>이것은 분명히 맞다. 그러나 이것은 그것이 원고(Manuscript)로 있는 동안에만 성립한다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2394~2395쪽)</p>
+<blockquote class="src" lang="en">
+<p>THE LEGISLATURE have provided the proper Encouragements for Authors; and, at the same Time, have guarded against all these Mischiefs. To give that legislative Encouragement a liberal Construction, is my Duty as a Judge; and will ever be my own most willing Inclination. But it is equally my Duty, not only as a Judge, but as a Member of Society, and even as a Friend to the Cause of Learning, to support the Limitations of the Statute.</p>
+<p>I shall therefore conclude, in the Words of the Act of Parliament, “That the Author or Purchaser of the Copy, shall have the sole Right for the particular Term which the Statute has granted and limited; but NO LONGER:” And consequently, That the Plaintiff, who claims a perpetual and unbounded Monopoly, has NO LEGAL RIGHT to recover.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>입법부는 저자를 위한 적절한 장려책을 마련했고, 동시에 이 모든 해악을 막아 두었다. 그 입법적 장려를 너그럽게 해석하는 것은 판사로서 내 의무이고, 언제나 기꺼이 그러고 싶은 내 성향이다. 그러나 판사로서만이 아니라 사회의 일원으로서, 그리고 학문의 대의를 아끼는 사람으로서 그 법률이 정한 한계를 지키는 것도 똑같이 내 의무다.</p>
+<p>그러므로 나는 의회 법률의 말로 결론짓겠다. 「저자 또는 카피의 매수인은 그 법률이 허여하고 한정한 특정 기간 동안 유일한 권리를 가진다. 그러나 그보다 길게는 아니다(NO LONGER).」 따라서 영구적이고 무제한한 독점을 주장하는 원고에게는 배상받을 법적 권리(LEGAL RIGHT)가 없다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>보고자의 단서.</strong> M8 의 마지막 단락은 Burrow 자신의 말이다. 이 반대의견은 말 그대로가 아니라 「요지」이고, 그 뒤 의견은 다시 1인칭(「I」)으로 이어진다(2355쪽 「Before I enter」). 보고자가 요약하면서 1인칭을 썼다는 뜻이다. 「And, and after」의 중복은 판면 그대로다.</li>
+<li><strong>문제를 세우는 낱말.</strong> Yates 는 원고의 주장을 「SOLE and PERPETUAL Property」로 세운다. 다수 의견들의 결론 문장(M5·M7·M16)에는 「perpetual」이 없다. 「영구」라는 틀은 반대의견 쪽에서 온다.</li>
+<li><strong>출판 전과 출판 뒤.</strong> M10 앞 단락에서 Yates 는 원고 쪽 주장, 곧 문학 저작물은 저자가 출판하기로 마음먹을 때까지 그의 「sole Dominion」 아래 있다는 주장을 소개한다(2356쪽). 그는 이것을 받아들이되 원고 상태일 때로 한정한다. 이 경계가 <em>Donaldson</em> 의 제1·2문(출판 전 권리, 출판으로 사라지는가)으로 이어진다.</li>
+<li><strong>「the Words of the Act」.</strong> Yates 가 「의회 법률의 말」이라며 따옴표 안에 넣은 문장은 1710년 법률 문언을 그대로 옮긴 것이 아니다. 「Author or Purchaser」는 법률 제목의 말이고, 「and no longer」는 제1조에 두 번 나온다(러프헤드 판 417쪽, <a href="anne-1710.html">앤 여왕법 면</a> 2절). 「the particular Term which the Statute has granted and limited」에 가까운 말은 제1조의 「within the Times granted and limited by this Act」다. 따옴표 안의 문장은 Yates(또는 보고자)가 법률을 요약한 것이다.</li>
+<li><strong>공적 대권 카피.</strong> M9 의 괄호는 국왕 특권으로 인쇄하는 성경·법령집 같은 「Prerogative Copies」를 논의에서 뺀다. Mansfield 는 반대로 국왕의 카피에 관한 보통법이 저자에게도 그대로 미친다고 본다(2405쪽 첫 단락 등, 발췌 밖).</li>
+</ul>
+<h2 id="mansfield">5. Mansfield 수석재판관<a class="hx" href="#mansfield" aria-label="‘5. Mansfield 수석재판관’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2395쪽)</p>
+<blockquote class="src" lang="en">
+<p>LORD MANSFIELD (not intending to go into the Argument) said——</p>
+<p>THIS is the first Instance of a final Difference of Opinion in this Court, since I sat here. Every Order, Rule, Judgment, and Opinion, has hitherto been unanimous.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>Mansfield 경(논증에 들어갈 생각 없이)이 말했다.</p>
+<p>이것은 내가 이 자리에 앉은 뒤로 이 법원에서 의견이 끝내 갈린 첫 사례다. 지금까지는 모든 명령, 규칙, 판결, 의견이 만장일치였다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2398쪽, 난외 「See the Note at the End of this Case …」는 앞 단락에 붙음)</p>
+<blockquote class="src" lang="en">
+<p>From what Source, then, is the Common Law drawn, which is admitted to be so clear, in respect of the Copy before Publication?</p>
+<p>From this Argument——Because it is just, that an Author should reap the pecuniary Profits of his own Ingenuity and Labour. It is just, that Another should not use his Name, without his Consent. It is fit, that he should judge when to publish, or whether he ever will publish. It is fit he should not only choose the Time, but the Manner of Publication; how many; what Volume; what Print. It is fit, he should choose to whose Care he will trust the Accuracy and Correctness of the Impression; in whose Honesty he will confide, not to foist in Additions: With other Reasonings of the same Effect.</p>
+<p>I allow them sufficient to shew “it is agreeable to the Principles of Right and Wrong, the Fitness of Things, Convenience, and Policy, and therefore to the Common Law, to protect the Copy before Publication.”</p>
+<p>But the same Reasons hold, after the Author has published. He can reap no pecuniary Profit, if, the next Moment after his Work comes out, it may be pirated upon worse Paper and in worse Print, and in a cheaper Volume.</p>
+<p>The 8th of Queen Ann is no Answer. We are considering the Common Law, upon Principles before and independent of that Act.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>그렇다면 출판 전의 카피에 관해서는 그토록 분명하다고 인정되는 보통법을 어디에서 끌어내는가?</p>
+<p>이런 논거에서다. 저자가 자기 재능과 노동의 금전적 이익을 거두는 것은 정당하다(just). 다른 사람이 그의 동의 없이 그의 이름을 쓰지 않는 것은 정당하다. 그가 언제 출판할지, 아예 출판할지를 스스로 판단하는 것은 마땅하다(fit). 그가 시기만이 아니라 출판 방식, 곧 몇 부를, 어떤 판형으로, 어떤 활자로 낼지를 고르는 것은 마땅하다. 인쇄의 정확성과 바름을 누구의 손에 맡길지, 덧붙임을 끼워 넣지 않으리라고 누구의 정직함을 믿을지를 그가 고르는 것은 마땅하다. 같은 취지의 다른 추론들도 있다.</p>
+<p>나는 그것들이 「출판 전의 카피를 보호하는 것이 옳고 그름의 원리, 사물의 적합성, 편의와 정책에 맞고, 그러므로 보통법에 맞다」는 것을 보이기에 충분하다고 인정한다.</p>
+<p>그러나 같은 이유가 저자가 출판한 뒤에도 성립한다. 저작이 나온 다음 순간 더 나쁜 종이에, 더 나쁜 활자로, 더 싼 판형으로 해적판이 찍힐 수 있다면 그는 아무 금전적 이익도 거둘 수 없다.</p>
+<p>앤 여왕 8년 법률은 답이 되지 않는다. 우리는 그 법률보다 앞서고 그 법률과 상관없는 원리에 서서 보통법을 생각하고 있다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2399쪽)</p>
+<blockquote class="src" lang="en">
+<p>THE WHOLE then must finally resolve in this Question, “Whether it is agreeable to Natural Principles, Moral Justice and Fitness, to allow him the Copy, after Publication, as well as before.”</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>그러면 모든 것은 결국 이 문제로 모인다. 「출판 전과 마찬가지로 출판 뒤에도 그에게 카피를 허용하는 것이 자연적 원리, 도덕적 정의와 적합성에 맞는가.」</p>
+</blockquote>
+<p><strong>① 원문</strong> (2405쪽, 난외 「* 8 Ann. c. 19.」)</p>
+<blockquote class="src" lang="en">
+<p>I always thought the Objection from the Act of Parliament, the most plausible. It has generally struck, at first View. But, upon Consideration, It is, I think, impossible to imply this Act into an Abolition of the Common-Law Right, if it did exist; or into a Declaration “that no such Right ever existed.”</p>
+<p>The BILL was brought in, upon the Petition of the Proprietors, to secure their Property for ever, by Penalties; the only Way in which they thought it could be secured; having had no Experience of any other; there being no Example of an Action at Law tried, or any Idea “that a Bill would lie for an Injunction and Relief in Equity.”</p>
+<p>An Alteration was made in the Committee, to restrain the perpetual into a temporary Security.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>나는 의회 법률에서 나오는 반론이 가장 그럴듯하다고 늘 생각했다. 그것은 처음 볼 때는 대개 그렇게 와닿는다. 그러나 따져 보면, 보통법상 권리가 있었다면 이 법률을 그 권리의 폐지로, 또는 「그런 권리는 애초에 없었다」는 선언으로 읽어 내는(imply) 것은 불가능하다고 나는 생각한다.</p>
+<p>그 법안(BILL)은 소유자들의 청원에 따라, 벌칙으로써 그들의 재산을 영원히(for ever) 보장하려고 제출되었다. 그것이 그들이 생각한 유일한 보장 방법이었다. 다른 방법을 겪어 본 적이 없었기 때문이다. 보통법상 소송을 해 본 예도 없었고, 「형평법원에 소장(Bill)을 내 금지명령과 형평법상 구제를 받을 수 있다」는 생각도 없었다.</p>
+<p>위원회에서 수정이 이루어져 영구적인(perpetual) 보장이 한시적인(temporary) 보장으로 좁혀졌다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (2407쪽, 난외 「Vide ante, p. 2303.」)</p>
+<blockquote class="src" lang="en">
+<p>THEREFORE my Opinion is—“That JUDGMENT be for the PLAINTIFF.” And it must be entered as on the Day of the last Argument of this Case at the Bar.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>그러므로 내 의견은 「원고에게 유리한 판결(JUDGMENT)을 내린다」는 것이다. 그리고 그 판결은 이 사건의 마지막 법정 변론일에 내려진 것으로 등재되어야 한다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>첫 불일치.</strong> M12 바로 아래 Burrow 는 작은 활자로 주를 달았다. 이 사건, 그리고 Yates 가 다른 세 판사와 의견을 달리해 오류 영장으로 귀족원에 계속 중인 사건 하나를 빼면, 모든 규칙·명령·판결·의견이 「오늘까지」 자기가 기억하는 한 만장일치였다는 내용이다(2395쪽 난외와 각주). 「오늘까지」는 보고자가 판결 뒤에 덧붙인 말로 읽힌다. 3 대 1 이라는 숫자가 이 법원에서는 드문 일이었다는 진술이다.</li>
+<li><strong>보통법의 출처를 묻는 방식.</strong> Mansfield 는 출판 전 원고에 대한 권리가 보통법상 분명하다는 데서 출발해, 그 근거로 쓰인 이유들이 출판 뒤에도 똑같이 성립한다고 논증한다. 그가 늘어놓은 이유는 다섯 갈래다. 금전적 이익, 이름, 출판 여부·시기, 출판 방식(부수·판형·활자), 인쇄의 정확성과 덧붙임이다. 금전적 이익만 복제와 직접 이어지고, 나머지는 저자의 인격적 결정에 관한 것이다(→ 7절 현행법 대응).</li>
+<li><strong>「The 8th of Queen Ann is no Answer」.</strong> 법률은 보통법상 권리를 판단하는 데 상관이 없다는 선언이다. 그래도 그는 2405쪽에서 법률 해석으로 돌아와, 법률이 권리를 폐지했다고 읽을 수는 없다고 말한다. 2406쪽에서는 제1조의 「no longer」가 뜻에 아무것도 보태지 않는다고, 제목의 「vesting」은 제목이 한 번 읽힐 뿐 법률의 일부가 아니고 본문은 「secured」를 쓴다고, 제9조 단서의 「any Right」는 법률이 보장한 기간 말고 다른 권리를 뜻한다고 논한다(2406쪽 판면, 발췌 밖. 제9조 전사는 앞 면 7-2절).</li>
+<li><strong>입법 경위.</strong> 법안이 처음에는 「for ever」 보장을 노렸다가 위원회에서 「temporary」로 좁혀졌다는 것은 Mansfield 의 진술이다. 의회 기록과는 대조하지 않았다(미확인). 같은 Bill 이라는 낱말이 의회 법안과 형평법원 소장 두 뜻으로 잇달아 쓰인다.</li>
+<li><strong>판결 등재일.</strong> 「마지막 변론일」은 1768. 6. 7. 명령(2303쪽)을 가리키고, 난외 「Vide ante, p. 2303.」이 그 자리를 가리킨다. 그 명령은 양쪽 동의로 판결을 그 개정기의 판결로 등재하기로 정했고, 보고는 바로 아래에 Millar 가 다음 날 아침 죽었다고 적는다. 두 사실을 잇는 설명은 보고에 없다.</li>
+</ul>
+<h2 id="aftermath">6. 그 뒤 — 오류 영장과 금지명령<a class="hx" href="#aftermath" aria-label="‘6. 그 뒤 — 오류 영장과 금지명령’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2408쪽 첫 단락)</p>
+<blockquote class="src" lang="en">
+<p>A Writ of Error was afterwards brought: But the Plaintiff in Error, after assigning Errors, suffered himself to be non-pross'd. And the Lords Commissioners, after Trinity Term 1770, granted an Injunction.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>그 뒤 오류 영장(Writ of Error)이 청구되었다. 그러나 오류 청구인은 오류 사유를 제출한 뒤 소송 불수행으로 끝나게(non-pross'd) 두었다. 그리고 위원 경들(Lords Commissioners)은 1770년 삼위일체 개정기 뒤에 금지명령을 내주었다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li>이 단락은 오류 청구인의 이름도, 오류 영장을 어느 법원에 냈는지도 적지 않는다. 판결에 진 쪽은 피고 Taylor 이므로 오류 청구인은 그쪽으로 읽힌다(추정). 청구인이 절차를 진행하지 않아 이 판결은 상급심의 판단을 받지 않았다. 귀족원이 같은 문제를 판단한 것은 이 판결에 기댄 대법관법원 명령(decree)을 다툰 <em>Donaldson</em> 사건이다(같은 쪽 다음 단락, <a href="donaldson-1774.html">도널드슨 대 베킷 면</a>).</li>
+<li>「Lords Commissioners」가 무엇의 위원인지 판면은 적지 않는다. 1770년 대법관 자리가 비어 국새를 위원들이 맡았던 때로 보이나, 이 면에서 확인하지 않았다(미확인).</li>
+</ul>
+<h2 id="judges">7. 네 판사의 자리<a class="hx" href="#judges" aria-label="‘7. 네 판사의 자리’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>판사</th>
+<th>의견 쪽</th>
+<th>보통법상 권리</th>
+<th>앤 여왕법이 없앴나</th>
+<th>결론(쪽)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Willes</td>
+<td>2310~2335</td>
+<td>있다(카피라는 이름이 증거)</td>
+<td>없애지 않았다</td>
+<td>원고 승(2335)</td>
+</tr>
+<tr>
+<td>Aston</td>
+<td>2335~2354</td>
+<td>근거가 충분하다</td>
+<td>입법부의 뜻도 권리를 전제</td>
+<td>원고 승(2354)</td>
+</tr>
+<tr>
+<td>Yates</td>
+<td>2354~2395</td>
+<td>원고 상태일 때만</td>
+<td>법률이 정한 기간이 전부</td>
+<td>원고에게 법적 권리 없음(2395)</td>
+</tr>
+<tr>
+<td>Mansfield</td>
+<td>2395~2407</td>
+<td>출판 전과 같은 이유로 출판 뒤에도</td>
+<td>법률은 답이 아니고, 폐지로 읽을 수 없다</td>
+<td>원고 승(2407)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="words">8. 낱말 세기<a class="hx" href="#words" aria-label="‘8. 낱말 세기’ 절로 바로 가는 링크">#</a></h2>
+<p>이 면이 전사한 발췌 열일곱(M1~M17, 1,859 낱말) 안에서 센 값이다. 대소문자는 가리지 않고, 하이픈·공백 꼴을 함께 셌다(「Common-Law Right」「COMMON LAW-RIGHT」).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>낱말</th>
+<th>발췌 안 횟수</th>
+<th>나온 곳</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>common law right</td>
+<td>5</td>
+<td>M2 2회(변호인 주장), M4(Willes 둘째 질문), M5(Willes 결론), M15(Mansfield)</td>
+</tr>
+<tr>
+<td>literary property</td>
+<td>3</td>
+<td>M1, M2, M5</td>
+</tr>
+<tr>
+<td>copy·copies</td>
+<td>17</td>
+<td>M2~M7, M9, M11, M13, M14</td>
+</tr>
+<tr>
+<td>publication</td>
+<td>11</td>
+<td>M2, M9 5회, M13 3회, M14</td>
+</tr>
+<tr>
+<td>perpetu-(perpetual 등)</td>
+<td>4</td>
+<td>M9 2회, M11, M15</td>
+</tr>
+<tr>
+<td>copy-right</td>
+<td>0</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>「Copy-Right」 꼴은 발췌 밖에는 나온다. 판면 그림으로 확인한 것은 2311쪽 Willes 의 「Copy-Rights」와 2355쪽 Yates 의 「perpetual Copy-Right」 두 곳이다. Internet Archive 글자층 검색으로는 2306~2390쪽에서 후보가 서른세 곳 걸렸는데, 위 두 곳은 거기에 걸리지 않았다. 보고 전체의 횟수는 세지 않았다. 1710년 법률 본문에는 「copyright」가 한 번도 없었다(앞 면 1절). 60년 뒤 법정에서는 「Copy-Right」가 쟁점의 이름으로 쓰이고 있었다는 데까지가 이 판면에서 말할 수 있는 것이다.</p>
+<h2 id="myths">9. 통념 대 원문<a class="hx" href="#myths" aria-label="‘9. 통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<blockquote class="myth"></strong> 「<em>Millar v Taylor</em> 는 저자의 영구적인 보통법상 저작권을 인정했다.」</p>
+<p><strong>원문.</strong> 결론 문장들은 「Common-Law Right of an Author to his Copy」가 있고 법률이 그것을 없애지 않았다(Willes, 2335), 카피에 대한 저자의 권리는 근거가 충분하다(Aston, 2354), 원고에게 유리한 판결(Mansfield, 2407)이라고 적는다. 「perpetual」은 Yates 가 원고의 주장을 세운 말(2355)과 그의 결론(「perpetual and unbounded Monopoly」, 2395), 그리고 Mansfield 가 전한 입법 경위(2405)에 나온다. 다수 의견이 이긴 사실관계는 법정 기간이 다 지난 책이었으므로, 다수가 인정한 권리가 법정 기간에 묶이지 않는다는 결론은 판결에 들어 있다. 판결은 만장일치가 아니라 3 대 1 이었고, Mansfield 는 그것을 자기 재임 중 이 법원에서 의견이 끝내(final) 갈린 첫 사례라고 말했다(Burrow 의 주는 Yates 가 달리한 사건 하나를 더 든다). 판결은 상급심의 판단을 받지 않았다. 오류 영장이 청구되었으나 오류 청구인이 진행하지 않았기 때문이다(2408. 이 단락은 청구인의 이름과 법원을 적지 않는다).</p>
+<p><strong>그래서.</strong> 「영구적인 보통법상 저작권을 인정했다」는 요약은 결과로는 틀리지 않다. 다만 다수 의견의 낱말은 「영구」가 아니라 「출판 뒤에도」였다. 쟁점을 「영구 독점」으로 부른 것은 반대의견이다. 다수의 근거 가운데 상당 부분(이름, 출판 여부·시기, 인쇄의 정확성)은 오늘날 저작인격권이 맡는 자리다.</p>
+</blockquote>
+<h2 id="korea">10. 현행 한국법 대응<a class="hx" href="#korea" aria-label="‘10. 현행 한국법 대응’ 절로 바로 가는 링크">#</a></h2>
+<p>국가법령정보센터(law.go.kr), 2026-12-03 조회. 저작권법 법령ID 000798, MST(법령일련번호) 285693(시행 2026-10-29). 저작권법은 2027-01-01·2027-04-21 시행 예정 개정이 있다. 제11조만 2027-01-01 시행본과 같음을 확인했고, 나머지 조문은 시행예정본과 대조하지 않았다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>1769년 판면의 요소</th>
+<th>현행법</th>
+<th>같은 점 / 다른 점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「보통법상 권리」가 법률 밖에 따로 있느냐는 쟁점</td>
+<td>제10조 ② 「저작권은 저작물을 창작한 때부터 발생하며 어떠한 절차나 형식의 이행을 필요로 하지 아니한다.」</td>
+<td>현행법은 권리를 법률 안에서 창작과 함께 생기게 한다. 법률 밖의 권리를 따로 묻는 구도가 없다</td>
+</tr>
+<tr>
+<td>「multiply the Copies」(M2), 「printing, publishing and selling」(M4)</td>
+<td>제16조 「저작자는 그의 저작물을 복제할 권리를 가진다.」, 제2조 제22호(복제의 정의)</td>
+<td>「늘린다」는 행위가 복제권 자리다</td>
+</tr>
+<tr>
+<td>언제 출판할지, 아예 출판할지(M13)</td>
+<td>제11조 ① 「저작자는 그의 저작물을 공표하거나 공표하지 아니할 것을 결정할 권리를 가진다.」, 제2조 제25호 「“공표”는 저작물을 공연, 공중송신 또는 전시 그 밖의 방법으로 공중에게 공개하는 경우와 저작물을 발행하는 경우를 말한다.」</td>
+<td>Mansfield 가 보통법의 근거로 든 이유 하나가 공표권이 되었다. 1769년에는 같은 이유를 출판 뒤의 재산권 근거로 썼다</td>
+</tr>
+<tr>
+<td>동의 없이 이름을 쓰지 않을 것(M13)</td>
+<td>제12조 ① 「저작자는 저작물의 원본이나 그 복제물에 또는 저작물의 공표 매체에 그의 실명 또는 이명을 표시할 권리를 가진다.」</td>
+<td>이름 문제가 성명표시권으로 따로 섰다. 1769년의 이름 논거는 남의 이름을 쓰지 말라는 쪽이고, 현행 제12조는 자기 이름을 표시할 권리다</td>
+</tr>
+<tr>
+<td>인쇄의 정확성, 덧붙임을 끼워 넣지 않을 것(M13)</td>
+<td>제13조 ① 「저작자는 그의 저작물의 내용ㆍ형식 및 제호의 동일성을 유지할 권리를 가진다.」</td>
+<td>동일성유지권의 자리다</td>
+</tr>
+<tr>
+<td>「for the particular Term … NO LONGER」(M11), 출판 뒤에도 남는 권리(다수)</td>
+<td>제39조 ① 「저작재산권은 이 관에 특별한 규정이 있는 경우를 제외하고는 저작자가 생존하는 동안과 사망한 후 70년간 존속한다.」</td>
+<td>현행법은 기간을 둔다(Yates 쪽). 그러나 원칙(제39조 ①)은 기간을 출판일이 아니라 저작자의 생애에 묶어 1710년 법의 14년보다 훨씬 길다. 무명 저작물과 널리 알려지지 아니한 이명이 표시된 저작물(제40조 ①), 업무상저작물(제41조), 영상저작물(제42조)은 공표한 때부터 70년이다. 제40조 ① 단서·②의 예외가 있고, 제41조·제42조는 창작한 때부터 50년 안에 공표되지 않으면 창작한 때부터 70년이다</td>
+</tr>
+<tr>
+<td>진정한 모방·번역·축약은 새 저작(Willes, 2310)</td>
+<td>제35조의5 ① 「제23조부터 제35조의4까지, 제101조의3부터 제101조의5까지의 경우 외에 저작물의 일반적인 이용 방법과 충돌하지 아니하고 저작자의 정당한 이익을 부당하게 해치지 아니하는 경우에는 저작물을 이용할 수 있다.」</td>
+<td>1769년의 단서는 권리 범위의 문제였고, 현행법은 권리를 넓게 두고 제한 조항으로 푼다. 번역은 지금은 2차적저작물작성권(제22조, 이 면에서 조회 안 함) 대상이다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="limits">한계 및 반론<a class="hx" href="#limits" aria-label="‘한계 및 반론’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li>105쪽 보고에서 열일곱 곳만 전사했다. 판사들의 역사 논증(성실청 법령, 서적상 조합, 대법관법원 금지명령 사례), 대권 카피 논의, Yates 의견 본론은 읽지 않았다.</li>
+<li>보고는 Burrow 한 사람의 기록이다. Yates 의견은 보고자 스스로 「요지」라고 밝혔다. 다른 보고(English Reports 98권 재수록, 당시 신문·팸플릿)와는 대조하지 않았다.</li>
+<li>직역은 작성자가 판면에서 새로 했다. Primary Sources on Copyright 의 전사·해설, English Reports, 현대 판례집·교과서의 문장은 보지 않고 썼다.</li>
+<li>「Copy-Right」의 보고 전체 횟수, 다수 의견 본문의 「perpetual」 횟수는 세지 않았다.</li>
+</ul>
+<h2 id="related">함께 읽을 면<a class="hx" href="#related" aria-label="‘함께 읽을 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="us-copyright-1790.html">미국 1790년 저작권법</a> — 1845년 법령집 편자 각주가 전하는 미국 쪽의 답(제정법이 권리를 「만들었다」), 미간행 원고 조항(제6조)</li>
+<li><a href="donaldson-1774.html">도널드슨 대 베킷</a> — 같은 권 2408쪽부터 이어지는 귀족원 사건. 다섯 질문과 판사 열한 명의 답</li>
+<li><a href="anne-1710.html">앤 여왕법</a> — 이 사건이 다투는 법률. 제1조 「no longer」, 제4조 책값, 제9조 대학 단서</li>
+<li><a href="monopolies-1624.html">독점법</a> — 특허 쪽 법정 기간의 짝</li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>검증 완료</strong>
+- 판면: James Burrow, 『Reports of Cases Adjudged in the Court of King's Bench … Volume the Fourth』(London: Edward Brooke, 1776 — 표제면 PDF 1면으로 확인) 2303~2311쪽, 2335~2336쪽, 2354~2356쪽, 2394~2399쪽, 2405~2408쪽. PDF 393~498면. Internet Archive 항목 <code>bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4</code>(마이크로필름 스캔, 2023 공개)에서 2026-11-26 받음. 메타데이터에 <code>licenseurl</code>·<code>rights</code> 없음, PDF 문서 정보 keywords 는 이 항목 자신의 주소뿐
+- 날짜의 요일(1767. 6. 30. 화, 1768. 6. 7. 화, 1769. 2. 7. 화, 1769. 4. 20. 목): 그레고리력 계산
+- 전사·줄 번호·낱말 세기·주석은 판면 그림과 한 번 더 따로 대조했고, 짚인 곳은 판면을 다시 열어 확인한 뒤 고쳤다.
+- 저작권법(MST 285693) 제2조 제22호·제25호, 제10조 ②, 제11조 ①, 제12조 ①, 제13조 ①, 제16조, 제35조의5 ①, 제39조 ①: 국가법령정보센터(law.go.kr) 조회, 2026-12-03. 제40조 ①·제41조·제42조: 같은 방법, 같은 날</p>
+<p><strong>미확인</strong>
+- English Reports 98권 201쪽 재수록, 같은 권 1790년 판의 쪽
+- 2405쪽의 입법 경위(법안이 「for ever」에서 위원회 수정으로 「temporary」가 되었다는 진술)를 의회 기록과 대조하는 일
+- 「12 G. 2. c. 36. § 3」의 내용(2335·2405쪽 난외가 가리키는 법)
+- 「Lords Commissioners」(2408쪽)가 국새 위원인지
+- 보고 전체에서 「Copy-Right」「perpetual」의 횟수
+- 직역 전체: 작성자 초역, 다른 번역과 대조 안 함</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="anne-1710.html"><small>앞 면</small>1710년 앤 여왕법</a><a rel="next" href="donaldson-1774.html"><small>다음 면</small>도널드슨 대 베킷</a></nav></main>
+<footer>원전으로 읽는 지식재산 제도사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Intellectual-Property-in-the-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a><br><a href="method.html#license">글 CC BY-NC 4.0 · 코드 MIT · 인용한 공유 문언과 판면은 이 라이선스의 대상이 아니다</a></footer>
+<script>(function(){var k="ipo-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

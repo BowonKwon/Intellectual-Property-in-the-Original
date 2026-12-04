@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>베네치아 1474년 발명자법 — 원전으로 읽는 지식재산 제도사</title><meta name="description" content="베네치아 원로원이 1474년 3월 19일 가결한 발명자 보호 의결을 원본 필사 그림에서 판독해 옮겨 적고 우리말로 옮겨, 「세계 최초의 특허법」이라는 통념과 맞대 본다.">
+<script>(function(){var k="ipo-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#7a4a2a;--accent2:#285f86;--mark:#1d1f24;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.sub{color:var(--fg2);font-style:italic;margin:.1rem 0 .4rem;max-width:76ch}.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .mk-orig{fill:var(--mark)}svg .mk-ed{fill:var(--card);stroke:var(--mark);stroke-width:1.6}
+svg g.m:hover .mk-orig{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-ed{stroke:var(--accent)}
+blockquote.src{font-family:"Noto Serif KR","Source Serif 4",Georgia,serif;font-size:1rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);overflow-wrap:anywhere}blockquote.src p{margin:.35rem 0}
+pre.src{font-family:"Noto Sans Mono","DejaVu Sans Mono",Consolas,"Courier New",monospace;font-size:.86rem;line-height:1.6;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:.6rem 0 1rem;overflow-x:auto;white-space:pre;max-width:100%;-webkit-overflow-scrolling:touch}pre.src code{background:none;padding:0;font-size:inherit;overflow-wrap:normal;word-break:normal}
+blockquote.myth{border-left-color:var(--accent2);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);font-family:var(--body)}blockquote.myth p{margin:.45rem 0}
+code{overflow-wrap:anywhere}
+.meta dd a{overflow-wrap:anywhere}
+#mt td.pg{min-width:7.5em;max-width:11em}#mt td.my{min-width:12em;max-width:20em}#mt td.so{min-width:22em;line-height:1.65}
+@media(max-width:640px){.wrap.mt{overflow-x:visible;padding:0 .7rem}#mt thead{display:none}#mt,#mt tbody,#mt tr,#mt td{display:block;width:auto;min-width:0;max-width:none}#mt tr{padding:.7rem 0;border-bottom:1px solid var(--line)}#mt tr:last-child{border-bottom:0}#mt td,#mt td.pg,#mt td.my,#mt td.so{border:0;padding:.15rem 0;min-width:0;max-width:none}#mt td.pg{font-weight:600}#mt td.my{font-weight:600;color:var(--fg)}#mt tbody tr:nth-child(even){background:none}}
+footer a{color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 지식재산 제도사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/venice-1474.html">English</a></div></header>
+<main><p class="eyebrow">9면 가운데 1번째</p><h1>베네치아 발명자법 강독 — 1474. 3. 19. 원로원 의결 (ASV, Senato Terra, reg. 7, c. 32r)</h1><dl class="meta"><dt>원전의 날짜</dt><dd>1474-03-19</dd><dt>기준판</dt><dd>ASV, Senato, Deliberazioni, Terra, reg. 7, c. 32r(필사 원본, 판독은 위키미디어 공용 그림)</dd><dt>판면 사본</dt><dd><a href="https://commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png">commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png</a></dd><dt>원본 소장처</dt><dd><a href="https://asve.arianna4.cloud/patrimonio/19cba899-29b6-4558-b04c-2be3c91d92f9/7-senato-deliberazioni-terra-registri-1473-1477">asve.arianna4.cloud/patrimonio/19cba899-29b6-4558-b04c-2be3c91d92f9/7-senato-deliberazioni-terra-registri-1473-1477</a></dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd>베네치아 원로원이 1474년 3월 19일 가결한 발명자 보호 의결을 원본 필사 그림에서 판독해 옮겨 적고 우리말로 옮겨, 「세계 최초의 특허법」이라는 통념과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>이 도시에서, 우리 영토 안에서 전에 만들어진 적이 없는 새 고안물을 만드는 누구에게나 적용되는 일반 규칙이다. 쓸 수 있게 완성하면 코문 감독관 관청에 신고해야 하고, 다른 사람은 10년까지 우리의 어느 땅과 장소에서든 작자의 동의와 허락 없이 그것을 본떠 만들지 못한다. 그래도 만들면 작자는 그를 이 도시의 어느 관청에든 소환할 수 있고, 관청은 그에게 작자에게 100두카트를 치르게 하며 고안물은 파기된다. 표결은 찬성 116, 반대 10, 「확신 없음」 3이다. 「특권」「특허장」이라는 낱말과 심사·명세서는 없다.</dd><dt>조심할 것</dt><dd>1900년 이전에 인쇄된 판을 찾지 못해 15세기 필사 원본을 직접 읽었고, 13행을 비롯한 몇 자리는 판독을 유보했다. 「처음」이라는 판단은 이 면이 확인한 것이 아니다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>9면 가운데 1번째</small></summary><ol><li><a href="venice-1474.html" aria-current="page">1. 베네치아 1474년 발명자법</a> <small>지금 읽는 면</small></li><li><a href="monopolies-1624.html">2. 1624년 독점법</a></li><li><a href="anne-1710.html">3. 1710년 앤 여왕법</a></li><li><a href="millar-1769.html">4. 밀러 대 테일러</a></li><li><a href="donaldson-1774.html">5. 도널드슨 대 베킷</a></li><li><a href="us-patent-1790.html">6. 미국 헌법 지식재산 조항과 1790년 특허법</a></li><li><a href="us-copyright-1790.html">7. 미국 1790년 저작권법</a></li><li><a href="france-patent-1791.html">8. 프랑스 1791년 발명 특허 법률</a></li><li><a href="france-copyright-1793.html">9. 프랑스 1793년 저작권 법령</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#diplomatic">1. 원문 — 외교판 (줄 번호는 판면 줄)</a></li><li><a href="#expanded">2. 풀어 쓴 판</a></li><li><a href="#translation">3. 직역</a></li><li><a href="#words">4. 낱말 주석</a></li><li><a href="#structure">5. 짜임</a></li><li><a href="#compare">6. 1624년 독점법 제6조와 견줌</a></li><li><a href="#myths">7. 통념 대 원문</a></li><li><a href="#korea">8. 현행 한국 특허법 대응</a></li><li><a href="#images">9. 원본과 이미지</a></li><li><a href="#publication">10. 간행 이력</a></li><li><a href="#date">11. 날짜</a></li><li><a href="#limits">한계 및 반론</a></li><li><a href="#related">함께 읽을 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p>베네치아 원로원이 1474년 3월 19일 가결한 발명자 보호 의결을 원본 필사 그림에서 판독해 외교판 전사·풀어 쓴 판·우리 직역·낱말 주석·현행 한국 특허법 대응을 붙였다.</p>
+<p><strong>왜 원본에서 직접 읽었나.</strong> 이 의결은 1900년 이전에 인쇄된 판을 찾지 못했다(아래 「간행 이력」). 이 사이트는 기준판을 공식 간행 판면이나 1900년 이전 판면으로 한정하므로, 남은 길은 베네치아 국립문서고(ASV) 원본 그림이었다. 두 판독자가 서로의 결과와 기존 전사를 보지 않고 따로 읽은 뒤 줄마다 맞대고, 갈린 자리를 그림으로 다시 보아 정했다. 기존 전사(PSoC, Schippel 1989)는 판독을 정한 뒤에 차이만 대조했다.</p>
+<p><strong>그림.</strong> 이 면은 판면 그림을 싣지 않고 링크만 둔다. 원본은 아래 「원본과 이미지」의 ASV 열람 시스템과 위키미디어 공용에서 볼 수 있다.</p>
+<h3 id="rules">전사 규칙<a class="hx" href="#rules" aria-label="‘전사 규칙’ 절로 바로 가는 링크">#</a></h3>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>판면</th>
+<th>전사</th>
+<th>읽기</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>긴 s(ſ)</td>
+<td><code>s</code></td>
+<td>s</td>
+</tr>
+<tr>
+<td>u·v</td>
+<td>판면 꼴대로</td>
+<td>낱말 첫머리는 대개 v 꼴(viste, vsar), 안쪽은 u 꼴(prouisto)</td>
+</tr>
+<tr>
+<td>낱말 끝 긴 꼬리 i</td>
+<td><code>j</code></td>
+<td>i (artificij, Martij)</td>
+</tr>
+<tr>
+<td>아래로 길게 내리는 큰 I</td>
+<td><code>I</code></td>
+<td>I (Ingegni, Inuentor, ne I suo)</td>
+</tr>
+<tr>
+<td>모음 위 가로획</td>
+<td><code>ĩ</code> <code>ō</code> <code>ā</code> <code>ē</code></td>
+<td>in, on, an, en (ĩ = in, nō = non, āni = anni)</td>
+</tr>
+<tr>
+<td>낱말 위 가로획</td>
+<td>둘째 글자에 ̄ — <code>nr̄o</code> <code>dn̄io</code></td>
+<td>nostro, dominio</td>
+</tr>
+<tr>
+<td>p 내리긋기를 가로지르는 획</td>
+<td><code>ꝑ</code></td>
+<td>per (ꝑ la, ꝑfection, ꝑo = però)</td>
+</tr>
+<tr>
+<td>9 꼴 머리 기호</td>
+<td><code>ꝯ</code></td>
+<td>con- (ꝯseio)</td>
+</tr>
+<tr>
+<td>낱말 끝·위 갈고리</td>
+<td><code>'</code></td>
+<td>뒤를 줄임 (mil', duc', ex'citar)</td>
+</tr>
+<tr>
+<td>z 꼴 기호 · 7 꼴 기호</td>
+<td><code>ȝ</code> · <code>⁊</code></td>
+<td>앞 낱말 끝 줄임 · et</td>
+</tr>
+<tr>
+<td>&amp; 꼴 기호</td>
+<td><code>&amp;</code></td>
+<td>두 자리(5·11행). 모양은 &amp; 이나 문장은 de 를 요구한다 — 주석 참조</td>
+</tr>
+<tr>
+<td>이름 앞 기호</td>
+<td><code>ß</code></td>
+<td>정체 미확정. ser(경칭) 후보</td>
+</tr>
+<tr>
+<td>사선 · 점 · 줄 채움 가로선</td>
+<td><code>/</code> · <code>·</code> · <code>——</code></td>
+<td>판면의 구두점과 빈자리 메움선</td>
+</tr>
+<tr>
+<td>의심스러운 글자 · 읽히지 않는 글자</td>
+<td><code>[x?]</code> · <code>[?]</code></td>
+<td></td>
+</tr>
+<tr>
+<td>풀어 쓴 판의 각괄호</td>
+<td><code>[ ]</code></td>
+<td>줄임을 푼 글자. 판면에 없다</td>
+</tr>
+</tbody>
+</table></div>
+<p>띄어쓰기는 판면대로 두었다(ala, chel, lhonor, achadaun).</p>
+<h2 id="diplomatic">1. 원문 — 외교판 (줄 번호는 판면 줄)<a class="hx" href="#diplomatic" aria-label="‘1. 원문 — 외교판 (줄 번호는 판면 줄)’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>머리</strong></p>
+<pre class="src" lang="it" tabindex="0"><code>Mcccclxxiiij · die xviiij Martij ·                                ·32·
+</code></pre>
+<p>1474년 3월 19일(MCCCCLXXIIII die XVIIII Martij). 오른쪽 위 「32」는 엽 번호다. 두 판독 모두 c 넷, iiij(짧은 획 셋 + 긴 j), xviiij 를 획 수로 세어 같게 읽었다.</p>
+<p><strong>왼쪽 난외 — 발의자 명단</strong></p>
+<pre class="src" lang="it" tabindex="0"><code>Sap̄ Consilij · vȝ ·
+ß Marcus Cor[?] mil'
+ß Ludouicus fuscar doctor
+ß paulus Maurocen[o?]
+ß B̄nardus Iustin[?] mil'
+ß Vital' lando doctȝ ⁊ mil' ·
+ß ——
+Sap̄ t're firme ·
+ß Antoni' de priolis
+ß Lodouicus faletro
+ß Zachar' Barbaro mil'
+ß B̄ndictus triuisano ·
+</code></pre>
+<p>인명은 판독 유보를 허용했다. 「Cor」 위 곡선이 줄임 표시인지 윗줄 j 의 꼬리인지, 「Maurocen」 끝 글자가 머리글자 E 의 획에 덮였는지, 「Iustin」 뒤 줄임이 있는지는 그림으로 가리지 못했다. 다섯째 이름은 한 판독이 B̄nardus(Ber- 생략), 다른 판독이 Biazdus 로 읽어 갈렸고, 뒤의 판면 점검은 B[i?]ardus 를 낮은 확신으로 냈다. 같은 점검이 Cōr·Mauroceno·Iustin' 을 중간 확신 후보로 냈으나 그림으로 굳히지 못해 유보를 그대로 둔다. 이름 없이 기호만 있는 줄(일곱째)이 하나 있고, 기호 오른쪽에 작은 갈고리로 시작하는 가는 가로선이 이어진다(채움선으로 보아 <code>——</code>). 여덟째 줄 「firme」 위로 넓은 가로획이 따로 그어져 있다. firme 는 다 쓴 낱말이라 줄임으로 보지 않았고 전사에 넣지 않았다(장식인지 줄임인지 미확정). 명단 아래 여백의 큰 십자와 옅은 ✗ 표시는 글자가 아니어서 전사하지 않았다.</p>
+<p><strong>본문</strong></p>
+<pre class="src" lang="it" tabindex="0"><code>1   El Sono ĩ questa Cita / et anche ala zornada / ꝑ la grandeza —— et bonta soa
+2   Concorre homeni da diuerse bande / et accutissimi Ingegni / apti ad excogitar
+3   et trouar varij Ingegnosi artificij · Et sel fosse prouisto / che le opere et artificij
+4   trouade da loro · altri viste che le hauesseno / nō podesseno farle / e tuor lhonor
+5   suo / Simel homeni exercitariano lingegno / troueriano / et fariano &amp; le chosse /
+6   che sariano de nō picola vtilita et beneficio al stado nr̄o · Pero L andara parte
+7   Che ꝑ auctorita de questo ꝯseio / chadaun che fara ĩ questa Cita algun nuouo
+8   et Ingegnoso artificio / nō facto ꝑauāti nel dn̄io nr̄o / Reducto chel sara —— a
+9   ꝑfection / Siche el se possi vsar / et exercitar / sia tegnudo darlo ĩ nota al officio
+10  di nr̄i prouededori de Cōmun · Siando prohibito a chadaun altro ĩ alguna terra
+11  e luogo nr̄o / far algun altro artificio / ad Imagine et similitudine &amp; quello / senza
+12  consentimēto et licentia del auctor fino ad āni ·x· Et tamen se algun el fesse /
+13  L auctor et Inuentor predicto / hab[i?]a liberta poderlo citar achadaun officio de
+14  questa Cita / dalqual officio / el dicto / che hauesse cotrafacto / Sia astreto —— apagarli
+15  duc' Cento / et lartificio / subito sia desfacto · Siando ꝑo ĩ liberta —— de la nr̄a Signor' /
+16  ad ogni suo piaxer / tuor et vsar ne I suo bisogni chadaun di di[c?]ti artificij / et
+17  Instrumēti / Cum questa ꝑo condition / che altri cha —— I auctori nō li possi ex'citar ·
+</code></pre>
+<p><strong>표결</strong></p>
+<pre class="src" lang="it" tabindex="0"><code>de parte —— 116        nonsinc' —— 3
+de non   —— 10
+</code></pre>
+<p><strong>판독 주의.</strong></p>
+<ul>
+<li><strong>5·11행의 &amp; 꼴.</strong> 두 판독 모두 모양을 &amp; 로 읽었다. 이 손은 본문에서 et 를 열일곱 번(Et 포함) 글자로 쓰고 &amp; 는 이 두 자리에만 쓴다. 같은 손의 d(「ad」)와는 꼴이 다르다. 그런데 문장은 「fariano de le chosse」(…것들을 만들 것이다), 「ad imagine et similitudine de quello」(그것을 본떠)로 읽어야 선다. 기존 전사 둘(PSoC, Schippel)도 이 자리를 de·di 로 옮긴다. 외교판은 &amp;, 풀어 쓴 판과 직역은 de 로 두었다.</li>
+<li><strong>13행 「hab[i?]a」.</strong> 따로 한 두 판독은 처음에 habra(미래)로 읽었다. 기존 전사 둘은 habia(접속법)다. 그 차이를 보고 b 뒤 글자를 같은 손의 「prohibito」「bisogni」(b+i), 「liberta」「Barbaro」(r)와 나란히 다시 보았다. 이 손의 r 은 z 꼴(위 가로 → 왼쪽 아래 사선 → 아래 가로)이고 가로폭이 넓다. 이 글자는 b 몸통에서 오른쪽 위로 솟았다가 거꾸로 꺾여 내려와 a 에 이어진다. 폭이 좁고, 「bisogni」「prohibito」의 b 다음 i 와 가깝다. 다만 r 의 비교 글자(liberta·Barbaro)는 b 다음 자리가 아니어서 habra 도 남는다. 그래서 i 쪽으로 기울여 유보로 적었다. 대조층을 근거로만 바꾸지 않고 비교 글자로 바꾼 것이다. 뜻은 어느 쪽이든 「…할 자유를 가진다」다.</li>
+<li><strong>16행 「ne I suo」.</strong> 「ne」와 「suo」 사이의 아래로 긴 글자는 17행 「cha —— I auctori」의 I 와 같은 꼴이다(한 판독자는 처음에 홑 긴 s 로 보았다가 다른 판독을 그림으로 확인하고 고쳤다). 「ne i suo bisogni」(그 필요에). 「suo」 뒤에 i 획은 없다 — 기존 전사의 「suoi」는 정규화로 보인다.</li>
+<li><strong>17행 「ex'citar」.</strong> x 오른쪽 위에서 x 높이 위로 말려 올라가는 갈고리를 줄임 표시로 본다(그림으로 확인). 9행에는 「exercitar」를 다 썼다.</li>
+<li><strong>16행 「di[c?]ti」.</strong> c 의 몸통인지 이음 획인지 가리지 못했다. 뜻은 「위의」로 같다.</li>
+<li><strong>2행 「accutissimi」.</strong> a 와 u 사이에 꼭대기가 이어진 열린 곡선(c)이 둘 있다. 따로 한 두 판독은 c 하나로 읽었고, 뒤의 판면 점검이 짚은 것을 그림으로 다시 보고 고쳤다. 풀어 쓴 판도 판면 철자를 따른다(뜻은 acutissimi, 「매우 날카로운」).</li>
+<li><strong>6행 「Pero」.</strong> 머리에 긴 세로 줄기가 둘 서고 오른쪽 줄기에 둥근 몸통이 붙는다. 같은 줄 끝 「parte」의 p(줄기 하나)와 다르므로 대문자 P 로 읽었다. 왼쪽 줄기가 따로 그은 문단 표시일 가능성은 가리지 못했다. p 를 가로지르는 줄임 획은 없다.</li>
+<li><strong>14행 「cotrafacto」.</strong> o 위에 줄임 획이 보이지 않는다(4배 확대로 확인). 뜻은 contrafacto(본떠 만든)이지만 판면에는 n 도 줄임 표시도 없으므로 풀어 쓴 판에서도 cotrafacto 로 두었다.</li>
+<li><strong>판정하지 못한 가는 획.</strong> 7행 「questa」와 「Cita」 사이, 8행 「sara」 뒤, 12행 「auctor」와 「fino」 사이, 17행 「cha」 뒤의 가는 획은 채움선인지 앞 글자의 끌어 쓴 꼬리인지 가리지 못했다. 8·17행은 처음 판독대로 <code>——</code> 로 둔다. 11행 「senza」 오른쪽 바깥의 적갈색 세로획은 본문 잉크와 색이 달라 바깥 표식으로 보고 전사하지 않았다.</li>
+<li><strong>6행 「sariano」.</strong> 첫 글자에 f 의 가로대가 없다(5행 「fariano」, 8행 「facto」와 비교). 「…일 것들」.</li>
+<li><strong>잉크.</strong> 1행 「Cita」「soa」, 6행 「al」, 15행 「Signor'」, 난외 「doctor」「faletro」가 둘레보다 옅다. 다시 붓을 적신 차이인지 뒤에 써 넣은 것인지는 그림으로 가리지 못한다.</li>
+</ul>
+<h2 id="expanded">2. 풀어 쓴 판<a class="hx" href="#expanded" aria-label="‘2. 풀어 쓴 판’ 절로 바로 가는 링크">#</a></h2>
+<blockquote class="src" lang="it">
+<p>El sono in questa Cita, et anche ala zornada per la grandeza et bonta soa concorre homeni da diuerse bande, et accutissimi ingegni, apti ad excogitar et trouar varij ingegnosi artificij. Et sel fosse prouisto, che le opere et artificij trouade da loro, altri viste che le hauesseno, non podesseno farle e tuor lhonor suo, simel homeni exercitariano lingegno, troueriano, et fariano [de] le chosse, che sariano de non picola vtilita et beneficio al stado nostro. Pero landara parte, che per auctorita de questo conseio chadaun che fara in questa Cita algun nuouo et ingegnoso artificio, non facto per auanti nel dominio nostro, reducto chel sara a perfection, siche el se possi vsar et exercitar, sia tegnudo darlo in nota al officio di nostri prouededori de Co[m]mun. Siando prohibito a chadaun altro in alguna terra e luogo nostro far algun altro artificio ad imagine et similitudine [de] quello, senza consentimento et licentia del auctor, fino ad anni x. Et tamen se algun el fesse, lauctor et inuentor predicto hab[i?]a liberta poderlo citar a chadaun officio de questa Cita, dalqual officio el dicto, che hauesse cotrafacto, sia astreto a pagarli duc[ati] cento, et lartificio subito sia desfacto. Siando pero in liberta de la nostra Signor[ia] ad ogni suo piaxer tuor et vsar ne i suo bisogni chadaun di di[c?]ti artificij et instrumenti, cum questa pero condition, che altri cha i auctori non li possi ex[er]citar.</p>
+</blockquote>
+<p>난외: Sap[ientes] Consilij, v[idelicet] … Sap[ientes] t[er]re firme … 표결: de parte 116, de non 10, non sinc[eri] 3.</p>
+<h2 id="translation">3. 직역<a class="hx" href="#translation" aria-label="‘3. 직역’ 절로 바로 가는 링크">#</a></h2>
+<blockquote>
+<p><strong>[전문 이유]</strong> 이 도시에는, 그리고 그 위대함과 훌륭함 때문에 날마다, 여러 지방에서 사람들이 모여들고, 갖가지 재치 있는 고안물(artificij)을 궁리해 내고 찾아낼 능력을 갖춘 매우 날카로운 재능(ingegni)들도 [모여든다]. 그리고 그들이 찾아낸 작품과 고안물을 다른 사람들이 보고 나서 그것을 만들어 만든 이의 명예를 가져갈 수 없도록 대비해 둔다면, 그러한 사람들은 재능을 부려 찾아내고, 우리 국가에 적지 않은 쓸모와 이익이 될 것들을 만들 것이다.</p>
+<p><strong>[처분]</strong> 그러므로 다음 의안(parte)이 나아간다. 이 평의회의 권위로, 이 도시에서 새롭고 재치 있는 고안물, 곧 우리 영토 안에서 이전에 만들어진 적이 없는 것을 만드는 사람은 누구든지, 그것을 쓰고 부릴 수 있도록 완성에 이르게 한 때에는, 그것을 우리 코문 감독관(prouededori de Comun) 관청에 신고(darlo in nota)할 의무를 진다.</p>
+<p><strong>[보호]</strong> 다른 누구에게도, 우리의 어느 땅과 장소에서든, 작자(auctor)의 동의와 허락 없이 그것을 본뜨고 닮게 다른 고안물을 만드는 것이 10년까지 금지된다.</p>
+<p><strong>[제재]</strong> 그럼에도 누군가 그렇게(본떠) 만든다면, 앞서 말한 작자이자 발명자(inuentor)는 이 도시의 어느 관청에든 그를 소환할 자유를 가지며(habia/habrà), 그 관청은 본떠 만든 그 사람이 그(작자)에게 100두카트를 치르도록 강제하고, 그 고안물은 곧바로 파기되어야 한다.</p>
+<p><strong>[정부 유보]</strong> 다만 우리 시뇨리아(Signoria)는 언제든 마음 내키는 대로 위 고안물과 기구 어느 것이든 그 필요에 가져다 쓸 자유를 가진다. 이때에도 작자들 말고 다른 사람은 그것을 부리지 못한다는 조건으로 한다.</p>
+<p><strong>[표결]</strong> 찬성 116, 반대 10, 「확신 없음」(non sinceri) 3.</p>
+</blockquote>
+<p>[ ] 안의 구분 이름과 [모여든다]는 판면에 없고 직역자가 붙였다. 판면은 한 문단이다. 첫 문장은 「El sono … concorre …」로 짜임이 느슨해, 「모여든다」의 주어를 사람들과 재능들 둘 다로 읽었다. 4~5행의 「lhonor suo」는 앞의 작품·고안물을 찾아낸 쪽의 명예다. 12행 「el fesse」의 el 은 앞에서 금지한 모방 제작을 받는다. 15행 「sia desfacto」는 수동 명령이라 누가 부수는지 적혀 있지 않다. 7행 「chadaun che fara ĩ questa Cita」(이 도시에서 … 만드는 누구든지)의 「ĩ questa Cita」는 관계절 안에서 동사 fara 바로 뒤에 놓여 만드는 곳을 말한다. 만드는 사람이 이 도시에 살아야 한다거나 시민이어야 한다는 요건은 문언에 없다. 17행 「che altri cha —— I auctori nō li possi ex'citar」(작자들 말고 다른 사람은 그것을 부리지 못한다)는 바로 앞 시뇨리아의 사용 자유에 붙은 조건이고, 「작자들 말고 다른 사람」에서 정부 쪽 사람을 빼지 않는다. 그래서 정부가 가져다 쓸 때에도 부리는 사람은 작자라고 읽었다. 정부 밖 사람이 영토 안에서 작자의 허락 없이 본떠 만드는 것은 10~12행의 모방 금지가 10년까지 따로 막는다. 다만 이 조건이 정부 밖 사람을 겨냥한 것이라고 읽을 여지도 있고, 「부린다(exercitar)」가 운용만인지 제작까지인지, 작자에게 보수를 주는지는 문언에 없다.</p>
+<h2 id="words">4. 낱말 주석<a class="hx" href="#words" aria-label="‘4. 낱말 주석’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>artificio / artificij.</strong> 본문에 여섯 번 나온다(3행 둘, 8·11·15·16행). 「기술로 만든 것」, 곧 장치와 그 만드는 법을 아우르는 말이라 「고안물」로 옮겼다. 16~17행에서는 「artificij et instrumenti」(고안물과 기구)로 짝지어 나온다. 「발명(invenzione)」이라는 명사는 없다.</li>
+<li><strong>ingegno / ingegnoso.</strong> 네 번(2·3·5·8행). 「재능」과 「재치 있는」. 보호 대상(artificio)과 그 원천(ingegno)을 같은 뿌리로 묶는다. 영어 engine·ingenious 와 같은 뿌리다.</li>
+<li><strong>auctor et inuentor.</strong> 「작자」가 세 번(12·13·17행), 「발명자」는 13행 한 번뿐이고 거기서도 「auctor et inuentor」로 짝지어 나온다. 동의와 허락을 주는 사람(12행), 정부 사용 때 부리는 사람(17행)이 모두 auctor 다. 1624년 독점법의 「true and first Inventor」와 견주면, 이 의결의 기본 낱말은 발명자가 아니라 작자다.</li>
+<li><strong>parte / l'andara parte.</strong> parte 는 원로원에 올린 의안이자 가결된 의결이다. Schippel 1989 도 이 의결을 베네치아에서 「«Parte»」라 불렀다고 적는다(7쪽 I.2) 🟡. 「l'andara parte」(의안이 나아간다)는 의결 본문의 시작을 알리는 문구로 읽었다. 같은 등록부의 다른 의결과 대조하지는 않았다(미확인).</li>
+<li><strong>conseio(ꝯseio).</strong> 「평의회」. 등록부가 원로원(Senato) 것이므로 원로원을 가리킨다고 읽었다.</li>
+<li><strong>darlo in nota.</strong> 「기록에 올리도록 주다」 → 「신고하다」. 무엇을 적어 내는지(설명·모형·이름)는 문언에 없다.</li>
+<li><strong>prouededori de Comun.</strong> 베네치아 관청 이름. 「코문 감독관」으로 옮겼다. 직무는 이 면에서 확인하지 않았다(미확인).</li>
+<li><strong>non facto per auanti nel dominio nostro.</strong> 「우리 영토 안에서 이전에 만들어진 적이 없는」. 신규성의 기준이 <strong>영토 안에서 만들어졌는가</strong>다. 영토 밖에서 알려진 기술을 들여와도 이 문언으로는 막히지 않는다.</li>
+<li><strong>reducto chel sara a perfection, siche el se possi vsar et exercitar.</strong> 「쓰고 부릴 수 있도록 완성에 이르게 한 때」. 구상이 아니라 실제로 작동하는 단계를 요구한다. 신고 의무가 생기는 때이기도 하다.</li>
+<li><strong>ad imagine et similitudine.</strong> 「본뜨고 닮게」. 똑같은 복제뿐 아니라 닮은 것까지 금지 범위에 넣는다.</li>
+<li><strong>fino ad anni x.</strong> 「10년까지」. 언제부터 세는지(완성·신고·의결일)는 적혀 있지 않다.</li>
+<li><strong>citar a chadaun officio.</strong> 「어느 관청에든 소환한다」. 특정 법원을 지정하지 않는다.</li>
+<li><strong>pagarli duc[ati] cento.</strong> li 는 작자를 받는다 — 100두카트는 작자에게 치르는 돈이다. 손해의 크기와 상관없는 정액이다. 이것을 현대의 손해배상으로 볼지 사적 벌금으로 볼지는 문언이 정하지 않는다.</li>
+<li><strong>Signoria.</strong> 베네치아 정부를 가리키는 말. 「de la nr̄a Signor'」의 여성 관사·여성 어미가 Signoria 의 줄임임을 뒷받침한다.</li>
+<li><strong>non sinceri.</strong> 표결의 셋째 항목. 글자 그대로는 「확신 없는(진심이 아닌)」. Schippel 은 이 셋을 기권으로 읽어 「129명이 의결에 참여했다」고 적는다(7쪽) 🟡.</li>
+<li><strong>Sapientes Consilij · Sapientes terre firme.</strong> 난외 두 무리의 머리말. Schippel 은 이 의결이 「Sapientes Consilii」와 「Sapientes Terrae Fermae」의 발의라고 적는다(6쪽 I.1) 🟡. 두 무리의 직무는 이 면에서 확인하지 않았다(미확인).</li>
+</ul>
+<h2 id="structure">5. 짜임<a class="hx" href="#structure" aria-label="‘5. 짜임’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>부분</th>
+<th>행</th>
+<th>내용</th>
+<th>요건·효과</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전문 이유</td>
+<td>1~6</td>
+<td>도시에 재능 있는 사람이 많다 → 모방으로 명예를 빼앗기지 않게 하면 → 더 많이 고안해 국가에 이롭다</td>
+<td>입법 목적(유인 논리)</td>
+</tr>
+<tr>
+<td>처분 — 신고 의무</td>
+<td>6~10</td>
+<td>이 도시에서 새 고안물을 만드는 누구든지, 완성 때 코문 감독관 관청에 신고</td>
+<td>적용 대상: 누구든지(chadaun). 요건: 새롭고 재치 있을 것, 영토 안에서 전에 만들어지지 않았을 것, 쓸 수 있게 완성되었을 것</td>
+</tr>
+<tr>
+<td>보호 — 모방 금지</td>
+<td>10~12</td>
+<td>다른 누구도 작자의 동의·허락 없이 본뜬 고안물을 만들지 못한다, 10년까지</td>
+<td>범위: 영토 전역(alguna terra e luogo nostro), 닮은 것 포함</td>
+</tr>
+<tr>
+<td>제재</td>
+<td>12~15</td>
+<td>작자가 어느 관청에든 소환 → 관청이 100두카트를 작자에게 치르게 함, 고안물은 파기(집행 주체 없음)</td>
+<td>정액 지급 + 파기</td>
+</tr>
+<tr>
+<td>정부 유보</td>
+<td>15~17</td>
+<td>시뇨리아는 언제든 가져다 쓸 수 있다, 다만 작자 말고는 부리지 못한다</td>
+<td>보상 규정 없음</td>
+</tr>
+<tr>
+<td>표결</td>
+<td>아래</td>
+<td>116 · 10 · 3</td>
+<td>가결</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>문언상 열려 있는 것.</strong> (1) 신고 구절(9~10행 「Cōmun」까지)과 보호 구절(10행 「Siando prohibito」부터) 사이에 점이 있다. 다만 보호 구절은 동명사 구문이어서 점만으로 독립한 두 문장이라고 단정할 수 없다. 어느 쪽으로 읽든, 신고하지 않으면 보호를 받지 못하는지는 문언이 말하지 않는다. (2) 10년의 기산점이 없다. (3) 신고를 받은 관청이 무엇을 심사하는지 없다. (4) 정부가 가져다 쓸 때 작자에게 무엇을 주는지 없다.</p>
+<h2 id="compare">6. 1624년 독점법 제6조와 견줌<a class="hx" href="#compare" aria-label="‘6. 1624년 독점법 제6조와 견줌’ 절로 바로 가는 링크">#</a></h2>
+<p><a href="monopolies-1624.html">독점법 면</a>과 나란히 놓으면 이렇다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th>1474 베네치아 의결</th>
+<th>1624 독점법 제6조</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>문장의 꼴</td>
+<td>법이 직접 모방을 금지한다(「Siando prohibito a chadaun altro …」)</td>
+<td>제1조 무효 선언이 「미치지 아니한다」는 단서. 권리를 주는 동사가 없다</td>
+</tr>
+<tr>
+<td>보호를 주는 주체</td>
+<td>의결 자체 — 일반 규칙</td>
+<td>국왕의 개봉칙허장(개별 특권)</td>
+</tr>
+<tr>
+<td>받는 사람</td>
+<td>「chadaun che fara」(만드는 누구든지), 「auctor et inuentor」</td>
+<td>「the true and first Inventor and Inventors」</td>
+</tr>
+<tr>
+<td>대상</td>
+<td>새롭고 재치 있는 고안물(artificio)</td>
+<td>새 제조(new Manufactures)</td>
+</tr>
+<tr>
+<td>신규성</td>
+<td>우리 영토 안에서 전에 만들어지지 않았을 것</td>
+<td>허여 때 남이 쓰지 않을 것(「within this Realme」은 문언상 작업·제조에 붙는다)</td>
+</tr>
+<tr>
+<td>기간</td>
+<td>10년까지(기산점 없음)</td>
+<td>14년 이하, 첫 특허장 날부터</td>
+</tr>
+<tr>
+<td>절차</td>
+<td>완성 때 관청에 신고</td>
+<td>특허장 허여</td>
+</tr>
+<tr>
+<td>공익 장치</td>
+<td>정부의 사용 유보</td>
+<td>법에 반하지 않고, 물가·교역을 해쳐 국가에 해롭지 않고, 일반적으로 불편하지 않을 것(허여 요건)</td>
+</tr>
+<tr>
+<td>구제</td>
+<td>어느 관청에든 소환 → 100두카트 지급 + 파기</td>
+<td>이 조에는 없음(「이 법이 없었을 때만큼의 효력」)</td>
+</tr>
+</tbody>
+</table></div>
+<p>1474년 의결은 규칙을 먼저 정하고 개별 허여를 따로 요구하지 않는다. 1624년 법은 개별 허여를 전제로 그 범위를 제한한다. 「최초」를 다투기 전에 두 문서가 서로 다른 일을 한다는 점을 먼저 보아야 한다.</p>
+<h2 id="myths">7. 통념 대 원문<a class="hx" href="#myths" aria-label="‘7. 통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<blockquote class="myth"></strong> 「1474년 베네치아 법은 세계 최초의 특허법이다.」</p>
+<p><strong>원문에 있는 것.</strong> 누구에게나 적용되는 일반 규칙(chadaun), 영토 안 신규성, 완성·실용 요건, 관청 신고, 10년 모방 금지(닮은 것 포함), 작자에게 치르는 100두카트 정액과 파기, 정부의 사용 유보. 발명자를 보호하는 이유(명예를 빼앗기지 않게 하면 더 많이 고안한다)를 본문에 적었다.</p>
+<p><strong>원문에 없는 것.</strong> 「특권(privilegio)」「특허장(patente)」이라는 낱말이 없다. 출원 절차·심사·명세서·공개·수수료가 없다(완성 뒤 관청에 신고할 의무는 있다). 10년의 기산점, 신고와 보호의 조건 관계, 정부 사용의 보상이 없다. 발명자의 권리를 넘기는 규정도 없다.</p>
+<p><strong>그래서.</strong> 「최초의 특허법」이라고 하면 뒤에 생긴 특허 제도의 장치(심사·명세서·공개)가 있었던 것처럼 들린다. 원문에 가까운 말은 「발명자 보호를 개별 특권이 아니라 <strong>일반 규칙으로 처음 정한 법규</strong>」다. 다만 「처음」이라는 판단은 이 면이 확인한 것이 아니다. Schippel 1989 은 이 의결이 입법으로서 앞선 예가 없다고 쓰되 오늘 확인할 수 있는 범위에서 그렇다는 단서를 달고, 그 전 수십 년의 개별 특권 관행을 함께 적는다(7~8쪽 I.2) 🟡. 1474년 이전 개별 특권(Brunelleschi 1421 등)은 이 면에서 원문을 열어 읽지 않았다.</p>
+</blockquote>
+<h2 id="korea">8. 현행 한국 특허법 대응<a class="hx" href="#korea" aria-label="‘8. 현행 한국 특허법 대응’ 절로 바로 가는 링크">#</a></h2>
+<p>국가법령정보센터(law.go.kr), 특허법(법령일련번호 MST 279827, 시행 2025-11-11본), 2026-12-03 조회.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>1474 의결</th>
+<th>현행법</th>
+<th>같은 점 / 다른 점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>전문 이유(명예를 지키면 더 고안해 국가에 이롭다)</td>
+<td>제1조 「이 법은 발명을 보호ㆍ장려하고 그 이용을 도모함으로써 기술의 발전을 촉진하여 산업발전에 이바지함을 목적으로 한다.」</td>
+<td>보호가 창작을 늘려 공익에 이바지한다는 유인 논리가 같다. 1474년은 「명예(honor)」를, 현행법은 「이용」과 「산업발전」을 든다</td>
+</tr>
+<tr>
+<td>auctor et inuentor</td>
+<td>제33조 ① 「발명을 한 사람 또는 그 승계인은 이 법에서 정하는 바에 따라 특허를 받을 수 있는 권리를 가진다.」</td>
+<td>만든 사람에게 준다는 점이 같다. 1474년에는 승계인 규정이 없다</td>
+</tr>
+<tr>
+<td>non facto per auanti nel dominio nostro</td>
+<td>제29조 ① 제1호 「특허출원 전에 국내 또는 국외에서 공지(公知)되었거나 공연(公然)히 실시된 발명」</td>
+<td>「이미 만들어진 것」이 신규성을 깬다는 핵심은 같다. 1474년은 영토 안, 현행법은 국내외다</td>
+</tr>
+<tr>
+<td>reducto a perfection, siche se possi vsar</td>
+<td>제29조 ① 본문 「산업상 이용할 수 있는 발명으로서 …」</td>
+<td>쓸 수 있어야 한다는 요구가 산업상 이용가능성과 닮았다. 1474년은 실제 완성을, 현행법은 이용 가능성을 묻는다</td>
+</tr>
+<tr>
+<td>darlo in nota al officio</td>
+<td>제87조 ① 「특허권은 설정등록에 의하여 발생한다.」</td>
+<td>관청 기록이라는 점이 닮았다. 1474년은 신고와 보호의 관계를 적지 않았고, 현행법은 등록을 권리 발생 요건으로 정했다</td>
+</tr>
+<tr>
+<td>fino ad anni x</td>
+<td>제88조 ① 「특허권의 존속기간은 제87조제1항에 따라 특허권을 설정등록한 날부터 특허출원일 후 20년이 되는 날까지로 한다.」</td>
+<td>기간 한정은 같다. 1474년은 기산점이 없다</td>
+</tr>
+<tr>
+<td>동의 없이 본뜬 것을 만들지 못한다</td>
+<td>제94조 ① 「특허권자는 업으로서 특허발명을 실시할 권리를 독점한다.」</td>
+<td>1474년은 「만드는 것」의 금지, 현행법은 실시(생산·사용·양도 등)의 독점이다</td>
+</tr>
+<tr>
+<td>lartificio subito sia desfacto</td>
+<td>제126조 ② 침해행위를 조성한 물건의 폐기 청구</td>
+<td>파기가 같다. 1474년은 「곧바로 파기되어야 한다」고만 하고 집행 주체를 적지 않았다. 현행법은 권리자가 금지 청구와 함께 청구한다</td>
+</tr>
+<tr>
+<td>pagarli duc[ati] cento</td>
+<td>제128조 ① 「특허권자 또는 전용실시권자는 고의 또는 과실로 자기의 특허권 또는 전용실시권을 침해한 자에 대하여 침해로 인하여 입은 손해의 배상을 청구할 수 있다.」</td>
+<td>1474년은 손해와 무관한 정액(배상인지 사적 벌금인지 문언이 정하지 않음), 고의·과실 요건 없음. 현행법은 손해배상이 원칙이고 산정 규정(제128조 ②~⑦)과 고의 침해의 5배 한도(⑧)를 둔다</td>
+</tr>
+<tr>
+<td>시뇨리아의 사용 유보</td>
+<td>제106조의2 ① 「정부는 특허발명이 국가 비상사태, 극도의 긴급상황 또는 공공의 이익을 위하여 비상업적(非商業的)으로 실시할 필요가 있다고 인정하는 경우에는 그 특허발명을 실시하거나 정부 외의 자에게 실시하게 할 수 있다.」, ③ 정당한 보상금 지급</td>
+<td>정부가 가져다 쓸 수 있다는 자리는 같다. 1474년은 「언제든 마음대로」이고 보상이 없으며 작자만 부리게 했다. 현행법은 사유를 한정하고 보상을 의무로 한다</td>
+</tr>
+</tbody>
+</table></div>
+<p>신규성·진보성 심사(제29조 ②), 명세서(제42조), 출원공개(제64조)에 대응하는 문언은 1474년 의결에 없다(이 세 조는 이 면에서 문언 대조하지 않았다).</p>
+<h2 id="images">9. 원본과 이미지<a class="hx" href="#images" aria-label="‘9. 원본과 이미지’ 절로 바로 가는 링크">#</a></h2>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>내용</th>
+<th>상태</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>원본</td>
+<td>Archivio di Stato di Venezia(ASV), Senato, Deliberazioni, Terra, registro 7(1473–1477), c. 32r</td>
+<td>✅ 엽 번호·머리 날짜·표결을 그림에서 봄. Schippel 1989 6쪽 주 6 「Sen. Terra, reg. 7, c. 32.」와 같음</td>
+</tr>
+<tr>
+<td>ASV 분류</td>
+<td>Repubblica di Venezia › Senato › 005 Deliberazioni › 020 Terra › 002 Terra. Registri</td>
+<td>✅ moreveneto 등록부 면</td>
+</tr>
+<tr>
+<td>ASV 열람(moreveneto)</td>
+<td>「7 - Senato, Deliberazioni, Terra. Registri (1473 - 1477)」 <a href="https://asve.arianna4.cloud/patrimonio/19cba899-29b6-4558-b04c-2be3c91d92f9/7-senato-deliberazioni-terra-registri-1473-1477">https://asve.arianna4.cloud/patrimonio/19cba899-29b6-4558-b04c-2be3c91d92f9/7-senato-deliberazioni-terra-registri-1473-1477</a> — 뷰어 <strong>Immagine 64 di 399</strong> 가 c. 32r</td>
+<td>✅ 면 단위 영구 링크 없음, 뷰어에 이용 조건 문구 없음</td>
+</tr>
+<tr>
+<td>위키미디어 공용</td>
+<td><a href="https://commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png">https://commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png</a> — 3000×1665, c. 32r 위쪽. 출처 칸은 ASV 옛 열람 시스템 DIVENIRE</td>
+<td>🟡 권리 표시(PD)는 업로더의 판정이다</td>
+</tr>
+<tr>
+<td>판독에 쓴 그림</td>
+<td>위 위키미디어 원본의 사본(공개하지 않음). 엽 번호·표결로 moreveneto Immagine 64 와 같은 면임을 확인</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>PSoC</td>
+<td>Primary Sources on Copyright, <a href="https://www.copyrighthistory.org/cam/tools/request/showRecord.php?id=record_i_1474">https://www.copyrighthistory.org/cam/tools/request/showRecord.php?id=record_i_1474</a> — 그림·전사·영역·해설</td>
+<td>✅ 열람. 이 면은 그 전사·영역 문장을 옮기지 않았다</td>
+</tr>
+</tbody>
+</table></div>
+<p>의결은 c. 32r 머리 날짜 아래에서 시작해 같은 면에서 표결로 끝난다. 그 아래로 다른 날 의결이 이어진다.</p>
+<h2 id="publication">10. 간행 이력<a class="hx" href="#publication" aria-label="‘10. 간행 이력’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>1900년 이전 인쇄본을 찾지 못했다</strong> ❓. Internet Archive 전문 검색 11개 질의, Fulin 1882(인쇄 특권 문서집)·Comino 등 2017, 이탈리아어·영어 웹 검색 10회의 결과다. 19세기 문헌은 같은 등록부의 다른 엽만 인용했다. 지역 학술지가 다 색인되지 않았으므로 「없다」고 단정하지 않는다.</li>
+<li>Schippel 1989 5쪽은 Mandich 가 쉰 해쯤 전에 이 의결을 다시 세상에 드러내고 논문을 냈다고 쓰고(주 2 에 Mandich 1936), 그 전까지 특허사는 1623년 영국 독점법에서 시작했다고 적는다 🟡. Schippel 은 Mandich 1936 이 이 의결의 첫 간행이라고 직접 말하지는 않는다. 「1936 이 첫 간행」은 이 진술과 위 검색 결과에서 나온 추정이다.</li>
+<li>그 뒤 PSoC(온라인, 전사·영역)와 Schippel 1989 본문 인용(6~7쪽)이 원문을 다시 싣는다. 두 판 모두 악센트·아포스트로피를 보탠 정규화 판이다. 이 면의 판독과 다른 자리는 다음과 같다. Schippel 은 habia·da questo·tuor honor·et artificio·suoi 등이고, PSoC 는 ad stado 등이다. 6행 al stado 는 이 면과 Schippel 이 같다.</li>
+</ul>
+<h2 id="date">11. 날짜<a class="hx" href="#date" aria-label="‘11. 날짜’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li>머리 「MCCCCLXXIIII die XVIIII Martij」 = 1474년 3월 19일. 베네치아는 새해를 3월 1일에 셌다고 알려져 있어, 3월 19일은 어느 셈으로도 1474년이다(새해 기준은 이 면에서 출전 대조하지 않았다 — 미확인). 율리우스력 날짜다.</li>
+<li>1474년 3월 14일로 적은 글이 있으나 원본 머리는 19일이다(xviiij — 짧은 획 셋과 긴 j).</li>
+<li>Schippel 1989 6쪽은 도제 니콜로 마르첼로(Nicolò Marcello) 때의 의결이라고 적는다 🟡(이 면에서 다른 출처와 대조하지 않음).</li>
+</ul>
+<h2 id="limits">한계 및 반론<a class="hx" href="#limits" aria-label="‘한계 및 반론’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>판독.</strong> 원본은 한 면의 15세기 서기 필체다. 두 판독이 따로 읽고 맞댔으나, 5·11행 &amp;, 13행 hab[i?]a, 16행 di[c?]ti, 난외 인명 다섯은 유보로 남겼다. 줄임 표시의 유무가 갈린 곳(Cōmun, cotrafacto, ex'citar)은 뜻이 같아 판정에 영향이 없다. 뒤의 판면 점검이 2행 accutissimi(c 둘)와 6행 Pero(대문자)를 짚어 그림으로 확인하고 고쳤다 — 따로 한 두 판독이 같은 쪽으로 놓친 자리다.</li>
+<li><strong>판독자의 기억.</strong> 이 문서는 널리 인용된다. 두 판독자(언어 모델)가 학습 자료에서 전사나 영역을 본 적이 있을 수 있다. 그래서 낱말마다 그림의 꼴을 먼저 적고 문맥에 기댄 자리를 판독 기록에 따로 표시했다(이 사이트에는 싣지 않았다). 13행처럼 두 판독자가 같은 쪽으로 틀렸을 가능성도 남는다.</li>
+<li><strong>직역.</strong> 작성자가 판독 원문에서 새로 했다. 다만 판독을 확정한 뒤 PSoC 전사를 뽑는 과정에서 같은 면의 영역 문단이 함께 출력되어 작성자가 그것을 보았다. 직역 문장은 그 영역을 옮기거나 다듬지 않았다. 뒤의 판면 점검이 원문 문법과 어긋난 곳 네 군데(첫 문장의 범위, 「suo」의 지시, 7~8행 장소 구절의 걸림, 12행 「el」의 지시)와 파기 문장의 수동태를 짚었고, 원문으로 다시 보고 고쳤다.</li>
+<li><strong>해석.</strong> 「parte」「Signoria」「prouededori de Comun」「Sapientes」 같은 베네치아 제도어의 뜻은 일반적 이해와 Schippel 의 진술에 기댔다. 베네치아 행정사 문헌으로 따로 확인하지 않았다.</li>
+<li><strong>효과.</strong> 이 의결이 실제로 신고를 얼마나 끌어냈는지, 그 뒤 개별 특권 수가 바뀌었는지는 이 면의 범위 밖이다. 베네치아 특권 허여 수는 「특권에서 특허로」 사이트(<a href="https://bowonkwon.github.io/Privilege-Metrics/">https://bowonkwon.github.io/Privilege-Metrics/</a>)와 Comino 등 2017 이 다룬다.</li>
+</ul>
+<h2 id="related">함께 읽을 면<a class="hx" href="#related" aria-label="‘함께 읽을 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="monopolies-1624.html">독점법</a> — 6절에서 맞대어 보았다</li>
+<li><a href="us-patent-1790.html">미국 1790년 특허법</a> — 1790년 미국 첫 특허법 전 7개 조</li>
+<li><a href="anne-1710.html">앤 여왕법</a> — 저작권 쪽 원전</li>
+<li><a href="france-patent-1791.html">프랑스 1791년 발명 특허 법률</a> — 1790. 12. 31. = 1791. 1. 7. 프랑스 발명 특허 법령</li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>검증 완료</strong>
+- 원본: 베네치아 국립문서보관소(Archivio di Stato di Venezia), Senato, Deliberazioni, Terra, reg. 7, c. 32r. ASV 열람 시스템 moreveneto 의 등록부 면(<a href="https://asve.arianna4.cloud/patrimonio/19cba899-29b6-4558-b04c-2be3c91d92f9/7-senato-deliberazioni-terra-registri-1473-1477">https://asve.arianna4.cloud/patrimonio/19cba899-29b6-4558-b04c-2be3c91d92f9/7-senato-deliberazioni-terra-registri-1473-1477</a>) Immagine 64(2026-11-25 열람). 판독은 같은 면을 찍은 위키미디어 공용 그림(퍼블릭 도메인 표시, <a href="https://commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png">https://commons.wikimedia.org/wiki/File:Venetian_Patent_Statute_1474.png</a>, 3000×1665)으로 했고 그림은 싣지 않는다.
+- 전사: 판면 그림을 두 판독자가 서로의 결과를 보지 않고 따로 읽어 줄마다 맞댔고, 갈린 자리는 그림으로 다시 보아 정했다.
+- 대조층: PSoC <code>representation_i_1474</code> Transcription(2026-11-25 열람), Helmut Schippel, 『La storia delle privative industriali nella Venezia del '400』, Venezia 1989(Quaderni del Centro tedesco di studi veneziani 38) 인쇄 5~8쪽(PDF 4~6면은 펼침 두 쪽씩 — PDF 5면 = 6~7쪽)
+- 특허법(MST 279827, 시행 2025-11-11본) 제1조·제29조·제33조·제87조·제88조·제94조·제106조의2·제126조·제128조: 국가법령정보센터(law.go.kr) 조회, 2026-12-03(현행 시행본 그대로). 인용 문언은 앞서 같은 시행본(법률 제21134호)과 한 번 더 따로 대조해 같음을 확인했다
+- 간행 이력 검색: Internet Archive(archive.org) 전문 검색 11개 질의(10절 — 1900년 이전 인쇄본은 찾지 못함)</p>
+<p><strong>2차 서지 (🟡)</strong>
+- Giulio Mandich, 「Le privative industriali veneziane (1450-1550)」, <em>Rivista del diritto commerciale e del diritto generale delle obbligazioni</em> 34 (1936). 쪽은 511–547 유력 — Treccani 『Storia di Venezia』 주 30, Schippel 1989 5쪽 주 2 의 시작 쪽 511 일치. 「411-47」(PSoC)·「101–143」(Romano 1963 서평 계열) ⚠️. 사본 미확보
+- Mandich, 「Venetian Patents (1450-1550)」, <em>Journal of the Patent Office Society</em> 30 (1948) 166–224 유력(끝 쪽 189 ⚠️)
+- Mandich, 「Primi riconoscimenti veneziani di un diritto di privativa agli inventori」, <em>Rivista di diritto industriale</em> 7 (1958) 101–155
+- Luigi Sordelli, 「Intérêt social et progrès technique dans la «Parte» vénitienne du 19 mars 1474 sur les privilèges aux inventeurs」, 『La Legge Veneziana sulle Invenzioni』 250–297쪽(Schippel 1989 6쪽 주 4 — 출판 연도는 적혀 있지 않다). 수록서의 연도(500주년인 1974년으로 추정)는 미확인, 게재지 사본 미대조
+- Roberto Berveglieri, 『Inventori stranieri a Venezia (1474-1788)』, Istituto Veneto, 1995 — 부제 끝 해 1788/1797 ⚠️
+- Comino·Galasso·Graziano, NBER Working Paper 24118 (2017)</p>
+<p><strong>미확인</strong>
+- 1900년 이전 인쇄본의 부재(검색 범위 한정)
+- 5·11행 &amp; 의 뜻, 13행 habia/habra, 16행 dicti/diti, 난외 인명 다섯(Cor·Maurocen·B̄nardus·Iustin·이름 앞 기호 ß)
+- 베네치아 새해 3월 1일, 「l'andara parte」의 정형성, prouededori de Comun·Sapientes 의 직무
+- 1474년 이전 개별 특권과의 관계(Brunelleschi 1421 등 — 원문 미열람)
+- 직역 전체: 작성자 초역. 뒤의 판면 점검이 짚은 문법은 고쳤으나 다른 번역과 대조하지 않았다</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="next" href="monopolies-1624.html"><small>다음 면</small>1624년 독점법</a></nav></main>
+<footer>원전으로 읽는 지식재산 제도사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Intellectual-Property-in-the-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a><br><a href="method.html#license">글 CC BY-NC 4.0 · 코드 MIT · 인용한 공유 문언과 판면은 이 라이선스의 대상이 아니다</a></footer>
+<script>(function(){var k="ipo-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

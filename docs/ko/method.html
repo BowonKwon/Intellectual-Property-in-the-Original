@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>읽는 방법 — 원전으로 읽는 지식재산 제도사</title><meta name="description" content="기준판을 고른 방법, 전사 규칙과 판독 유보 표시, 직역·영역의 원칙, 판권 기준, 사본의 출처 표시, 검증 절차, 이 판에 넣지 않은 것, 글의 라이선스.">
+<script>(function(){var k="ipo-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#7a4a2a;--accent2:#285f86;--mark:#1d1f24;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.sub{color:var(--fg2);font-style:italic;margin:.1rem 0 .4rem;max-width:76ch}.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .mk-orig{fill:var(--mark)}svg .mk-ed{fill:var(--card);stroke:var(--mark);stroke-width:1.6}
+svg g.m:hover .mk-orig{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-ed{stroke:var(--accent)}
+blockquote.src{font-family:"Noto Serif KR","Source Serif 4",Georgia,serif;font-size:1rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);overflow-wrap:anywhere}blockquote.src p{margin:.35rem 0}
+pre.src{font-family:"Noto Sans Mono","DejaVu Sans Mono",Consolas,"Courier New",monospace;font-size:.86rem;line-height:1.6;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:.6rem 0 1rem;overflow-x:auto;white-space:pre;max-width:100%;-webkit-overflow-scrolling:touch}pre.src code{background:none;padding:0;font-size:inherit;overflow-wrap:normal;word-break:normal}
+blockquote.myth{border-left-color:var(--accent2);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);font-family:var(--body)}blockquote.myth p{margin:.45rem 0}
+code{overflow-wrap:anywhere}
+.meta dd a{overflow-wrap:anywhere}
+#mt td.pg{min-width:7.5em;max-width:11em}#mt td.my{min-width:12em;max-width:20em}#mt td.so{min-width:22em;line-height:1.65}
+@media(max-width:640px){.wrap.mt{overflow-x:visible;padding:0 .7rem}#mt thead{display:none}#mt,#mt tbody,#mt tr,#mt td{display:block;width:auto;min-width:0;max-width:none}#mt tr{padding:.7rem 0;border-bottom:1px solid var(--line)}#mt tr:last-child{border-bottom:0}#mt td,#mt td.pg,#mt td.my,#mt td.so{border:0;padding:.15rem 0;min-width:0;max-width:none}#mt td.pg{font-weight:600}#mt td.my{font-weight:600;color:var(--fg)}#mt tbody tr:nth-child(even){background:none}}
+footer a{color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 지식재산 제도사</a><nav><a href="index.html">처음</a><a href="index.html#pages">면</a><a href="method.html" class="on">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/method.html">English</a></div></header>
+<main><h1>읽는 방법</h1><aside class="sum" aria-label="요약"><dl><dt>여기에 무엇이 있나</dt><dd>기준판을 고른 방법, 전사 규칙과 판독 유보 표시, 직역·영역의 원칙, 판권 기준, 사본의 출처 표시, 검증 절차, 이 판에 넣지 않은 것, 글의 라이선스.</dd></dl></aside><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#editions">기준판을 고른 방법</a></li><li><a href="#transcription">전사 규칙과 판독 유보</a></li><li><a href="#translation">직역과 영역</a></li><li><a href="#copyright">판권 기준</a></li><li><a href="#attribution">사본과 출처 표시</a></li><li><a href="#verification">검증 절차</a></li><li><a href="#not-included">이 판에 넣지 않은 것</a></li><li><a href="#license">라이선스</a></li><li><a href="#related">같은 사이트의 면</a></li></ul></nav><h2 id="editions">기준판을 고른 방법<a class="hx" href="#editions" aria-label="‘기준판을 고른 방법’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>공식 공포·간행 판면, 또는 1900년 이전에 나온 판면만 쓴다.</strong> 원문은 그 판면을 찍은 스캔에서 옮겨 적었다. 판은 스캔의 표제면 그림으로 정하고, 도서관이나 Internet Archive 의 서지 정보는 판단 근거로 쓰지 않았다(예: Burrow 『Reports』 4권의 Internet Archive 항목 이름에는 1766 이 들어 있지만 표제면은 1776 이다).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>면</th>
+<th>기준판</th>
+<th>판면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="venice-1474.html">베네치아 1474년 발명자법</a></td>
+<td>베네치아 국립문서보관소(ASV), Senato, Deliberazioni, Terra, reg. 7, c. 32r 필사 원본</td>
+<td>위키미디어 공용 그림으로 판독</td>
+</tr>
+<tr>
+<td><a href="monopolies-1624.html">1624년 독점법</a></td>
+<td>『The Statutes of the Realm』 4권 2부(Record Commission, 1819)</td>
+<td>1212~1214쪽</td>
+</tr>
+<tr>
+<td><a href="anne-1710.html">1710년 앤 여왕법</a></td>
+<td>러프헤드 판 『The Statutes at Large』 4권(1763)</td>
+<td>417~419쪽</td>
+</tr>
+<tr>
+<td><a href="millar-1769.html">밀러 대 테일러</a></td>
+<td>Burrow 『Reports』 4권(표제면 1776)</td>
+<td>2303~2407쪽</td>
+</tr>
+<tr>
+<td><a href="donaldson-1774.html">도널드슨 대 베킷</a></td>
+<td>같은 권 + 『The Parliamentary History of England』 17권(1813)</td>
+<td>2408~*2418쪽, 953~1004단</td>
+</tr>
+<tr>
+<td><a href="us-patent-1790.html">미국 헌법 지식재산 조항과 1790년 특허법</a></td>
+<td>Peters 편 『The Public Statutes at Large of the United States』 1권(1845)</td>
+<td>12·14·109~112쪽</td>
+</tr>
+<tr>
+<td><a href="us-copyright-1790.html">미국 1790년 저작권법</a></td>
+<td>같은 권</td>
+<td>124~126쪽</td>
+</tr>
+<tr>
+<td><a href="france-patent-1791.html">프랑스 1791년 발명 특허 법률</a></td>
+<td>Duvergier 『Collection complète des lois』 2판 2권(1834)</td>
+<td>136~139·360~364쪽</td>
+</tr>
+<tr>
+<td><a href="france-copyright-1793.html">프랑스 1793년 저작권 법령</a></td>
+<td>같은 법령집 6권</td>
+<td>29~32쪽</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>1474년 의결은 필사 원본을 읽었다.</strong> 1900년 이전에 인쇄된 판을 찾지 못했기 때문이다(검색 범위는 그 면의 「간행 이력」). 원본 그림을 두 판독자가 서로의 결과와 기존 전사를 보지 않고 따로 읽은 뒤 줄마다 맞대고, 갈린 자리를 그림으로 다시 보아 정했다.</p>
+<p><strong>기준판은 대부분 원전보다 뒤에 나온 판이다.</strong> 앤 여왕법은 18세기 상업 법령집, 프랑스 두 법은 1834년 민간 법령집의 재판, 미국 두 법은 1845년 법령집이다. 공식 인쇄본과 문언·구두점이 다를 수 있고, 각 면의 「한계 및 반론」에 그렇게 적었다.</p>
+<h2 id="transcription">전사 규칙과 판독 유보<a class="hx" href="#transcription" aria-label="‘전사 규칙과 판독 유보’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>판면 그대로.</strong> 철자, 대문자, 식자 오류는 고치지 않는다(앤 여왕법의 「to the their」, 「ond Rector」 등). 긴 s(ſ)·합자·줄 끝 하이픈처럼 읽기만 바꾸는 것은 각 면의 전사 규칙표대로 고쳐 적었다.</li>
+<li><strong>판독 유보 표시.</strong> <code>[x?]</code> 는 의심스러운 글자, <code>[?]</code> 는 읽히지 않는 글자, <code>[.]</code> 는 얼룩에 가려 읽을 수 없는 글자다. 1474년 의결에는 13행 「hab[i?]a」, 16행 「di[c?]ti」와 난외 인명 다섯이, 프랑스 1791년 면에는 5년 특허증 수수료의 첫 숫자와 364쪽 첫 동사 <code>décr[.]té</code> 등이 유보로 남아 있다. 유보한 자리는 다른 판면으로 확인할 때까지 채우지 않는다.</li>
+<li><strong>줄임.</strong> 「…」는 이 사이트가 원문을 줄인 자리다.</li>
+<li><strong>날짜의 등호.</strong> 「1790. 12. 31. = 1791. 1. 7.」처럼 두 날짜 사이의 「=」는 판면의 날짜 줄이 두 날짜를 등호로 이어 적은 것을 그대로 옮긴 것이다. 두 날짜가 각각 무엇의 날인지는 각 면의 날짜 절에서 다룬다.</li>
+</ul>
+<h2 id="translation">직역과 영역<a class="hx" href="#translation" aria-label="‘직역과 영역’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>판면에서 새로 옮긴다.</strong> 우리말 직역과 영어 번역은 판면 전사에서 직접 했다. 기존 번역(현대 편집본·해설서·온라인 사료집의 번역)을 보고 다듬지 않았고, 그 문장을 옮기지 않았다.</li>
+<li><strong>영어판.</strong> 원전이 영어인 면(1624, 1710, <em>Millar</em>, <em>Donaldson</em>, 미국 두 법)은 직역 층 없이 주석으로 간다. 원전이 영어가 아닌 면(베네치아, 프랑스 둘)은 원문에서 바로 영어로 옮겼고, 우리말 직역을 거치지 않았다.</li>
+<li><strong>현행 한국 조문.</strong> 「현행 한국법 대응」 절은 국가법령정보센터(law.go.kr)에서 조회한 조문을 싣는다. 조회일과 법령일련번호(MST — 법제처 Open API 안내의 이름은 「법령 마스터 번호」)는 각 면에 적었다. 조문은 견줌을 위한 것이고 해석을 단정하지 않는다. 영어판은 한국어 원문을 싣고 영어는 우리 번역으로 단다.</li>
+</ul>
+<h2 id="copyright">판권 기준<a class="hx" href="#copyright" aria-label="‘판권 기준’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li>이 사이트가 옮긴 원문은 1900년 이전에 간행된 판면(1474년 의결은 15세기 필사)의 법령·판결·의사 기록 문언이다.</li>
+<li><strong>미국.</strong> 1931년 이전에 간행된 저작물은 공유다(미국 저작권청 Circular 15A). 외국 저작물의 보호 회복(URAA)은 원국가에서 1996. 1. 1. 보호 중이던 것에만 해당한다. 이 사이트의 판은 1763~1845년에 나왔다.</li>
+<li><strong>한국.</strong> 1962. 12. 31. 이전에 사망한 저작자의 저작물은 보호기간이 끝났다. 이 사이트의 판을 엮은 편자·보고자는 모두 1845년까지 판을 낸 사람들이다(사망 연도를 한 사람씩 확인하지는 않았다).</li>
+<li><strong>현대 문헌.</strong> 20세기 이후의 편집본·번역·해설(Mandich, Schippel, Deazley 등)은 서지와 쪽, 요지만 적고 문장을 옮기지 않았다. 예외는 Hulme(1896·1900)의 짧은 구절이다. Hulme 은 1951년에 사망했고(전거 하나로 확인) 두 글은 1931년 이전에 간행되었다. 판 사이의 차이를 보이려고 다른 전사(앤 여왕법의 Tallmo 웹 전사, 1474년 의결의 PSoC·Schippel 전사)의 낱말 몇 개를 적은 곳이 있으나 문장은 옮기지 않았다.</li>
+</ul>
+<h2 id="attribution">사본과 출처 표시<a class="hx" href="#attribution" aria-label="‘사본과 출처 표시’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>Internet Archive.</strong> 원전 스캔은 대부분 Internet Archive 에서 보았다. 각 면 출처 절에 그 항목의 식별자(<code>https://archive.org/details/</code> + 식별자)와 권리 표시를 적었다.</li>
+<li><strong>Google 디지털화 사본.</strong> 『Statutes of the Realm』 4권 2부, 『Parliamentary History』 17권, Duvergier 2권·6권은 Google 이 디지털화한 도서관 소장본이다. 판면에서 읽은 문자열만 옮기고 스캔 파일과 판면 그림은 싣지 않는다. 각 면 출처에 소장처를 적었다(장서 무늬·장서표, 또는 Internet Archive 항목 기록). 『Statutes of the Realm』 4권 2부 사본은 1819년 판을 1975년에 복제한 책(Xerox University Microfilms)을 스캔한 것이다.</li>
+<li><strong>미국 의회도서관.</strong> 『Statutes at Large』 1권은 의회도서관이 제공한 스캔(퍼블릭 도메인 마크)이다.</li>
+<li><strong>베네치아 국립문서보관소(ASV)와 위키미디어 공용.</strong> 1474년 의결의 원본은 ASV 에 있고, ASV 열람 시스템 moreveneto 의 등록부 면 Immagine 64 가 그 면이다. 판독은 같은 면을 찍은 위키미디어 공용 그림(퍼블릭 도메인 표시)으로 했다. 그림은 싣지 않는다.</li>
+<li><strong>legislation.gov.uk.</strong> 1624년 독점법 면이 대조한 현행판 문구는 Open Government Licence v3.0 에 따른다(Contains public sector information licensed under the Open Government Licence v3.0).</li>
+<li><strong>판면 그림은 싣지 않는다.</strong> 각 면 출처의 주소로 링크만 건다.</li>
+</ul>
+<h2 id="verification">검증 절차<a class="hx" href="#verification" aria-label="‘검증 절차’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>판면 대조.</strong> 전사는 판면 그림과 맞대어 확정했다. 기계로 읽은 글자(OCR·PDF 글자층)는 초벌과 대조용으로만 썼다.</li>
+<li><strong>독립 검토자의 대조.</strong> 각 면의 전사·직역·주석·조문 인용은 원자료(판면 그림·대조 문헌·공식 조문)만 받은 검토자가 한 번 더 대조했다. 검토자는 작성 과정의 메모나 판단 기록을 받지 않았다. 지적은 판면과 조문을 다시 열어 확인한 뒤 고쳤다.</li>
+<li><strong>공개 판 전체의 대조.</strong> 1.0 판을 내기 전에 공개하는 글 전체(아홉 면 한·영, 첫 면과 이 면, 연대표와 통념 표)를, 원자료와 이 사이트의 글이 나온 원래 원고만 받은 검토자가 다시 대조했다. 원고에서 바뀐 문장, 면 머리 요약, 조문 인용과 조회일, 다른 글에 기대던 사실의 처리가 대상이었다. 지적은 원자료를 다시 열어 확인한 뒤 고쳤다.</li>
+<li><strong>확인 표시.</strong> 한국어판 몇 면(1474·1624·1710)의 표·출처와 본문 몇 자리에는 ✅(판면·원문으로 확인), 🟡(2차 자료·OCR·웹 설명에 기댐 — 판면으로 확정하지 못함), ❓(찾지 못함·확인하지 못함), ⚠️(자료끼리 어긋남)가 남아 있다. 영어판은 같은 내용을 낱말로 적는다.</li>
+<li><strong>확인하지 못한 것.</strong> 각 면 출처의 「미확인」 목록에 그 면이 보지 못한 판, 확인하지 못한 2차 서술, 다른 글에서 옮겨 와 다시 확인하지 않은 사실을 적었다.</li>
+</ul>
+<h2 id="not-included">이 판에 넣지 않은 것<a class="hx" href="#not-included" aria-label="‘이 판에 넣지 않은 것’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><strong>파리협약(1883)·베른협약(1886)과 한국의 근대 특허·저작권 법령(1908~1961).</strong> 뒤의 판에서 더한다.</li>
+<li><strong>판면 그림.</strong> 링크만 건다.</li>
+<li><strong>『Statutes of the Realm』 9권의 앤 여왕법 판면.</strong> 쓸 수 있는 사본을 구하지 못해 앤 여왕법은 러프헤드 판으로 읽었다. 9권 판면과의 대조는 사본을 구한 뒤에 한다.</li>
+<li><strong>1474년 이전의 개별 특권 원문</strong>(Brunelleschi 1421 등).</li>
+</ul>
+<h2 id="license">라이선스<a class="hx" href="#license" aria-label="‘라이선스’ 절로 바로 가는 링크">#</a></h2>
+<p>이 사이트의 글(해설·주석·직역·영역)은 CC BY-NC 4.0(<a href="https://creativecommons.org/licenses/by-nc/4.0/">https://creativecommons.org/licenses/by-nc/4.0/</a>), 페이지 코드는 MIT 라이선스로 낸다. 인용한 공유 문언과 판면은 이 라이선스의 대상이 아니다.</p>
+<h2 id="related">같은 사이트의 면<a class="hx" href="#related" aria-label="‘같은 사이트의 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="index.html">첫 면 — 연대표와 통념 21줄</a></li>
+</ul><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div></main>
+<footer>원전으로 읽는 지식재산 제도사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Intellectual-Property-in-the-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a><br><a href="method.html#license">글 CC BY-NC 4.0 · 코드 MIT · 인용한 공유 문언과 판면은 이 라이선스의 대상이 아니다</a></footer>
+<script>(function(){var k="ipo-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>도널드슨 대 베킷(1774) — 원전으로 읽는 지식재산 제도사</title><meta name="description" content="Millar 판결에 기댄 대법관법원 명령에 대한 항고를 1774년 귀족원이 심리한 Donaldson v. Becket 을 두 보고(Burrow 4권 1776, 『Parliamentary History』 17권 1813)에서 나란히 옮겨 적고 우리말로 옮겨, 「보통법상 영구 저작권을 부정했다」는 통념과 맞대 본다.">
+<script>(function(){var k="ipo-theme";try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark"){localStorage.setItem(k,q)}else if(q==="auto"){localStorage.removeItem(k)}var v=localStorage.getItem(k);if(v)document.documentElement.setAttribute("data-theme",v)}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f8f7f3;--bg2:#efede6;--card:#ffffff;--line:#ddd9cf;--line2:#ebe7df;--fg:#1d1f24;--fg2:#565a63;--fg3:#7d818b;--accent:#7a4a2a;--accent2:#285f86;--mark:#1d1f24;--grid:#e7e3da;--shadow:0 1px 2px rgba(30,32,40,.05),0 6px 18px rgba(30,32,40,.05);
+--display:"Noto Serif KR","Source Serif 4",Georgia,serif;--body:"Noto Sans KR",-apple-system,"Segoe UI","Apple SD Gothic Neo",Roboto,sans-serif;
+--math:"STIX Two Math","Cambria Math","Latin Modern Math","Noto Serif KR",Georgia,serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1c1f;--bg2:#222326;--card:#232428;--line:#36383e;--line2:#2c2e33;--fg:#ebe9e4;--fg2:#b5b3ac;--fg3:#8a8c88;--accent:#d49a6a;--accent2:#7fb2d6;--mark:#ebe9e4;--grid:#2e3035;--shadow:0 1px 2px rgba(0,0,0,.3),0 8px 20px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html,body{max-width:100%;overflow-x:hidden}
+body{margin:0;font:16px/1.75 var(--body);background:var(--bg);color:var(--fg);overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.55rem 1rem;display:flex;gap:1.1rem;align-items:center;flex-wrap:wrap}
+header .brand{font-family:var(--display);font-weight:600;font-size:1.05rem;color:var(--fg)}
+header nav{display:flex;gap:.9rem;flex-wrap:wrap}header nav a{color:var(--fg2);font-size:.92rem;border-bottom:2px solid transparent}header nav a:hover{text-decoration:none;color:var(--fg)}header nav a.on{color:var(--fg);border-bottom-color:var(--accent2)}
+header .right{margin-left:auto;display:flex;gap:.6rem;align-items:center}
+header .hub{display:inline-flex;align-items:center;height:30px;padding:0 .8rem;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg);font-size:.84rem;font-weight:600;white-space:nowrap}header .hub:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+header .lang{font-size:.88rem;color:var(--fg2);border:1px solid var(--line);border-radius:999px;padding:.15rem .7rem}header .lang:hover{text-decoration:none;color:var(--fg)}
+.theme{border:1px solid var(--line);background:transparent;color:var(--fg2);border-radius:999px;width:30px;height:30px;cursor:pointer;font-size:.9rem;line-height:1;padding:0}
+main{max-width:980px;margin:0 auto;padding:1.5rem 1rem 4rem;min-width:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.3;margin:.3rem 0 .6rem;text-wrap:balance}
+h2{font-family:var(--display);font-weight:600;font-size:1.25rem;line-height:1.35;margin:2.3rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--line);text-wrap:balance}
+h3{font-size:1.02rem;line-height:1.45;margin:1.6rem 0 .4rem}
+.sub{color:var(--fg2);font-style:italic;margin:.1rem 0 .4rem;max-width:76ch}.eyebrow{color:var(--fg3);font-size:.86rem;margin:0}
+.hero{padding:.4rem 0 .4rem}.hero h1{font-size:clamp(1.8rem,4vw,2.5rem)}.lead{color:var(--fg2);font-size:1.06rem;max-width:68ch;margin:.2rem 0 .4rem}
+.meta{display:grid;grid-template-columns:max-content 1fr;gap:.15rem .9rem;font-size:.9rem;color:var(--fg2);margin:.3rem 0 .8rem;max-width:72ch}.meta dt{color:var(--fg3)}.meta dd{margin:0}
+.sum{border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:0 10px 10px 0;background:var(--card);padding:.7rem 1.1rem .75rem;margin:.6rem 0 1.2rem;max-width:76ch;box-shadow:var(--shadow)}
+.sum dl{margin:0}.sum dt{font-weight:700;font-size:.9rem;color:var(--fg);margin-top:.45rem}.sum dt:first-child{margin-top:0}.sum dd{margin:.05rem 0 0;line-height:1.65}
+:lang(ko) p,:lang(ko) li,:lang(ko) .lead,:lang(ko) blockquote,:lang(ko) figcaption,:lang(ko) .sum dd,:lang(ko) .meta dd{word-break:keep-all;overflow-wrap:anywhere}
+.prose p,.prose ul,.prose ol,.prose blockquote{max-width:72ch}.prose p{margin:.8rem 0}.prose ul,.prose ol{padding-left:1.3rem}.prose li{margin:.3rem 0}
+blockquote{border-left:4px solid var(--accent);background:var(--bg2);border-radius:0 10px 10px 0;padding:.75rem 1.1rem;margin:.8rem 0 1rem;font-family:var(--display);font-weight:400}blockquote p{margin:0}
+code{font-size:.88em;background:var(--bg2);border-radius:4px;padding:.05rem .3rem}
+.eq{font-family:var(--math)}p.eqblock{display:flex;align-items:baseline;gap:1rem;justify-content:space-between;max-width:52ch;margin:1rem 0 1rem 1.2rem;padding:.55rem 1rem;background:var(--bg2);border-radius:8px;font-size:1.08rem}p.eqblock .eqno{color:var(--fg3);font-size:.9rem;font-family:var(--body)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0}th,td{border-bottom:1px solid var(--line2);padding:.42rem .6rem;text-align:left;vertical-align:top}
+thead th{color:var(--fg2);font-weight:600;font-size:.84rem;border-bottom:1px solid var(--line)}tbody tr:nth-child(even){background:color-mix(in srgb,var(--bg2) 55%,transparent)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}td.v{white-space:nowrap}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 .3rem;margin:.6rem 0 1rem}.wrap table{margin:0}.wrap th,.wrap td{overflow-wrap:normal;word-break:normal;min-width:4.5em}:lang(ko) .wrap td{word-break:keep-all}
+.wrap td:first-child,.wrap th:first-child{min-width:0}
+figure{margin:1.2rem 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem 1rem .8rem;box-shadow:var(--shadow)}
+.chart{overflow-x:auto;-webkit-overflow-scrolling:touch}.chart svg{min-width:860px}
+svg{max-width:100%;height:auto;display:block}svg text{font-family:var(--body);fill:var(--fg2);font-size:13px}svg text.ttl{fill:var(--fg);font-size:15px;font-weight:700}svg text.axt{fill:var(--fg);font-size:13px;font-weight:600}svg text.lg{font-size:12.5px}
+svg .grid{stroke:var(--grid)}svg .ax{stroke:var(--line)}svg .mk-orig{fill:var(--mark)}svg .mk-ed{fill:var(--card);stroke:var(--mark);stroke-width:1.6}
+svg g.m:hover .mk-orig{stroke:var(--accent);stroke-width:2}svg g.m:hover .mk-ed{stroke:var(--accent)}
+blockquote.src{font-family:"Noto Serif KR","Source Serif 4",Georgia,serif;font-size:1rem;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);overflow-wrap:anywhere}blockquote.src p{margin:.35rem 0}
+pre.src{font-family:"Noto Sans Mono","DejaVu Sans Mono",Consolas,"Courier New",monospace;font-size:.86rem;line-height:1.6;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--fg3);border-radius:0 10px 10px 0;padding:.7rem 1rem;margin:.6rem 0 1rem;overflow-x:auto;white-space:pre;max-width:100%;-webkit-overflow-scrolling:touch}pre.src code{background:none;padding:0;font-size:inherit;overflow-wrap:normal;word-break:normal}
+blockquote.myth{border-left-color:var(--accent2);background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent2);font-family:var(--body)}blockquote.myth p{margin:.45rem 0}
+code{overflow-wrap:anywhere}
+.meta dd a{overflow-wrap:anywhere}
+#mt td.pg{min-width:7.5em;max-width:11em}#mt td.my{min-width:12em;max-width:20em}#mt td.so{min-width:22em;line-height:1.65}
+@media(max-width:640px){.wrap.mt{overflow-x:visible;padding:0 .7rem}#mt thead{display:none}#mt,#mt tbody,#mt tr,#mt td{display:block;width:auto;min-width:0;max-width:none}#mt tr{padding:.7rem 0;border-bottom:1px solid var(--line)}#mt tr:last-child{border-bottom:0}#mt td,#mt td.pg,#mt td.my,#mt td.so{border:0;padding:.15rem 0;min-width:0;max-width:none}#mt td.pg{font-weight:600}#mt td.my{font-weight:600;color:var(--fg)}#mt tbody tr:nth-child(even){background:none}}
+footer a{color:var(--fg3);text-decoration:underline;text-underline-offset:2px}
+details{margin-top:.6rem}summary{cursor:pointer;color:var(--fg2);font-size:.88rem}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:2.4rem;padding-top:1rem;font-size:.92rem}.pn a[rel=next]{margin-left:auto;text-align:right}.pn small{display:block;color:var(--fg3)}
+footer{border-top:1px solid var(--line);color:var(--fg3);font-size:.82rem;padding:1.2rem;text-align:center}
+@media(max-width:640px){header{gap:.6rem}header .right{gap:.5rem;margin-left:0}main{padding:1.2rem 1rem 4rem}p.eqblock{margin-left:0}.meta{grid-template-columns:1fr}.meta dt{margin-top:.25rem}}
+
+h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,.9rem)}
+@media(min-width:900px){body{overflow-x:clip}h2[id],h3[id],figure[id],nav.toc{scroll-margin-top:var(--hh,3.9rem)}.sibs{top:var(--hh,3.9rem);max-height:calc(100vh - var(--hh,3.9rem) - .8rem)}}
+.hx{margin-left:.45rem;font-family:var(--body);font-size:.8em;font-weight:400;color:var(--fg3);opacity:0;transition:opacity .15s}.hx:hover{text-decoration:none;color:var(--accent)}
+h2:hover .hx,h3:hover .hx,.hx:focus-visible{opacity:1}@media(hover:none){.hx{opacity:.6}}
+nav.toc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:.7rem 1rem .8rem;margin:1.3rem 0 .2rem;font-size:.92rem;max-width:72ch}
+nav.toc b{display:block;font-size:.84rem;font-weight:600;color:var(--fg2);margin-bottom:.3rem}
+nav.toc ul{list-style:none;margin:0;padding:0;columns:2;column-gap:1.8rem;max-width:none}nav.toc li{margin:0;padding:.14rem 0;break-inside:avoid;line-height:1.5}
+@media(max-width:640px){nav.toc ul{columns:1}}
+.chlist{margin:.1rem 0 1rem;font-size:.92rem}.chlist summary{font-size:.92rem}.chlist summary small{color:var(--fg3);margin-left:.4rem}
+.chlist ol,.chlist .box{list-style:none;margin:.5rem 0 .4rem;padding:.6rem 1rem .7rem;border:1px solid var(--line);border-radius:10px;background:var(--card);max-width:72ch}
+.chlist li{margin:0;padding:.16rem 0;line-height:1.5}.chlist li small{color:var(--fg3);margin-left:.35rem;white-space:nowrap}
+.chlist a[aria-current]{color:var(--fg);font-weight:600}.chlist p{margin:.3rem 0 0;font-size:.88rem}
+.chlist .tree,.chlist .tree ul{list-style:none;margin:0;padding:0}.chlist .tree>li{padding:.3rem 0}.chlist .tree>li>a{font-weight:600}
+.chlist .tree ul{padding-left:1rem;font-size:.95em}.chlist .box b{display:block;margin:.7rem 0 .1rem;font-size:.84rem;font-weight:600;color:var(--fg2);border-top:1px solid var(--line2);padding-top:.6rem}
+.totoc{position:fixed;right:.9rem;bottom:.9rem;z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow)}
+.tolang{position:fixed;bottom:.9rem;right:calc(.9rem + var(--tocw,0px));z-index:6;font-size:.84rem;font-weight:600;line-height:1;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.55rem .85rem;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.tolang.show{opacity:1;visibility:visible}.tolang:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.totoc:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+.navjs .totoc{opacity:0;visibility:hidden;transition:opacity .15s,visibility .15s}.navjs .totoc.show{opacity:1;visibility:visible}
+@media print{.totoc,.tolang,.hx{display:none}}
+</style></head><body>
+<header><a class="brand" href="index.html">원전으로 읽는 지식재산 제도사</a><nav><a href="index.html">처음</a><a href="index.html#pages" class="on">면</a><a href="method.html">방법</a></nav>
+<div class="right"><a class="hub" href="https://bowonkwon.github.io/">공개 자료 허브</a><button id="theme" class="theme" type="button" aria-label="테마">◑</button><a class="lang" href="../en/donaldson-1774.html">English</a></div></header>
+<main><p class="eyebrow">9면 가운데 5번째</p><h1>도널드슨 대 베킷 강독 — 귀족원 1774, 다섯 질문과 판사 열한 명의 답 (4 Burr. 2408 · Parl. Hist. 17권 953단)</h1><dl class="meta"><dt>원전의 날짜</dt><dd>1774-02(판사 답 15~21일, 파기 동의 22일)</dd><dt>기준판</dt><dd>Burrow 『Reports』 4권(표제면 1776) 2408–*2418쪽 · 『The Parliamentary History of England』 17권(1813) 953–1004단</dd><dt>판면 사본</dt><dd><a href="https://archive.org/details/bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4">archive.org/details/bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4</a><br><a href="https://archive.org/details/cobbetts-parliamentary-history-of-england">archive.org/details/cobbetts-parliamentary-history-of-england</a></dd></dl><aside class="sum" aria-label="요약"><dl><dt>무엇을 보는 면인가</dt><dd><em>Millar</em> 판결에 기댄 대법관법원 명령에 대한 항고를 1774년 귀족원이 심리한 <em>Donaldson v. Becket</em> 을 두 보고(Burrow 4권 1776, 『Parliamentary History』 17권 1813)에서 나란히 옮겨 적고 우리말로 옮겨, 「보통법상 영구 저작권을 부정했다」는 통념과 맞대 본다.</dd><dt>무엇이 보이는가</dt><dd>귀족원이 던진 다섯 질문에 판사 열한 명이 답했다. Burrow 는 보통법상 권리 8 대 3, 출판으로 사라지지 않음 7 대 4, 그 소송이 앤 여왕법으로 없어지지 않음 5 대 6 으로 세었다 — Burrow 가 센 셋 가운데 셋째에서만 「없어졌다」가 많다. Burrow 가 세지 않은 넷째(영구적 보통법상 권리)와 다섯째(법률이 권리를 제한했는가)는 이 면이 세어 7 대 4, 5 대 6 이다. 귀족원은 이유를 적지 않은 채 명령을 파기했다(Cobbett 의 표결 명단 21 대 11).</dd><dt>조심할 것</dt><dd>Adams 의 답은 두 보고가 어긋나고 Nares 의 답에는 다툼이 있다. 귀족들이 다섯 질문 가운데 무엇에 동의해 파기했는지는 어느 판면에도 없다.</dd></dl></aside><details class="chlist"><summary>면 목록 <small>9면 가운데 5번째</small></summary><ol><li><a href="venice-1474.html">1. 베네치아 1474년 발명자법</a></li><li><a href="monopolies-1624.html">2. 1624년 독점법</a></li><li><a href="anne-1710.html">3. 1710년 앤 여왕법</a></li><li><a href="millar-1769.html">4. 밀러 대 테일러</a></li><li><a href="donaldson-1774.html" aria-current="page">5. 도널드슨 대 베킷</a> <small>지금 읽는 면</small></li><li><a href="us-patent-1790.html">6. 미국 헌법 지식재산 조항과 1790년 특허법</a></li><li><a href="us-copyright-1790.html">7. 미국 1790년 저작권법</a></li><li><a href="france-patent-1791.html">8. 프랑스 1791년 발명 특허 법률</a></li><li><a href="france-copyright-1793.html">9. 프랑스 1793년 저작권 법령</a></li></ol><p><a href="index.html#pages">면 목록</a></p></details><div class="prose"><nav class="toc" id="toc" aria-label="이 면의 절"><b>이 면의 절</b><ul><li><a href="#about">이 면에서 읽는 것</a></li><li><a href="#questions">1. 다섯 질문 — Burrow(1774. 2. 9.)</a></li><li><a href="#cobbett-questions">2. 같은 질문의 Cobbett 판</a></li><li><a href="#answers">3. 판사들의 답</a></li><li><a href="#tally">4. 집계, Mansfield, 파기</a></li><li><a href="#third">5. 셋째 질문과 대학</a></li><li><a href="#proceedings">6. Cobbett 의 진행과 결말</a></li><li><a href="#reports">7. 두 보고 대조표</a></li><li><a href="#words">8. 낱말 세기</a></li><li><a href="#myths">9. 통념 대 원문</a></li><li><a href="#korea">10. 현행 한국법 대응</a></li><li><a href="#limits">한계 및 반론</a></li><li><a href="#related">함께 읽을 면</a></li><li><a href="#sources">출처</a></li></ul></nav><h2 id="about">이 면에서 읽는 것<a class="hx" href="#about" aria-label="‘이 면에서 읽는 것’ 절로 바로 가는 링크">#</a></h2>
+<p><a href="millar-1769.html">밀러 대 테일러</a> 판결에 기대어 대법관법원이 Donaldson 쪽(Cobbett 954단에 Alexander·John Donaldson)을 상대로 Becket 쪽을 위한 명령(decree)을 냈고(Cobbett 955단 각주. 명령의 주문은 그 각주에 없다. <em>Millar</em> 사건에서 금지명령이 내려진 것은 Burrow 2408쪽 3~4줄), Donaldson 쪽이 귀족원에 항소했다. 귀족원은 1774년 2월 판사들에게 다섯 질문을 던져 의견을 들은 뒤 명령을 파기했다. 이 면은 같은 사건의 보고 둘을 나란히 읽는다. Burrow 『Reports』 4권은 질문과 판사별 답을 의사록 꼴로 싣고, 『The Parliamentary History of England』 17권은 변론과 귀족들의 연설을 함께 싣는다. 이 면은 이 둘을 함께 싣고, Brown 『Reports of Cases upon Appeals』는 판을 밝혀 서지로만 쓴다.</p>
+<p><strong>저본 1 — Burrow.</strong> James Burrow, 『Reports of Cases Adjudged in the Court of King's Bench … Volume the Fourth』(London: Edward Brooke, 1776) 2408~*2418쪽. <em>Millar</em> 보고 끝(2407쪽) 다음 쪽에서 「In the Case of Donaldsons against Becket and Others」로 이어진다. 이것은 권 끝의 부록이 아니라, 판면에서 <em>Millar</em> 보고 바로 뒤, 같은 쪽 번호 체계 안이다. 2408·2409·2410쪽 다음에 <strong>별표를 단 *2411~*2418쪽</strong> 여덟 쪽이 오고, 그 뒤에 별표 없는 2411쪽이 다시 시작된다(*2418쪽에서 시작한 인쇄술 기원 「MEMORANDUM」이 2411쪽으로 이어진다). 별표 쪽은 1774년 사건을 1769년 보고 뒤에 끼워 넣느라 쪽 번호를 겹쳐 쓴 것으로 보이나, 판면은 그 이유를 적지 않는다(추정). 사용한 사본에서 2408쪽 = PDF 498면, 2409 = 499, 2410 = 500, *2411 = 501 … *2418 = 508, 별표 없는 2411 = 509 이다. 표제면·스캔·권리 확인은 <a href="millar-1769.html">밀러 대 테일러 면</a> 개요와 같다.</p>
+<p><strong>저본 2 — Parliamentary History.</strong> 『The Parliamentary History of England, from the Earliest Period to the Year 1803』 Vol. XVII, A.D. 1771–1774 (London: Printed by T. C. Hansard … for Longman, Hurst, Rees, Orme, &amp; Brown 외, 1813). 표제면에는 「Cobbett」 이름이 없다. 흔히 「Cobbett's Parliamentary History」로 부르고 이 면도 「Cobbett」로 줄여 쓴다. 쪽이 아니라 단(column)에 번호를 매긴다. 953단 머리 「Proceedings in the Lords on the Question of Literary Property.] February 4.」부터 1003단 「Lord Mansfield did not speak.」와 표결 명단까지다. 사용한 사본에서 PDF 면 n 에 단 2n−55 와 2n−54 가 실린다(953·954단 = PDF 504면, 1003·1004단 = PDF 529면). 바이에른 주립도서관 소장본을 Google 이 스캔한 것이다(→ 출처의 권리 확인).</p>
+<p><strong>쓰지 않은 판.</strong> Brown 『Reports of Cases upon Appeals』는 받지 않았다. 흔히 인용하는 「2 Bro. P.C. 129」는 초판(1779) 2권의 해당 쪽이 아님을 확인했고(IA 스캔 leaf 443 에 있음, 인쇄 쪽 미확인), Tomlins 재판(1803)의 쪽일 가능성이 있으나 그 판면은 보지 않았다(미확인). English Reports 의 「98 ER 257」(Burrow 쪽)·「1 ER 837」(Brown 쪽)도 판면을 보지 않았다(미확인). Primary Sources on Copyright 의 1774 기록은 Hansard 계열(=Parliamentary History 17권)을 이미지로 싣는데, 그 이미지는 쓰지 않았다.</p>
+<p><strong>전사 규칙.</strong> <a href="millar-1769.html">밀러 대 테일러 면</a> 개요의 규칙표와 같다. Cobbett(1813)는 긴 s 가 없다. Cobbett 의 이탤릭(인명 등)도 표시하지 않는다. 판면 그대로 둔 식자 특이점은 Burrow 2409쪽 「there may may be」, *2417쪽 「hereafter to printed」, Cobbett 971단 「differred」다. 3절 주석의 Eyre 답 인용도 Burrow 2409쪽 철자 「repect」를 그대로 둔다. 「…」는 이 면이 줄인 자리다.</p>
+<h3 id="excerpts">발췌 범위<a class="hx" href="#excerpts" aria-label="‘발췌 범위’ 절로 바로 가는 링크">#</a></h3>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>판</th>
+<th>쪽·단(PDF 면)</th>
+<th>줄</th>
+<th>처음 ~ 끝</th>
+<th>고른 이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D1</td>
+<td>Burrow</td>
+<td>2408(498)</td>
+<td>5–36</td>
+<td>In the Case of ~ for that Purpose,</td>
+<td>귀족원에 온 경위, 다섯 질문</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>Burrow</td>
+<td>2409(499)</td>
+<td>1–16</td>
+<td>ORDERED, That the further ~ his Reasons.</td>
+<td>2. 15. 진행과 판사 답의 꼴(Eyre 제1문)</td>
+</tr>
+<tr>
+<td>D3</td>
+<td>Burrow</td>
+<td>*2417(507)</td>
+<td>20–39</td>
+<td>SO that ~ hereafter to printed.”</td>
+<td>집계, Mansfield, 파기, 제3문의 쟁점</td>
+</tr>
+<tr>
+<td>D4</td>
+<td>Burrow</td>
+<td>*2418(508)</td>
+<td>1–5</td>
+<td>THE UNIVERSITIES ~ acquired by them.</td>
+<td>대학들의 후속 입법</td>
+</tr>
+<tr>
+<td>C1</td>
+<td>Cobbett</td>
+<td>970~971단(512~513)</td>
+<td>970단 끝 7줄 ~ 971단 중간</td>
+<td>And it being proposed ~ said Questions.</td>
+<td>같은 질문의 Cobbett 판</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>Cobbett</td>
+<td>971단(513)</td>
+<td>「Feb. 15.」 단락</td>
+<td>Feb. 15. ~ as follows:</td>
+<td>2. 15. 진행</td>
+</tr>
+<tr>
+<td>C3</td>
+<td>Cobbett</td>
+<td>992단(523 오른쪽)</td>
+<td>16–25(De Grey 연설 끝 ~ 「February 22.」 단락)</td>
+<td>The Chief Justice answered ~ complained of.”</td>
+<td>마지막 판사 답의 요약, 파기 동의</td>
+</tr>
+<tr>
+<td>C4</td>
+<td>Cobbett</td>
+<td>1003단(529) 왼쪽</td>
+<td>「Lord Mansfield did not speak.」 ~ 표결 명단 끝</td>
+<td>Lord Mansfield ~ bishop of Chester.</td>
+<td>결과와 표결</td>
+</tr>
+<tr>
+<td>C5</td>
+<td>Cobbett</td>
+<td>958단(506) 각주 끝</td>
+<td>「The House of Peers」 ~ 「George the Third.」</td>
+<td>“The House of Peers ~ Bisset's George the Third.</td>
+<td>1813년 판면에 실린 통념</td>
+</tr>
+<tr>
+<td>C6</td>
+<td>Cobbett</td>
+<td>1001~1002단(528)</td>
+<td>Apsley 단락 첫 문장, 1002단 첫 단락 끝</td>
+<td>Lord Chancellor Apsley ~ the appellants.</td>
+<td>원심 명령을 낸 대법관의 입장</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="questions">1. 다섯 질문 — Burrow(1774. 2. 9.)<a class="hx" href="#questions" aria-label="‘1. 다섯 질문 — Burrow(1774. 2. 9.)’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2408쪽)</p>
+<blockquote class="src" lang="en">
+<p>In the Case of Donaldsons against Becket and Others, the Matter came before the House of Lords, upon an Appeal from a Decree of the Court of Chancery, founded upon this Judgment: And what appears from the Minutes is as follows—</p>
+<p>Die Mercurii, 9 Februarii 1774. Donaldsons against Becket and Others.</p>
+<p>ORDERED, That the Judges be directed to deliver their Opinions upon the following Questions (viz.)</p>
+<ol>
+<li>
+<p>Whether at Common Law, an Author of any Book or Literary Composition had the sole Right of first Printing and Publishing the same for Sale; and might bring an Action against any Person who printed published and sold the same without his Consent?</p>
+</li>
+<li>
+<p>If the Author had such Right originally, did the Law take it away, upon his Printing and Publishing such Book or Literary Composition: And might any Person afterward reprint and sell, for his own Benefit, such Book or Literary Composition, against the Will of the Author?</p>
+</li>
+<li>
+<p>If such Action would have lain at Common Law, is it taken away by the Statute of 8th Ann? And is an Author, by the said Statute precluded from every Remedy, except on the Foundation of the said Statute and on the Terms and Conditions prescribed thereby?</p>
+</li>
+</ol>
+<p>ORDERED, That the Judges do deliver their Opinions upon the following Questions (viz.)</p>
+<p>Whether the Author of any Literary Composition and his Assigns, had the sole Right of Printing and Publishing the same in Perpetuity, by the Common Law?</p>
+<p>Whether this Right is any way impeached restrained or taken away by the Statute 8th Ann?</p>
+<p>Whereupon, the Judges desiring that some Time might be allowed them for that Purpose,</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>Donaldsons 가 Becket 등을 상대로 한 사건에서, 이 판결에 기댄 대법관법원 명령(Decree)에 대한 항소로 사안이 귀족원에 올라왔다. 의사록(Minutes)에 나오는 것은 다음과 같다.</p>
+<p>1774년 2월 9일 수요일. Donaldsons 대 Becket 등.</p>
+<p>판사들에게 다음 질문들에 관한 의견을 밝히도록 명한다.</p>
+<ol>
+<li>
+<p>보통법상, 어떤 책이나 문학 저작물의 저자는 그것을 판매용으로 처음 인쇄하고 출판할 유일한 권리를 가졌는가. 그리고 그의 동의 없이 그것을 인쇄·출판·판매한 사람을 상대로 소송을 제기할 수 있었는가.</p>
+</li>
+<li>
+<p>저자가 처음에 그런 권리를 가졌다면, 그 책이나 문학 저작물을 인쇄하고 출판하면 법이 그 권리를 빼앗았는가. 그리고 누구든 그 뒤에 저자의 뜻을 거슬러 자기 이익을 위해 그 책이나 문학 저작물을 다시 인쇄하고 팔 수 있었는가.</p>
+</li>
+<li>
+<p>그런 소송이 보통법상 가능했다면, 그것은 앤 여왕 8년 법률로 없어졌는가. 그리고 저자는 그 법률에 따라, 그 법률에 근거하고 그 법률이 정한 조항과 조건(Terms and Conditions)을 따르는 구제 말고는 모든 구제에서 배제되는가.</p>
+</li>
+</ol>
+<p>판사들에게 다음 질문들에 관한 의견을 밝히도록 명한다.</p>
+<p>[4.] 어떤 문학 저작물의 저자와 그 양수인은 보통법상 그것을 인쇄하고 출판할 유일한 권리를 영구히(in Perpetuity) 가졌는가.</p>
+<p>[5.] 이 권리는 앤 여왕 8년 법률로 어떻게든 손상되거나 제한되거나 없어졌는가.</p>
+<p>이에 판사들이 그 일을 위해 얼마간 시간을 달라고 청하므로,</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>「founded upon this Judgment」.</strong> 대법관법원 명령은 <em>Millar</em> 판결에 기댔다. 같은 쪽 첫 단락이 <em>Millar</em> 의 오류 영장이 진행되지 않았다고 적은 바로 다음이다(→ 밀러 면 6절). Burrow 는 이 사건을 독립된 보고로 세우지 않고 <em>Millar</em> 보고의 뒷이야기로 붙였다.</li>
+<li><strong>「what appears from the Minutes」.</strong> Burrow 는 이 대목을 귀족원 의사록에서 옮겼다고 밝힌다. 그래서 판사의 이유는 하나도 없이 「And gave his Reasons」만 되풀이된다. 이유를 실은 것은 Cobbett 쪽이다.</li>
+<li><strong>번호.</strong> 판면은 앞 세 질문에만 1·2·3 번호를 달고, 둘째 「ORDERED」 아래 두 질문에는 번호가 없다. 판사들의 답에서는 「fourth Question」「fifth Question」으로 부른다. 직역의 [4.]·[5.] 는 이 면이 붙였다.</li>
+<li><strong>질문의 낱말.</strong> 다섯 질문 어디에도 「Copy」, 「Copy-Right」, 「Property」, 「Literary Property」라는 낱말이 없다. 권리는 「sole Right of first Printing and Publishing … for Sale」, 「sole Right of Printing and Publishing … in Perpetuity」로 적힌다. 제1문은 「처음(first)」 인쇄·출판할 권리, 제4문은 영구히 인쇄·출판할 권리다. 이 차이를 읽는 방식이 뒤의 해석 갈림과 이어진다(9절).</li>
+<li><strong>질문의 짜임.</strong> 제1·3문은 <em>Millar</em> 에서 Willes 가 세운 두 질문(보통법상 권리가 있는가, 법률이 없앴는가)과 같은 꼴이다. 제2문은 Yates 의 「출판하면 끝난다」를, 제4문은 「영구」를 따로 묻는다. 제5문은 제3문을 권리(제3문은 소송) 쪽에서 다시 묻는다.</li>
+</ul>
+<h2 id="cobbett-questions">2. 같은 질문의 Cobbett 판<a class="hx" href="#cobbett-questions" aria-label="‘2. 같은 질문의 Cobbett 판’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (970~971단)</p>
+<blockquote class="src" lang="en">
+<p>And it being proposed, That the Judges be directed to deliver their Opinions upon the following Questions;</p>
+<ol>
+<li>
+<p>“Whether, at common law, an author of any book or literary composition, had the sole right of first printing and publishing the same for sale, and might bring an action against any person who printed, published, and sold the same, without his consent?</p>
+</li>
+<li>
+<p>“If the author had such right originally, did the law take it away upon his printing and publishing such book or literary composition, and might any person afterward reprint and sell, for his own benefit, such book or literary composition, against the will of the author?</p>
+</li>
+<li>
+<p>“If such action would have lain at common law, is it taken away by the statute of 8th Anne: and is an author, by the said statute, precluded from every remedy except on the foundation of the said statute, and on the terms and conditions prescribed thereby?”</p>
+</li>
+</ol>
+<p>The same was agreed to; and the said Questions were accordingly put to the Judges.</p>
+<p>Then it was proposed, by lord Camden, That the Judges likewise be directed to deliver their Opinions upon the following Questions;</p>
+<ol>
+<li>
+<p>“Whether the author of any literary composition, and his assigns, had the sole right of printing and publishing the same, in perpetuity, by the common law?</p>
+</li>
+<li>
+<p>“Whether this right is any way impeached, restrained, or taken away, by the statute 8th Anne?”</p>
+</li>
+</ol>
+<p>The same was agreed to; and the said Questions were accordingly put to the Judges. Whereupon, the Judges desiring that some time might be allowed them for that purpose; it was ordered, That the further consideration of this cause be adjourned till Tuesday next; and that the Judges do then attend to deliver their opinions upon the said Questions.</p>
+</blockquote>
+<p><strong>② 직역 — 질문 밖 문장만</strong></p>
+<blockquote>
+<p>그리고 판사들에게 다음 질문들에 관한 의견을 밝히도록 하자는 제안이 있었다. (질문 1~3) 이것이 받아들여져 위 질문들이 판사들에게 붙여졌다.</p>
+<p>이어 Camden 경이, 판사들에게 다음 질문들에 관해서도 의견을 밝히도록 하자고 제안했다. (질문 4·5) 이것이 받아들여져 위 질문들이 판사들에게 붙여졌다. 이에 판사들이 그 일을 위해 얼마간 시간을 달라고 청하므로, 이 사건의 심리를 다음 화요일로 미루고 판사들은 그때 출석해 위 질문들에 관한 의견을 밝히도록 명했다.</p>
+</blockquote>
+<p><strong>③ 주석 — 두 보고의 질문 문언 대조</strong></p>
+<p>다섯 질문을 낱말 단위로 맞대면 낱말 수가 43·46·47·26·16 으로 같고, 다른 낱말은 Burrow 「Ann」 대 Cobbett 「Anne」 두 곳(제3·5문)뿐이다. 나머지 차이는 구두점과 대소문자다. 예를 들어 Burrow 제2문의 「: And might」가 Cobbett 에서는 「, and might」이고, Burrow 제3문의 첫 물음 끝 「?」가 Cobbett 에서는 「:」이다. 다른 것은 질문을 낸 사람의 기록이다. Cobbett 은 1~5 번호를 모두 달고, 제4·5문을 「proposed, by lord Camden」으로 적는다. 앞 세 질문은 「it being proposed」로만 적어 제안자가 없다. Burrow 는 두 「ORDERED」 어디에도 제안자를 적지 않는다.</p>
+<h2 id="answers">3. 판사들의 답<a class="hx" href="#answers" aria-label="‘3. 판사들의 답’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (2409쪽)</p>
+<blockquote class="src" lang="en">
+<p>ORDERED, That the further Consideration of this Cause be adjourned till Tuesday next; and that the Judges do then attend, to deliver their Opinions upon the said Questions.</p>
+<p>Die Martis, 15 Februarii 1774:</p>
+<p>The Lord Chancellor acquainted the House, That the Judges differed in their Opinions upon the said Questions.</p>
+<p>ORDERED, That the Judges present do deliver their Opinions upon the said Questions, seriatim, with their Reasons.</p>
+<p>Accordingly,</p>
+<p>Mr. Baron EYRE was heard upon the said Question—And</p>
+<ol>
+<li>Upon the first Question, delivered his Opinion—That at Common Law, an Author of any Book or Literary Composition had not the sole Right of first Printing and Publishing the same for Sale; and could not bring an Action against any Person who printed published and sold the same without his Consent.—And gave his Reasons.</li>
+</ol>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>이 사건의 심리를 다음 화요일로 미루고, 판사들은 그때 출석해 위 질문들에 관한 의견을 밝히도록 명한다.</p>
+<p>1774년 2월 15일 화요일.</p>
+<p>대법관이 판사들의 의견이 위 질문들에서 갈렸다고 귀족원에 알렸다.</p>
+<p>출석한 판사들은 위 질문들에 관한 의견을 이유와 함께 한 사람씩(seriatim) 밝히도록 명한다.</p>
+<p>이에 따라,</p>
+<p>재무법원 판사(Baron) Eyre 가 위 질문에 관해 진술했다. 그리고</p>
+<ol>
+<li>첫째 질문에 관해 의견을 밝혔다. 보통법상 어떤 책이나 문학 저작물의 저자는 그것을 판매용으로 처음 인쇄하고 출판할 유일한 권리를 가지지 않았고, 그의 동의 없이 그것을 인쇄·출판·판매한 사람을 상대로 소송을 제기할 수 없었다. 그리고 이유를 밝혔다.</li>
+</ol>
+</blockquote>
+<p><strong>③ 판사별 답 — Burrow 판면(2409~*2417쪽)</strong></p>
+<p>모든 답은 위 Eyre 의 제1문 답과 같은 정형 문구로 질문 문언을 되받는다. 아래 표는 그 문구에서 갈리는 낱말만 옮겼다. 「있음」은 제1문 「had the sole Right … and might bring an Action」, 「없음」은 「had not … could not」, 「조건부」는 「had the sole Right of first Printing and Publishing the same; but could not bring an Action against any Person who printed published and sold the same, unless such Person obtained the Copy by Fraud or Violence」다. 제2문 「유지」는 「the Law did not take away his Right」, 「소멸」은 「did take away」. 제3문 「존속」은 「is not taken away」, 「폐지」는 「is taken away」. 제4문은 「had」/「had not」. 제5문 「불가침」은 「is not any way impeached …」, 「제한」은 「is impeached restrained and taken away」다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>차례</th>
+<th>판사(판면 표기)</th>
+<th>날짜·쪽</th>
+<th>제1문</th>
+<th>제2문</th>
+<th>제3문</th>
+<th>제4문</th>
+<th>제5문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Mr. Baron EYRE</td>
+<td>2. 15. 2409~2410</td>
+<td>없음</td>
+<td>소멸</td>
+<td>폐지(형평법상 구제 여지 단서)</td>
+<td>없음</td>
+<td>제한</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mr. Justice NARES</td>
+<td>2. 15. 2410</td>
+<td>있음</td>
+<td>유지</td>
+<td>폐지</td>
+<td>있음</td>
+<td>제한</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Mr. Justice ASHURST</td>
+<td>2. 15. 2410~*2411</td>
+<td>있음</td>
+<td>유지</td>
+<td>존속</td>
+<td>있음</td>
+<td>불가침</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mr. Justice BLACKSTON(Ashurst 가 대독)</td>
+<td>2. 15. *2411~*2412</td>
+<td>있음</td>
+<td>유지</td>
+<td>존속</td>
+<td>있음</td>
+<td>불가침</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Mr. Justice WILLES</td>
+<td>2. 17. *2412</td>
+<td>있음</td>
+<td>유지</td>
+<td>존속</td>
+<td>있음</td>
+<td>불가침</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Mr. Justice ASTON</td>
+<td>2. 17. *2413</td>
+<td>있음</td>
+<td>유지</td>
+<td>존속</td>
+<td>있음</td>
+<td>불가침</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Mr. Baron PERROTT</td>
+<td>2. 17. *2413~*2414</td>
+<td>조건부</td>
+<td>소멸</td>
+<td>폐지</td>
+<td>없음</td>
+<td>제한</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Mr. Justice GOULD</td>
+<td>2. 17. *2414~*2415</td>
+<td>있음</td>
+<td>유지</td>
+<td>폐지</td>
+<td>있음</td>
+<td>제한</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Mr. Baron ADAMS</td>
+<td>2. 17. *2415</td>
+<td>조건부</td>
+<td>소멸</td>
+<td>폐지</td>
+<td>없음</td>
+<td>제한</td>
+</tr>
+<tr>
+<td>10</td>
+<td>The Lord Chief Baron of the Court of Exchequer</td>
+<td>2. 21. *2416</td>
+<td>있음</td>
+<td>유지</td>
+<td>존속</td>
+<td>있음</td>
+<td>불가침</td>
+</tr>
+<tr>
+<td>11</td>
+<td>The Lord Chief Justice of the Court of Common Pleas</td>
+<td>2. 21. *2416~*2417</td>
+<td>있음</td>
+<td>소멸</td>
+<td>폐지</td>
+<td>없음</td>
+<td>제한</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>날짜.</strong> 「Die Martis, 15 Februarii」(2409), 「Die Jovis, 17 Februarii」(*2412), 「Die Lunæ, 21 Februarii」(*2416). 라틴어 요일(화·목·월)은 그레고리력 계산과 맞는다. 질문을 정한 2월 9일은 수요일(Mercurii)이다.</li>
+<li><strong>Blackstone.</strong> 「confined to his Room with the Gout」라 Ashurst 가 그의 의견을 대신 전했다(*2411). 판면 철자는 본문 「BLACKSTON」, 난외 「Mr. Justice Blackston.」이다. 다섯 문항 모두 저자 쪽이다. 그는 <em>Millar</em> 의 두 번째 변론에서 원고 쪽 변호인이었다(→ <a href="millar-1769.html">밀러 대 테일러 면</a> 개요).</li>
+<li><strong>두 수석.</strong> Burrow 는 재무법원 수석판사와 민사법원 수석재판관의 이름을 적지 않고 직함만 쓴다. Cobbett 은 「Lord Chief Baron Smythe」, 「Lord Chief Justice De Grey」로 이름을 적는다.</li>
+<li><strong>Eyre 의 단서.</strong> 제3문 답은 그 소송이 법률로 없어졌다고 하면서 「there may may be a Remedy in Equity upon the Foundation of the Statute, independent of the Terms and Conditions prescribed by the Statute, in repect of Penalties enacted thereby」라고 덧붙인다(2409쪽, 발췌 밖. 「may may」「repect」는 판면 그대로). 법률이 정한 벌칙(Penalties)에 관한 조항·조건과는 별개로, 법률에 근거한 형평법상 구제가 있을 수 있다는 단서다.</li>
+<li><strong>같은 판사의 답끼리.</strong> Nares 와 Gould 는 제1·2·4문에서 저자 쪽(영구 보통법상 권리 있음)이고 제3문에서는 소송이 법률로 없어졌다는 쪽, 제5문에서는 권리가 법률로 제한되었다는 쪽이다. 두 사람이 「있었으나 법률이 대체했다」는 답을 만든다.</li>
+</ul>
+<h2 id="tally">4. 집계, Mansfield, 파기<a class="hx" href="#tally" aria-label="‘4. 집계, Mansfield, 파기’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (*2417쪽)</p>
+<blockquote class="src" lang="en">
+<p>SO that, of the Eleven Judges, there were Eight to Three, upon the first Question; Seven to Four, upon the Second; and Five to Six, upon the Third.</p>
+<p>It was notorious, that Lord MANSFIELD adhered to his Opinion; and therefore concurred with the Eight, upon the first Question; with the Seven, upon the Second; and with the Five, upon the Third. But it being very unusual, (from Reasons of Delicacy,) for a PEER to support his own Judgment, upon an Appeal to the House of Lords, he did not speak.</p>
+<p>And the Lord Chancellor seconding Lord CAMDEN's Motion “to reverse;” The Decree was REVERSED.</p>
+<p>The Argument upon the third Question turned greatly upon the Meaning of the Proviso in the 8th of Queen Ann, which saves the Rights of the Universities. It is the 9th Clause, and runs in these Words—“PROVIDED that nothing in this Act contained shall extend or be construed to extend, either to prejudice or confirm any Right that the said Universities or any of them, or any Person or Persons, have or claim to have, to the printing or reprinting any Book or Copy already printed, or hereafter to printed.”</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>그리하여 판사 열한 명 가운데 첫째 질문에서는 8 대 3, 둘째에서는 7 대 4, 셋째에서는 5 대 6 이었다.</p>
+<p>Mansfield 경이 자기 의견을 고수했고, 그래서 첫째 질문에서는 8명과, 둘째에서는 7명과, 셋째에서는 5명과 의견을 같이했다는 것은 널리 알려진(notorious) 일이었다. 그러나 귀족(PEER)이 귀족원 항소심에서 자기 판결을 지지하는 것은 (예의상의 이유로) 매우 이례적인 일이었으므로 그는 말하지 않았다.</p>
+<p>그리고 대법관이 「파기하자」는 Camden 경의 동의(Motion)에 재청하여, 명령은 파기되었다(REVERSED).</p>
+<p>셋째 질문의 논증은 대학들의 권리를 유보하는 앤 여왕 8년 법률의 단서(Proviso)가 무엇을 뜻하느냐에 크게 걸렸다. 그것은 제9조이고, 문언은 이렇다. 「다만 이 법의 어떤 내용도, 위 대학들이나 그 가운데 어느 대학, 또는 어떤 사람이나 사람들(Person or Persons)이 이미 인쇄되었거나 앞으로 인쇄될 책이나 카피를 인쇄하거나 재인쇄하는 데 대하여 가지고 있거나 가지고 있다고 주장하는 권리를 해치거나 확인하는 것으로 확장되거나 해석되지 아니한다.」</p>
+</blockquote>
+<p><strong>③ 주석 — 판면 답으로 다시 센 값</strong></p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>질문</th>
+<th>저자 쪽</th>
+<th>반대쪽</th>
+<th>Burrow 의 문장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 보통법상 권리·소권</td>
+<td>8(Nares·Ashurst·Blackstone·Willes·Aston·Gould·재무법원 수석·민사법원 수석)</td>
+<td>3(Eyre 없음, Perrott·Adams 조건부)</td>
+<td>「Eight to Three」</td>
+</tr>
+<tr>
+<td>2 출판으로 사라지는가</td>
+<td>7(유지)</td>
+<td>4(Eyre·Perrott·Adams·민사법원 수석)</td>
+<td>「Seven to Four」</td>
+</tr>
+<tr>
+<td>3 소송이 법률로 없어졌는가</td>
+<td>5(존속: Ashurst·Blackstone·Willes·Aston·재무법원 수석)</td>
+<td>6(폐지: Eyre·Nares·Perrott·Gould·Adams·민사법원 수석)</td>
+<td>「Five to Six」</td>
+</tr>
+<tr>
+<td>4 영구적 보통법상 권리</td>
+<td>7(있음)</td>
+<td>4(Eyre·Perrott·Adams·민사법원 수석)</td>
+<td>세지 않음</td>
+</tr>
+<tr>
+<td>5 권리가 법률로 제한되었는가</td>
+<td>5(불가침)</td>
+<td>6(제한)</td>
+<td>세지 않음</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>3절 표의 판면 답으로 세면 Burrow 의 세 숫자가 그대로 나온다. Burrow 는 숫자를 저자 쪽부터 적었다(셋째만 「Five to Six」). 조건부 답 둘(Perrott·Adams)은 제1문의 「3」에 들어 있다.</li>
+<li>Burrow 는 제4·5문을 세지 않았다. 이 면이 센 값은 제4문 7 대 4, 제5문 5 대 6 이다. 제5문의 짝은 제3문과 판사마다 같다.</li>
+<li>Mansfield 를 Burrow 의 진술대로 8명·7명·5명 쪽에 더하면 9 대 3, 8 대 4, 6 대 6 이 된다(이 면의 셈). 셋째 질문의 5명은 소수 쪽이므로, 그가 늘 다수 편이었던 것은 아니다. Burrow 는 이 합계를 적지 않는다. Mansfield 가 동의했다는 근거로 든 것은 「notorious」라는 보고자의 말뿐이고, 그가 말하지 않았다는 데는 두 보고가 같다.</li>
+<li>파기 문장은 동의를 낸 사람(Camden)과 재청한 사람(대법관)을 적고, 표결 수와 날짜, 이유를 적지 않는다. 이 쪽의 마지막 날짜 표시는 2월 21일(*2416)이다.</li>
+</ul>
+<h2 id="third">5. 셋째 질문과 대학<a class="hx" href="#third" aria-label="‘5. 셋째 질문과 대학’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (*2418쪽, 난외 「* 15 G. 3. c. 53.」)</p>
+<blockquote class="src" lang="en">
+<p>THE UNIVERSITIES, alarmed at the Consequences of this Determination, applied for and obtained an Act of Parliament establishing, in perpetuity, their Right to all the Copies given them heretofore, or which might hereafter be given to or acquired by them.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>대학들은 이 판단의 결과에 놀라, 지금까지 자기들에게 주어졌거나 앞으로 주어지거나 자기들이 얻을 모든 카피에 대한 권리를 영구히 확립하는 의회 법률을 청원해 얻었다.</p>
+</blockquote>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>제9조의 인용.</strong> Burrow 가 옮긴 제9조 끝은 「hereafter to printed」다. 러프헤드 판 1710년 법 제9조(→ <a href="anne-1710.html">앤 여왕법 면</a> 7-2절)와 견주면 「be」가 빠진 꼴이다. 같은 단서를 인용한 <em>Millar</em> 의 Willes 의견(2334쪽)은 「hereafter to be printed」로 적는다. Burrow 의 인용 실수로 보인다.</li>
+<li><strong>단서가 셋째 질문에 걸린 이유.</strong> 단서는 대학 등의 권리를 「해치지도 확인하지도 않는다」. Mansfield 는 <em>Millar</em> 에서 이 단서의 「any Right」가 법률 기간 말고 다른 권리, 곧 보통법상 권리를 남겨 둔다고 읽었다(밀러 면 5절 주석). Burrow 는 귀족원 논증도 이 단서를 두고 갈렸다고 적을 뿐, 누가 어떻게 읽었는지는 적지 않는다.</li>
+<li><strong>후속 법률.</strong> 난외 「15 G. 3. c. 53.」은 조지 3세 15년의 법률이다. 대학의 카피를 영구히 보장했다는 내용은 Burrow 의 서술이고, 그 법률 판면은 보지 않았다(미확인). 귀족원 결정 뒤 대학만 따로 영구 권리를 얻었다는 기록은, 결정이 적어도 대학 밖의 영구 권리를 인정하지 않는 것으로 당시에 읽혔다는 정황이다.</li>
+</ul>
+<h2 id="proceedings">6. Cobbett 의 진행과 결말<a class="hx" href="#proceedings" aria-label="‘6. Cobbett 의 진행과 결말’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 원문</strong> (971단)</p>
+<blockquote class="src" lang="en">
+<p>Feb. 15. The Lord Chancellor acquainted the House, That the Judges differred in their Opinions upon the said Questions, upon which, it was ordered, That the Judges present do deliver their Opinions upon the said Questions seriatim, with their Reasons. Accordingly,</p>
+<p>Mr. Baron Eyre first rose and delivered his Opinion, with the Reasons whereon that opinion was founded, in substance as follows:</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>2월 15일. 대법관이 판사들의 의견이 위 질문들에서 갈렸다(differred)고 귀족원에 알렸다. 이에 출석한 판사들은 위 질문들에 관한 의견을 이유와 함께 한 사람씩 밝히도록 명했다. 이에 따라,</p>
+<p>재무법원 판사 Eyre 가 먼저 일어나 의견과 그 근거가 된 이유를 밝혔는데, 요지는 다음과 같다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (992단)</p>
+<blockquote class="src" lang="en">
+<p>The Chief Justice answered the first question in the affirmative; the second and fourth in the negative; and the third and fifth in the affirmative.</p>
+<p>February 22. The Judges having all delivered their Opinions except lord Mansfield, who declined speaking as a Judge, it was this day moved, “to reverse the Decree complained of.”</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>수석재판관은 첫째 질문에는 긍정으로, 둘째와 넷째에는 부정으로, 셋째와 다섯째에는 긍정으로 답했다.</p>
+<p>2월 22일. 판사로서 말하기를 사양한 Mansfield 경을 빼고 판사들이 모두 의견을 밝혔으므로, 이날 「항소 대상 명령을 파기하자」는 동의가 제출되었다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (1001~1002단)</p>
+<blockquote class="src" lang="en">
+<p>Lord Chancellor Apsley prefaced what he was about to say, by declaring, that he had made the decree entirely as of course, in pursuance of the decision upon the right in the court of King's-bench, and that as what he had decreed, as a chancellor, was merely a step in the gradation to a final and determinate issue in the House of Peers, he was totally unbiassed upon the question, and therefore could speak to it as fairly from his own sense of it, as any one of the judges, or any of the lords present. … and concluded with declaring that he was clearly of opinion with the appellants.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>대법관 Apsley 는 말하려는 것에 앞서 이렇게 밝혔다. 자기가 그 명령을 낸 것은 왕좌법원의 권리 판단에 따라 전적으로 당연한 절차로(as of course)였고, 대법관으로서 명한 것은 귀족원에서 최종적이고 확정적인 결론으로 가는 한 단계일 뿐이므로 이 문제에 전혀 치우치지 않았으며, 따라서 어느 판사나 출석한 어느 귀족 못지않게 자기 생각대로 공정하게 말할 수 있다고. … 그리고 항소인들의 의견에 분명히 동의한다고 밝히며 끝맺었다.</p>
+</blockquote>
+<p><strong>① 원문</strong> (1003단)</p>
+<blockquote class="src" lang="en">
+<p>Lord Mansfield did not speak.</p>
+<p>Ordered, That the Decree be reversed without costs of suit.</p>
+<p>List of those noblemen who divided on the above question for reversing the Decree: dukes of Roxburgh, Bolton; earls of Denbigh, Gower, Sandwich, Spencer, Radnor, Jersey, Northington, Oxford, Abercorn, Loudon, Roseberry; viscounts Say and Sele, Weymouth, Falmouth; lords Camden, Ravensworth, Montague; bishops of St. Asaph, Litchfield and Coventry.—For confirming the Decree: dukes of Northumberland, Portland; marquis of Rockingham; earls of Carlisle, Fitzwilliam; viscounts Dudley, Torrington; lords Bruce, Lyttelton; archbishop of Canterbury; bishop of Chester.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>Mansfield 경은 말하지 않았다.</p>
+<p>명령을 소송비용 없이(without costs of suit) 파기한다고 명했다.</p>
+<p>위 명령 파기 문제에서 갈라선(divided) 귀족들의 명단: (아래 표) — 명령 유지 쪽: (아래 표)</p>
+</blockquote>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>쪽</th>
+<th>명단(판면 차례)</th>
+<th>이름 수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>파기(for reversing)</td>
+<td>공작 Roxburgh, Bolton / 백작 Denbigh, Gower, Sandwich, Spencer, Radnor, Jersey, Northington, Oxford, Abercorn, Loudon, Roseberry / 자작 Say and Sele, Weymouth, Falmouth / 남작 Camden, Ravensworth, Montague / 주교 St. Asaph, Litchfield and Coventry</td>
+<td>2 + 11 + 3 + 3 + 2 = 21</td>
+</tr>
+<tr>
+<td>유지(for confirming)</td>
+<td>공작 Northumberland, Portland / 후작 Rockingham / 백작 Carlisle, Fitzwilliam / 자작 Dudley, Torrington / 남작 Bruce, Lyttelton / 캔터베리 대주교 / 체스터 주교</td>
+<td>2 + 1 + 2 + 2 + 2 + 1 + 1 = 11</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>③ 주석</strong></p>
+<ul>
+<li><strong>「Say and Sele」</strong>은 한 작위, 「Litchfield and Coventry」는 한 주교구라 각각 하나로 셌다. 21 과 11 은 이 면이 명단에서 센 이름 수다. Cobbett 은 합계를 적지 않는다.</li>
+<li><strong>연설한 사람과 명단.</strong> Cobbett 은 2월 22일에 Camden(992~1001단), 대법관 Apsley(1001~1002단), Lyttelton(1002단), 칼라일 주교, Effingham(1003단)의 발언을 싣는다. 명단에 이름이 있는 사람은 Camden(파기)과 Lyttelton(유지)뿐이다. 대법관, 칼라일 주교, Effingham 은 명단에 없다. 명단의 「earls of Carlisle」는 칼라일 백작이고 주교와 다른 사람이다.</li>
+<li><strong>Apsley 의 자리.</strong> 원심 명령을 낸 대법관이 그 명령의 파기 쪽에 섰다. 그는 명령이 <em>Millar</em> 판결에 따른 「당연한 절차(as of course)」였다고 말한다. Burrow 가 적은 「대법관의 재청」과 맞는다.</li>
+<li><strong>Mansfield.</strong> 2월 22일 단락은 그가 「판사로서 말하기를 사양」했다고, 1003단은 「말하지 않았다」고 적는다. 귀족으로서 표결에 참여했는지는 명단에 그의 이름이 없다는 것 말고는 알 수 없다.</li>
+</ul>
+<h2 id="reports">7. 두 보고 대조표<a class="hx" href="#reports" aria-label="‘7. 두 보고 대조표’ 절로 바로 가는 링크">#</a></h2>
+<p>판면에서 확인한 것만 적었다. 「일치」는 같은 낱말·같은 취지라는 뜻이다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>자리</th>
+<th>Burrow 4권(1776)</th>
+<th>Parliamentary History 17권(1813)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>당사자 표기</td>
+<td>「Donaldsons against Becket and Others」(2408)</td>
+<td>「Alexander Donaldson and John Donaldson are appellants, and Thomas Beckett and others are respondents」(954단)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>질문 문언</td>
+<td>2절</td>
+<td>낱말 같음. 「Ann」/「Anne」 두 곳, 구두점·대소문자 차이</td>
+</tr>
+<tr>
+<td>3</td>
+<td>질문 번호·제안자</td>
+<td>1~3 번호, 4·5 번호 없음, 제안자 없음</td>
+<td>1~5 번호, 4·5 는 「proposed, by lord Camden」</td>
+</tr>
+<tr>
+<td>4</td>
+<td>날짜</td>
+<td>2. 9.(질문), 2. 15., 2. 17., 2. 21. 파기 날짜 없음</td>
+<td>2. 4.(변론 시작, 953단), 2. 7.(변론, 957단), 2. 9.(968단, 그 아래 970~971단에 질문), 2. 15., 2. 17., 2. 21., 2. 22.(파기 동의·연설·명령)</td>
+</tr>
+<tr>
+<td>5</td>
+<td>판사 차례</td>
+<td>Eyre, Nares, Ashurst, Blackstone(대독) / Willes, Aston, Perrott, Gould, Adams / 두 수석</td>
+<td>같은 차례</td>
+</tr>
+<tr>
+<td>6</td>
+<td>두 수석의 이름</td>
+<td>직함만</td>
+<td>Smythe, De Grey</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Eyre 제3문</td>
+<td>「there may may be a Remedy in Equity」, 「independent」, 「in repect of」</td>
+<td>「there may be a remedy in equity」, 「independant」, 「in respect of」(975단). 결론과 단서의 취지, 그 밖의 정형 답 일치</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Nares</td>
+<td>정형 답: 제3문 폐지, 제5문 제한</td>
+<td>정형 답 일치(976단). 그 앞 서술은 「why the statute of queen Anne did not take it away」(975단), 「the statute, he said, did not take away the common law remedy」(976단)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Ashurst</td>
+<td>정형 답: 제3문 존속</td>
+<td>「accorded in opinion with Mr. Justice Nares」(976단) 뒤에 같은 정형 답(978단) — 서술과 정형 답이 어긋남</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Blackstone</td>
+<td>다섯 문항 저자 쪽</td>
+<td>정형 답 일치(978단)</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Willes·Aston</td>
+<td>다섯 문항 저자 쪽</td>
+<td>Willes 는 「1st, 2nd, and 4th」 저자 쪽, 「3rd and 5th」 「not any way impeached」(979~980단). Aston 은 서수를 낱말로 쓰고 「third and fifth」 「not any ways impeached」(981단) — 방향 일치</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Perrott</td>
+<td>제1문 조건부, 나머지 반대쪽</td>
+<td>「answered the first, second, and fourth questions in the negative」(983단). 제3·5문 답 문장 없음, 연설 끝에 법률이 「entirely and effectually took it away」(984단)</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Gould</td>
+<td>제1·2·4문 저자 쪽, 제3·5문 폐지</td>
+<td>「Under this idea he answered the first, second, and fourth questions.」 — 찬반 없음(985단). 제3·5문은 법률이 이전 권리를 「entirely took away」(985단)</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Adams</td>
+<td>제1문 조건부, 제2·4문 반대쪽, 제3문 폐지, 제5문 제한</td>
+<td>「first, second, and fourth questions in the negative」(985단), 「The baron answered the third and fifth questions in the negative.」(986단)</td>
+</tr>
+<tr>
+<td>15</td>
+<td>재무법원 수석</td>
+<td>저자 쪽 다섯</td>
+<td>「first, second, and fourth … in the affirmative」(987단), 「third and fifth … in the negative」(988단) — 일치</td>
+</tr>
+<tr>
+<td>16</td>
+<td>민사법원 수석</td>
+<td>제1문 있음, 제2문 소멸, 제3문 폐지, 제4문 없음, 제5문 제한</td>
+<td>「first … affirmative; the second and fourth in the negative; and the third and fifth in the affirmative」(992단)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>집계</td>
+<td>「Eight to Three … Seven to Four … Five to Six」</td>
+<td>집계 문장 없음</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Mansfield</td>
+<td>8명·7명·5명과 의견이 같았던 것이 「notorious」(제3문의 5명은 소수 쪽), 말하지 않음</td>
+<td>「declined speaking as a Judge」(992단), 「did not speak」(1003단). 동의 여부 없음</td>
+</tr>
+<tr>
+<td>19</td>
+<td>파기</td>
+<td>Camden 동의, 대법관 재청, 「REVERSED」</td>
+<td>동의 제출(제출자 이름 없음), 다섯 사람 발언, 「reversed without costs of suit」, 표결 명단 21 대 11</td>
+</tr>
+<tr>
+<td>20</td>
+<td>대학</td>
+<td>제3문 논증이 제9조 단서에 걸림, 대학의 후속 법률(난외 15 G. 3. c. 53)</td>
+<td>후속 입법의 기록은 없다(953~1003단). 대학이 제9조 단서의 대상이라는 논의는 Willes(980단)·Adams(986단) 연설에 있다</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>「affirmative」·「negative」를 읽는 법.</strong> Cobbett 의 요약 문장에서 이 두 낱말은 늘 질문 문언의 긍정·부정이 아니다. 둘째 질문은 「법이 권리를 빼앗았는가」인데, Smythe 는 Burrow 에서 「빼앗지 않았다」고 답했고 Cobbett 은 그를 둘째 질문 「affirmative」로 적는다. De Grey 는 Burrow 에서 「빼앗았다」인데 Cobbett 은 「negative」다. 둘째 질문에서 Cobbett 은 저자 쪽을 「affirmative」로 쓴 것이다. 셋째·다섯째 질문에서는 질문 문언 그대로다. Smythe 의 「negative」는 「없어지지 않았다」, De Grey 의 「affirmative」는 「없어졌다」로 두 보고가 맞는다. 이 읽기로 Adams 의 「third and fifth … in the negative」를 읽으면 「없어지지 않았다」가 되어 Burrow(폐지·제한)와 반대다. Cobbett 이 실은 Adams 연설(986단)은 법률이 「전에 없던 재산을 만들었고」 보통법상 권리는 없었다고 하므로, 「없앨 권리가 애초에 없었다」는 뜻의 「negative」로 읽을 여지도 있다. 어느 보고가 Adams 의 답을 바르게 적었는지는 두 판면만으로 정해지지 않는다(미확정). Burrow 의 제3문 「Five to Six」는 Adams 를 폐지 쪽으로 센 값이다.</p>
+<h2 id="words">8. 낱말 세기<a class="hx" href="#words" aria-label="‘8. 낱말 세기’ 절로 바로 가는 링크">#</a></h2>
+<p>전사한 발췌 안에서 센 값이다(대소문자 무시, 하이픈 꼴 포함). 낱말 수는 공백으로 나눈 단위이고, 이 면이 줄인 자리의 「…」는 세지 않았다. 「copy-right」 같은 복합어는 그 복합어 줄에서만 센다.</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>낱말</th>
+<th>Burrow D1~D4(640 낱말)</th>
+<th>Cobbett C1~C6(687 낱말)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>common law(Common Law)</td>
+<td>4</td>
+<td>3</td>
+</tr>
+<tr>
+<td>common law right</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>literary property</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>copy·copies</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>copy-right</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>perpetu-</td>
+<td>2</td>
+<td>1</td>
+</tr>
+<tr>
+<td>sole right</td>
+<td>3</td>
+<td>2</td>
+</tr>
+</tbody>
+</table></div>
+<p>질문과 판사 답의 정형 문구는 「sole Right of … Printing and Publishing」으로 권리를 부른다. Burrow 발췌에서 「Copy」는 제9조 인용(D3)과 대학 단락(D4)에만 나온다. 발췌 밖에서는 Perrott·Adams 의 조건부 답(「obtained the Copy by Fraud or Violence」, *2413·*2415)에도 있다. Cobbett 쪽 「copy-right」는 C5, 곧 편자가 각주로 옮긴 Bisset 의 문장에만 있다. 판사·귀족들의 연설 본문(발췌 밖)에서 Cobbett 이 「copy right」「copy-right」를 쓰는 곳은 있다(Willes 979단 「the author's copy right」 등). 연설 전체의 횟수는 세지 않았다.</p>
+<h2 id="myths">9. 통념 대 원문<a class="hx" href="#myths" aria-label="‘9. 통념 대 원문’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>① 1813년 판면에 실린 통념</strong> (958단, Cobbett 이 953단 각주로 실은 Bisset 인용의 끝)</p>
+<blockquote class="src" lang="en">
+<p>“The House of Peers concurred in his opinion, the decree was reversed, and thenceforth literary property depends on the statute of the 8th of queen Anne, which secures to the author or his assigns an exclusive property for 14 years, and 14 years after the expiration of that period if he so long live; but, on the expiration of the one or both of these terms, ordains the copy-right to be at an end.” Bisset's George the Third.</p>
+</blockquote>
+<p><strong>② 직역</strong></p>
+<blockquote>
+<p>「귀족원은 그(Camden)의 의견에 동의했고, 명령은 파기되었다. 그 뒤로 문학 재산은 앤 여왕 8년 법률에 달려 있으니, 그 법률은 저자 또는 그 양수인에게 14년 동안, 그리고 그 기간이 끝난 뒤 저자가 살아 있으면 다시 14년 동안 배타적 재산을 보장하되, 둘 가운데 하나 또는 둘 다의 기간이 끝나면 카피권(copy-right)이 끝나도록 정한다.」 Bisset 『George the Third』.</p>
+<p><strong>통념.</strong> 「Donaldson 은 보통법상 영구 저작권을 부정하고, 저작권을 앤 여왕법이 정한 기간에 복속시켰다.」 위 Bisset 인용이 이 통념의 19세기 판이다.</p>
+<p><strong>판사들이 답한 것(Burrow 판면).</strong> 보통법상 권리 8 대 3, 출판으로 사라지지 않음 7 대 4, 영구적 보통법상 권리 7 대 4. 판사 다수는 영구 권리가 있었다고 답했다. 그 권리가 앤 여왕법으로 없어졌는가(제3문)·제한되었는가(제5문)에서만 6 대 5 로 「그렇다」가 많았다. 통념의 앞 절반(「부정」)은 판사 답의 다수와 어긋나고, 뒤 절반(「복속」)은 6 대 5 의 다수와 맞는다.</p>
+<p><strong>귀족원이 의결한 것.</strong> 두 보고 모두 명령의 파기만 적는다. Burrow 는 「The Decree was REVERSED」, Cobbett 은 「reversed without costs of suit」와 21 대 11 의 이름 명단이다. 귀족들이 다섯 질문 가운데 무엇에 동의해 파기했는지는 어느 판면에도 없다. Cobbett 의 연설 요지(Camden 은 보통법상 권리를 부정, Apsley 는 항소인 쪽, Lyttelton 은 저자 쪽)는 연설한 다섯 사람의 입장이지 표결 이유가 아니다. Bisset 의 「concurred in his opinion」은 이 간극을 Camden 의 의견으로 메운 서술이다.</p>
+<p><strong>해석이 갈리는 곳.</strong> Ronan Deazley 의 해설(Primary Sources on Copyright, 2008)은 세 갈래로 통념에 이의를 단다. 이 면은 해설의 문장을 옮기지 않고 절·주 번호와 요지만 적는다. (가) §4 와 주 9~10 은 Nares 의 의견이 귀족원에서 잘못 기록되었다고 보고, 제3문의 다수를 반대로 센다(법률이 보통법상 권리를 해치지 않는다는 쪽이 6). 근거로 든 것 가운데 하나가 Cobbett 975단의 Nares 서술이다(이 면 7절 8행). (나) §4 와 주 11~12 는 제1문의 「처음 인쇄하고 출판할 권리」를 원고에 대한 권리로만 읽을 수 있다고 보고, Eyre·Perrott·Adams·De Grey 를 보통법상 저작권 자체를 부정한 쪽으로 센다. (다) §5 는 귀족들에게 걸린 질문이 원심 명령의 파기 여부 하나였고, 그 파기는 법률이 새 권리를 만든 것인지 기존 권리를 없앤 것인지에 대해 아무 말도 하지 않는다고 본다. Burrow 판면의 정형 답은 Nares 를 폐지 쪽으로 적는다. 이 면은 (가)의 판단을 내리지 않는다.</p>
+<p><strong>그래서.</strong> 판면에 맞는 요약은 이렇다. 「판사들은 영구적 보통법상 권리가 있었다는 데 7 대 4, 그것이 앤 여왕법으로 없어졌다는 데 6 대 5 로 답했고(Burrow 기록, Nares 의 답은 다툼이 있다), 귀족원은 이유를 적지 않은 채 대법관법원 명령을 소송비용 없이 파기했다(표결 명단 21 대 11).」 「부정」과 「복속」을 하나로 묶은 통념은 판사 답의 둘째 다수와 귀족원의 결과를 이은 해석이다.</p>
+</blockquote>
+<h2 id="korea">10. 현행 한국법 대응<a class="hx" href="#korea" aria-label="‘10. 현행 한국법 대응’ 절로 바로 가는 링크">#</a></h2>
+<p>국가법령정보센터(law.go.kr), 2026-12-03 조회. 저작권법 법령ID 000798, MST(법령일련번호) 285693(시행 2026-10-29). 2027 시행 예정 개정 두 건은 이 면이 인용한 조문의 시행예정본과 대조하지 않았다(제11조만 2027-01-01 시행본과 같음을 확인).</p>
+<div class="wrap"><table>
+<thead>
+<tr>
+<th>1774년 판면의 요소</th>
+<th>현행법</th>
+<th>같은 점 / 다른 점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>제1문 「sole Right of first Printing and Publishing」</td>
+<td>제11조 ① 「저작자는 그의 저작물을 공표하거나 공표하지 아니할 것을 결정할 권리를 가진다.」</td>
+<td>「처음」 출판할 권리를 원고에 대한 권리로 읽으면(9절 (나)) 공표권의 자리다. 현행법은 이것을 저작재산권과 따로 둔다</td>
+</tr>
+<tr>
+<td>제2문 출판하면 권리가 사라지는가</td>
+<td>제10조 ② 「저작권은 저작물을 창작한 때부터 발생하며 어떠한 절차나 형식의 이행을 필요로 하지 아니한다.」, 제39조 ①</td>
+<td>현행법에서 권리는 공표와 상관없이 창작으로 생기고, 공표했다고 끝나지 않는다</td>
+</tr>
+<tr>
+<td>제3·5문 보통법상 권리와 법률</td>
+<td>제10조 ②</td>
+<td>현행법에는 법률 밖의 보통법상 저작권이 없다. 권리의 발생·내용·기간을 모두 법률이 정한다</td>
+</tr>
+<tr>
+<td>제4문 「in Perpetuity」</td>
+<td>제39조 ① 「저작재산권은 이 관에 특별한 규정이 있는 경우를 제외하고는 저작자가 생존하는 동안과 사망한 후 70년간 존속한다.」</td>
+<td>영구 권리는 없다. 기간은 1710년 법의 14년(+14년)이 아니라 원칙상 저작자 생애와 사후 70년이다(무명 저작물과 널리 알려지지 아니한 이명이 표시된 저작물, 업무상저작물, 영상저작물은 공표한 때부터 70년 — 제40조 ①·제41조·제42조. 제40조 ① 단서·②의 예외, 제41조·제42조의 단서(창작한 때부터 50년 이내에 공표되지 아니하면 창작한 때부터 70년)가 있다)</td>
+</tr>
+<tr>
+<td>Camden 「Knowledge and science are not things to be bound in such cobweb chains」(1001단)</td>
+<td>제35조의5 ① 「제23조부터 제35조의4까지, 제101조의3부터 제101조의5까지의 경우 외에 저작물의 일반적인 이용 방법과 충돌하지 아니하고 저작자의 정당한 이익을 부당하게 해치지 아니하는 경우에는 저작물을 이용할 수 있다.」</td>
+<td>Camden 은 공중의 이용을 권리 부정의 근거로 썼다. 현행법은 권리를 인정한 뒤 이용을 제한 규정으로 연다</td>
+</tr>
+<tr>
+<td>대학의 영구 권리(*2418, 15 G. 3. c. 53)</td>
+<td>—</td>
+<td>현행 저작권법에는 특정 기관의 영구 권리나 그 기관만의 기간이 없다. 기간은 제39조~제42조가 저작물의 종류와 저작자 표시에 따라 정한다</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="limits">한계 및 반론<a class="hx" href="#limits" aria-label="‘한계 및 반론’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li>Cobbett 쪽은 953~1003단 가운데 질문·진행·결말과 판사별 답 문장만 읽었다. 변론(Thurlow·Dalrymple 등), Camden 연설 본문, 판사들의 이유 대부분은 읽지 않았다. Cobbett 이 무엇을 바탕으로 보고를 엮었는지는 이 범위에서 적혀 있지 않다(미확인).</li>
+<li>당시 신문·『Gentleman's Magazine』 등 다른 보고, 귀족원 의사록 원본, Brown 의 두 판, English Reports 와는 대조하지 않았다. 판사 답의 「정본」이 무엇인지는 판면 둘로 가려지지 않는다.</li>
+<li>Deazley 해설은 요지와 절·주 번호만 적었다. 그 해설이 든 Abrams(1983)·Rose(1993)·Deazley(2004)는 보지 않았다.</li>
+<li>직역은 작성자가 판면에서 새로 했다. 관직명(재무법원 판사, 민사법원 수석재판관 등)의 한국어 이름은 작성자가 고른 것이다.</li>
+</ul>
+<h2 id="related">함께 읽을 면<a class="hx" href="#related" aria-label="‘함께 읽을 면’ 절로 바로 가는 링크">#</a></h2>
+<ul>
+<li><a href="us-copyright-1790.html">미국 1790년 저작권법</a> — 16년 뒤 미국 첫 저작권법의 문언과 1845년 법령집 편자 각주의 Wheaton v. Peters 요약</li>
+<li><a href="millar-1769.html">밀러 대 테일러</a> — 이 사건의 전제가 된 1769년 판결</li>
+<li><a href="anne-1710.html">앤 여왕법</a> — 다섯 질문이 묻는 법률. 제9조 대학 단서</li>
+<li><a href="monopolies-1624.html">독점법</a> — Perrott 는 Cobbett 982단에서 발명자의 배타적 권리를 1624년 독점법이 가져갔다고 견준다</li>
+</ul>
+<h2 id="sources">출처<a class="hx" href="#sources" aria-label="‘출처’ 절로 바로 가는 링크">#</a></h2>
+<p><strong>검증 완료</strong>
+- 판면 1: James Burrow, 『Reports of Cases Adjudged in the Court of King's Bench … Volume the Fourth』(London: Edward Brooke, 1776) 2408~2410쪽, *2411~*2418쪽. PDF 498~508면. Internet Archive 항목 <code>bim_eighteenth-century_reports-of-cases-adjudge_great-britain-court-of-_1766_4</code>, 2026-11-26 받음, 메타데이터 <code>licenseurl</code>·<code>rights</code> 없음
+- 판면 2: 『The Parliamentary History of England, from the Earliest Period to the Year 1803』 Vol. XVII(London: T. C. Hansard 인쇄, 1813 — 표제면 PDF 6면) 953~958단, 969~992단, 1001~1003단. Internet Archive 개인 업로드 항목 <code>cobbetts-parliamentary-history-of-england</code>(36권 묶음)의 17권 파일, 2026-11-26 받음. 항목 메타데이터에 <code>licenseurl</code>·<code>rights</code> 없음, PDF 문서 정보 keywords·subject 비어 있음, producer 「Google Books PDF Converter」, 첫 면 Google 안내, 장서표 「Bibliotheca Regia Monacensis」. Google 디지털화, 소장 바이에른 주립도서관
+- 날짜의 요일(1774. 2. 9. 수, 2. 15. 화, 2. 17. 목, 2. 21. 월, 2. 22. 화): 그레고리력 계산
+- 저작권법(MST 285693) 제10조 ②, 제11조 ①, 제35조의5 ①, 제39조 ①: 국가법령정보센터(law.go.kr) 조회, 2026-12-03. 제40조 ①·제41조·제42조: 같은 방법, 같은 날
+- 전사·줄과 단 번호·판사 답의 분류·집계·주석은 판면 그림과 한 번 더 따로 대조했고, 짚인 곳은 판면을 다시 열어 확인한 뒤 고쳤다.
+- 해석 갈림의 서지: Ronan Deazley, 「Commentary on Donaldson v. Becket (1774)」, in L. Bently &amp; M. Kretschmer (eds), Primary Sources on Copyright (1450–1900) (2008), §3~§5, 주 9~12. 2026-11-26 열람. 문장은 옮기지 않았다(읽는 방법 면의 판권 기준)</p>
+<p><strong>미확인</strong>
+- 「2 Bro. P.C. 129」의 판(Tomlins 재판 1803 추정), Brown 초판 2권의 인쇄 쪽
+- English Reports 「98 ER 257」·「1 ER 837」
+- 별표 쪽(*2411~*2418)을 둔 이유
+- 「15 G. 3. c. 53」의 판면과 내용
+- Adams 의 제3·5문 답(두 보고가 어긋남), Nares 의 답(Deazley 해설의 이의)
+- Cobbett 보고의 바탕 자료
+- 귀족원 표결의 이유, 연설하지 않은 귀족의 판단
+- 직역 전체: 작성자 초역, 다른 번역과 대조 안 함</p><a class="totoc" href="#toc" aria-label="이 면의 절 목록으로">↑ 목차</a></div><nav class="pn"><a rel="prev" href="millar-1769.html"><small>앞 면</small>밀러 대 테일러</a><a rel="next" href="us-patent-1790.html"><small>다음 면</small>미국 헌법 지식재산 조항과 1790년 특허법</a></nav></main>
+<footer>원전으로 읽는 지식재산 제도사 · 판 1.0 · 생성 2026-12-04 · <a href="https://github.com/BowonKwon/Intellectual-Property-in-the-Original">GitHub</a> · 공개 자료 허브 <a href="https://bowonkwon.github.io/">bowonkwon.github.io</a><br><a href="method.html#license">글 CC BY-NC 4.0 · 코드 MIT · 인용한 공유 문언과 판면은 이 라이선스의 대상이 아니다</a></footer>
+<script>(function(){var k="ipo-theme",r=document.documentElement,b=document.getElementById("theme");function ap(v){if(v)r.setAttribute("data-theme",v);else r.removeAttribute("data-theme");if(b)b.textContent=v==="dark"?"\u263E":v==="light"?"\u2600":"\u25D1"}var cur="";try{cur=localStorage.getItem(k)||""}catch(e){}ap(cur);if(b)b.addEventListener("click",function(){cur=cur===""?"light":cur==="light"?"dark":"";try{if(cur)localStorage.setItem(k,cur);else localStorage.removeItem(k)}catch(e){}ap(cur)})})();(function(){var d=document,r=d.documentElement,h=d.querySelector("header"),SF=900,m=SF&&window.matchMedia?matchMedia("(min-width:"+SF+"px)"):null;r.classList.add("navjs");function gap(){var on=h&&m&&m.matches&&window.CSS&&CSS.supports&&CSS.supports("overflow-x","clip");r.style.setProperty("--hh",on?(h.offsetHeight+12)+"px":".9rem")}gap();addEventListener("resize",gap);addEventListener("load",gap);var c=d.querySelector("nav.toc"),p=d.querySelector(".totoc");function pill(){p.classList.toggle("show",c.getBoundingClientRect().bottom<0)}if(c&&p){addEventListener("scroll",pill,{passive:true});addEventListener("resize",pill);pill()}var hl=d.querySelector("header a.lang,header .lang a");if(h&&hl){var fl=d.createElement("a");fl.className="tolang";fl.href=hl.getAttribute("href");fl.textContent=hl.textContent;d.body.appendChild(fl);function lp(){var off=h.getBoundingClientRect().bottom<0;fl.classList.toggle("show",off);r.style.setProperty("--tocw",p&&p.classList.contains("show")?(p.offsetWidth+8)+"px":"0px")}addEventListener("scroll",lp,{passive:true});addEventListener("resize",lp);lp()}var ls=d.querySelectorAll("header a.lang,header .lang a,a.tolang");for(var i=0;i<ls.length;i++)(function(l){l.addEventListener("click",function(){if(location.hash&&(l.getAttribute("href")||"").indexOf("http")!==0)l.href=l.href.split("#")[0]+location.hash})})(ls[i])})();</script></body></html>

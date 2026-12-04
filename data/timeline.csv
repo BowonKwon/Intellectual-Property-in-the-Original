@@ -1,0 +1,18 @@
+kind,page,year,date,label_ko,label_en,basis
+original,venice-1474,1474,1474-03-19,베네치아 원로원 발명자 의결,Venetian Senate act on inventors,판면 머리 날짜 MCCCCLXXIIII die XVIIII Martij (베네치아 새해 3월 1일은 미확인)
+original,monopolies-1624,1624,,독점법(21 Jac. I c. 3),Statute of Monopolies (21 Jac. I c. 3),판면 머리 A.D.1623-4 · 회기 끝 1624. 5. 29. (재가일은 미확인)
+original,anne-1710,1710,1710-04-10,앤 여왕법 시행,Statute of Anne in force,제1조의 기산일 · 회기 끝 1710. 4. 5.
+original,millar-1769,1769,1769-04-20,밀러 대 테일러 판결(왕좌법원),Millar v. Taylor (King's Bench),Burrow 난외 Thursday 20th April 1769
+original,donaldson-1774,1774,1774-02,도널드슨 대 베킷(귀족원 파기),Donaldson v. Becket (House of Lords reverses),판사 답 1774. 2. 15.~21. · 파기 동의 2. 22. (Cobbett)
+original,us-patent-1790,1787,,미국 헌법 지식재산 조항(제1조 제8절 제8항),US Constitution IP clause (art. I § 8 cl. 8),특허법 면 1절
+original,us-patent-1790,1790,1790-04-10,미국 특허법 승인,US Patent Act approved,ch. 7 · 1 Stat. 109
+original,us-copyright-1790,1790,1790-05-31,미국 저작권법 승인,US Copyright Act approved,ch. 15 · 1 Stat. 124
+original,france-patent-1791,1791,1790-12-31 = 1791-01-07,프랑스 발명 특허 법령,French decree on patents of invention,Duvergier 날짜 줄 31 DÉCEMBRE 1790 = 7 JANVIER 1791
+original,france-patent-1791,1791,1791-05-14 = 1791-05-25,프랑스 특허 규칙 법(발췌),French regulatory law on patents (extract),Duvergier 2권 360~364쪽
+original,france-copyright-1793,1793,1793-07-19 = 1793-07-24,프랑스 저작권 법령,French copyright decree,Duvergier 6권 29~32쪽
+edition,anne-1710,1763,,러프헤드 판 『Statutes at Large』 4권,Ruffhead's Statutes at Large vol. 4,기준판 표제면 MDCCLXIII
+edition,millar-1769,1776,,Burrow 『Reports』 4권,Burrow's Reports vol. 4,기준판 표제면 MDCCLXXVI (Donaldson 면도 같은 권)
+edition,donaldson-1774,1813,,『Parliamentary History』 17권,Parliamentary History vol. 17,대조 판면 표제면 1813
+edition,monopolies-1624,1819,,『Statutes of the Realm』 4권 2부,Statutes of the Realm vol. 4 pt. 2,기준판 1819
+edition,france-patent-1791,1834,,Duvergier 『Collection complète des lois』 2판 2권·6권,Duvergier's Collection complète des lois 2nd ed. vols. 2 and 6,기준판 표제면 1834 (저작권 면도 같은 판)
+edition,us-patent-1790,1845,,『Statutes at Large』 1권,Statutes at Large vol. 1,기준판 표제면 1845 (저작권 면도 같은 권)
