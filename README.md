@@ -27,9 +27,9 @@ From the Venetian Senate's act on inventors of 1474 to the French National Conve
 
 ## 통념 대 원문 · Received views and the text
 
-첫 면이 각 면의 「통념 대 원문」 상자 21줄을 한데 모은다. 이 사이트의 상자에는 맞다·틀리다를 가르는 판정 기호를 두지 않았다. 결론은 각 면의 문장으로 읽는다.
+첫 면이 각 면의 「통념 대 원문」 상자 21줄을 한데 모은다. 이 사이트의 상자에는 맞다·틀리다를 가르는 판정 기호를 두지 않았다. 결론은 각 면의 문장으로 읽는다. 표 아래 상자는 표에 풀이 없이 나오는 법제도 용어 10개(코먼로, 납본, 심사주의 등)를 그 시대의 뜻과 오늘 한국법의 차이로 풀고 근거를 단다.
 
-The first page gathers the 21 rows of the boxes "Received view and the text" from every page. The boxes on this site carry no verdict symbols for right or wrong; the conclusion is read in each page's own words.
+The first page gathers the 21 rows of the boxes "Received view and the text" from every page. The boxes on this site carry no verdict symbols for right or wrong; the conclusion is read in each page's own words. A box under the table glosses the 10 legal terms the table uses without explaining them (common law, deposit, examination system and others): what they meant then, how current Korean law differs, and the sources.
 
 ## 데이터 · Data
 
@@ -49,6 +49,7 @@ The first page gathers the 21 rows of the boxes "Received view and the text" fro
 | 1.0 | 2026-12-04 | 첫 공개 · First release |
 | 1.0.1 | 2026-12-05 | 바닥글에 같은 시리즈의 다른 두 사이트 링크 · Footer links to the other two sites of the series |
 | 1.0.2 | 2026-12-05 | 같은 시리즈 링크의 순서를 경제사상사 · 통계학사로 · Series links in the order Economic Classics, Statistics |
+| 1.1 | 2026-12-05 | 첫 면 통념 표 아래에 표에 나오는 법제도 용어 10개의 풀이 상자 · A box under the received-views table on the first page glossing the 10 legal terms it uses |
 
 ## 라이선스 · License
 
