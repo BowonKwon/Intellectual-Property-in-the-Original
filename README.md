@@ -7,6 +7,7 @@ From the Venetian Senate's act on inventors of 1474 to the French National Conve
 - 사이트 · Site: https://bowonkwon.github.io/Intellectual-Property-in-the-Original/
 - 한국어 · Korean: https://bowonkwon.github.io/Intellectual-Property-in-the-Original/ko/
 - English: https://bowonkwon.github.io/Intellectual-Property-in-the-Original/en/
+- 같은 시리즈 · In the same series: 원전으로 읽는 통계학사 · *Statistics in the Original* — https://bowonkwon.github.io/Statistics-in-the-Original/; 원전으로 읽는 경제사상사 · *Economic Classics in the Original* — https://bowonkwon.github.io/Economic-Classics-Original/
 
 ## 면 · Pages
 
@@ -46,6 +47,7 @@ The first page gathers the 21 rows of the boxes "Received view and the text" fro
 | 판 · Version | 날짜 · Date | 바뀐 것 · Changes |
 |---|---|---|
 | 1.0 | 2026-12-04 | 첫 공개 · First release |
+| 1.0.1 | 2026-12-05 | 바닥글에 같은 시리즈의 다른 두 사이트 링크 · Footer links to the other two sites of the series |
 
 ## 라이선스 · License
 
