@@ -51,6 +51,7 @@ The first page gathers the 21 rows of the boxes "Received view and the text" fro
 | 1.0.2 | 2026-12-05 | 같은 시리즈 링크의 순서를 경제사상사 · 통계학사로 · Series links in the order Economic Classics, Statistics |
 | 1.1 | 2026-12-05 | 첫 면 통념 표 아래에 표에 나오는 법제도 용어 10개의 풀이 상자 · A box under the received-views table on the first page glossing the 10 legal terms it uses |
 | 1.1.1 | 2026-12-21 | 원전 아홉 면과 첫 면·방법 면에 처음 나오는 약어·법률·서지 용어의 풀이, 용어 상자에 5개 더함(모두 15개), Hulme 사망 연도 정정(1954) · Glosses for abbreviations and legal and bibliographic terms where they first appear on the nine text pages, the first page and the method page; five more terms in the box (15 in all); Hulme's year of death corrected to 1954 |
+| 1.1.2 | 2026-12-22 | *Donaldson v. Becket* 면: 『Parliamentary History』 1003단의 21 대 11 명단은 1774. 6. 2. 출판업자 법안 표결의 것으로 보여(귀족원 의사록 출석 명부, 『Annual Register』) 2월 파기의 표 수로 쓰지 않음. 의사록의 비용 문구는 피항소인 청구 기각에 붙음. 명단 표의 「lords」 오역 정정 · *Donaldson v. Becket* page: the 21-to-11 list at col. 1003 of the *Parliamentary History* appears to belong to the Booksellers' Bill division of June 2, 1774 (Lords Journal attendance lists, *Annual Register*), so it is no longer given as the vote on the February reversal; the Journal's "without Costs" belongs to the dismissal of the respondents' bill |
 
 ## 라이선스 · License
 
